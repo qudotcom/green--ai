@@ -6,6 +6,7 @@ from pathlib import Path
 import matplotlib
 
 matplotlib.use("Agg")
+matplotlib.rcParams["svg.hashsalt"] = "green-ai"
 
 import matplotlib.pyplot as plt
 
@@ -14,6 +15,12 @@ def optional(value, digits=6):
     if value is None:
         return "n/a"
     return f"{value:.{digits}f}"
+
+
+def scientific(value):
+    if value is None:
+        return "n/a"
+    return f"{value:.6e}"
 
 
 def integer_optional(value):
@@ -38,12 +45,26 @@ def write_dashboard(log, destination):
     ]
     if heavy:
         lines.append(
-            f"| Baseline lourde | RÉFÉRENCE | {optional(heavy['evaluation']['metrics']['snr_db'], 3)} | {optional(heavy['evaluation']['metrics']['snr_improvement_db'], 3)} | {heavy['training']['model']['parameter_count']} | n/a | {optional(heavy['evaluation']['inference']['emissions_g_per_1000'])} | 0 | n/a | n/a |"
+            f"| Baseline lourde | RÉFÉRENCE | {optional(heavy['evaluation']['metrics']['snr_db'], 3)} | {optional(heavy['evaluation']['metrics']['snr_improvement_db'], 3)} | {heavy['training']['model']['parameter_count']} | n/a | {scientific(heavy['evaluation']['inference']['emissions_g_per_1000'])} | 0 | n/a | n/a |"
         )
     for entry in log["iterations"]:
         lines.append(
-            f"| {entry['iteration']} | {entry['decision']} | {optional(entry['metrics']['snr_db'], 3)} | {optional(entry['metrics']['snr_improvement_db'], 3)} | {entry['parameter_count']} | {optional(entry['e_dev_cumulative_g'])} | {optional(entry['e_inf_g_per_1000'])} | {optional(entry['delta_e_inf_g_per_1000'])} | {integer_optional(entry['break_even_inferences'])} | {optional(entry['carbon_roi_1m_percent'], 2)} % |"
+            f"| {entry['iteration']} | {entry['decision']} | {optional(entry['metrics']['snr_db'], 3)} | {optional(entry['metrics']['snr_improvement_db'], 3)} | {entry['parameter_count']} | {scientific(entry['e_dev_cumulative_g'])} | {scientific(entry['e_inf_g_per_1000'])} | {scientific(entry['delta_e_inf_g_per_1000'])} | {integer_optional(entry['break_even_inferences'])} | {optional(entry['carbon_roi_1m_percent'], 2)} % |"
         )
+    final = log.get("final_selection")
+    if final:
+        lines.extend([
+            "",
+            "## Sélection finale — tous les coûts R&D imputés",
+            "",
+            f"- **Modèle :** itération {final['iteration']}, `{final['model_path']}`, {final['parameter_count']} paramètres.",
+            f"- **SNR :** {optional(final['metrics']['snr_db'], 3)} dB ; gain : {optional(final['metrics']['snr_improvement_db'], 3)} dB.",
+            f"- **E_dev final :** {scientific(final['e_dev_final_g'])} gCO2eq.",
+            f"- **E_inf :** {scientific(final['e_inf_g_per_1000'])} ± {scientific(final.get('e_inf_std_g_per_1000'))} gCO2eq/1k (moyenne ± écart-type échantillon de trois évaluations à 1 000 répétitions).",
+            f"- **Break-even final :** {integer_optional(final['break_even_inferences'])} inférences.",
+            f"- **Carbon ROI final à 1M :** {optional(final['carbon_roi_1m_percent'], 2)} %. Une valeur négative signifie que les économies à 1M ne remboursent pas encore toute la R&D mesurée.",
+            "",
+        ])
     lines.extend([
         "",
         f"**Source d’énergie :** {log.get('power_source', 'non documentée')}. Les valeurs sont des estimations CodeCarbon en l’absence de RAPL, pas une mesure directe au wattmètre.",
@@ -67,6 +88,7 @@ def write_csv(log, destination):
             "parameter_count",
             "e_dev_cumulative_g",
             "e_inf_g_per_1000",
+            "e_inf_std_g_per_1000",
             "delta_e_inf_g_per_1000",
             "break_even_inferences",
             "carbon_roi_1m_percent",
@@ -80,6 +102,7 @@ def write_csv(log, destination):
                 entry["parameter_count"],
                 entry["e_dev_cumulative_g"],
                 entry["e_inf_g_per_1000"],
+                entry.get("e_inf_std_g_per_1000"),
                 entry["delta_e_inf_g_per_1000"],
                 entry["break_even_inferences"],
                 entry["carbon_roi_1m_percent"],
@@ -103,7 +126,7 @@ def write_plot(log, destination):
     if noisy_snr is not None:
         performance_axis.axhline(noisy_snr, linestyle=":", color="#666666", label=f"Audio bruité ({noisy_snr:.2f} dB)")
     performance_axis.set_ylabel("SNR de sortie (dB)")
-    performance_axis.set_title("Performance audio vs evolution du Carbon ROI")
+    performance_axis.set_title("Performance audio vs évolution du Carbon ROI")
     performance_axis.grid(alpha=0.25)
     performance_axis.legend(loc="best")
     valid_roi = [(x, y) for x, y in zip(iterations, roi) if y is not None]
@@ -118,10 +141,15 @@ def write_plot(log, destination):
         if value is not None:
             carbon_axis.annotate(f"{value:.1f} %", (entry["iteration"], value), textcoords="offset points", xytext=(0, 8), ha="center", fontsize=9)
     carbon_axis.set_xticks(iterations)
+    carbon_axis.margins(y=0.28)
     carbon_axis.legend(loc="best")
     figure.tight_layout()
     Path(destination).parent.mkdir(parents=True, exist_ok=True)
     figure.savefig(destination, dpi=180, bbox_inches="tight")
+    svg_path = Path(destination).with_suffix(".svg")
+    figure.savefig(svg_path, bbox_inches="tight")
+    svg_lines = svg_path.read_text(encoding="utf-8").splitlines()
+    svg_path.write_text("\n".join(line.rstrip() for line in svg_lines) + "\n", encoding="utf-8")
     plt.close(figure)
 
 
