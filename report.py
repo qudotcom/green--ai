@@ -147,7 +147,7 @@ def write_plot(log, destination):
     Path(destination).parent.mkdir(parents=True, exist_ok=True)
     figure.savefig(destination, dpi=180, bbox_inches="tight")
     svg_path = Path(destination).with_suffix(".svg")
-    figure.savefig(svg_path, bbox_inches="tight")
+    figure.savefig(svg_path, bbox_inches="tight", metadata={"Date": None})
     svg_lines = svg_path.read_text(encoding="utf-8").splitlines()
     svg_path.write_text("\n".join(line.rstrip() for line in svg_lines) + "\n", encoding="utf-8")
     plt.close(figure)

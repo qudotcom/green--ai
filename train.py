@@ -22,7 +22,7 @@ def training_arrays(split):
 
 
 def mask_loss(model, features, targets):
-    prediction = model.predict_mask(features)
+    prediction = model.forward_with_cache(features)[0]
     return float(np.mean((prediction - targets) ** 2))
 
 
