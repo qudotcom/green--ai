@@ -1,0 +1,2 @@
+iteration,decision,snr_db,snr_improvement_db,parameter_count,e_dev_cumulative_g,e_inf_g_per_1000,delta_e_inf_g_per_1000,break_even_inferences,carbon_roi_1m_percent
+0,BASELINE,3.6023206627414392,2.455107257257048,6345,0.0003822944916281976,4.959159329979835e-09,1.7520726489375859e-06,218195.57074874247,358.30444521329196

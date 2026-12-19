@@ -58,7 +58,7 @@ def write_dashboard(log, destination):
 def write_csv(log, destination):
     Path(destination).parent.mkdir(parents=True, exist_ok=True)
     with Path(destination).open("w", newline="", encoding="utf-8") as handle:
-        writer = csv.writer(handle)
+        writer = csv.writer(handle, lineterminator="\n")
         writer.writerow([
             "iteration",
             "decision",

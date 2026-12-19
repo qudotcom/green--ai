@@ -8,8 +8,829 @@
   "inference_normalization": 1000,
   "roi_horizon_inferences": 1000000,
   "role_execution": "sequential_orchestrator_no_subagent_tool",
-  "baseline_heavy": null,
-  "initialization_checks": [],
-  "cumulative_dev_emissions_g": 0.0,
-  "iterations": []
+  "baseline_heavy": {
+    "model_path": "artifacts/heavy_baseline.npz",
+    "training": {
+      "status": "success",
+      "model_path": "artifacts/heavy_baseline.npz",
+      "config": {
+        "hidden_layers": [
+          256,
+          256,
+          256
+        ],
+        "epochs": 25,
+        "batch_size": 128,
+        "learning_rate": 0.001,
+        "weight_decay": 1e-06,
+        "seed": 42
+      },
+      "model": {
+        "type": "spectral_mask_mlp",
+        "input_dim": 129,
+        "hidden_layers": [
+          256,
+          256,
+          256
+        ],
+        "output_dim": 129,
+        "selected_features": null,
+        "activation": "relu",
+        "output_activation": "sigmoid",
+        "parameter_count": 198017
+      },
+      "best_validation_mask_mse": 0.040536082876084165,
+      "history": [
+        {
+          "epoch": 1,
+          "train_mask_mse": 0.11816326619911016,
+          "validation_mask_mse": 0.06670189560309242
+        },
+        {
+          "epoch": 2,
+          "train_mask_mse": 0.06688042230903767,
+          "validation_mask_mse": 0.06346565765669922
+        },
+        {
+          "epoch": 3,
+          "train_mask_mse": 0.06467877728986084,
+          "validation_mask_mse": 0.06205317102464839
+        },
+        {
+          "epoch": 4,
+          "train_mask_mse": 0.0630135379718807,
+          "validation_mask_mse": 0.06052440361289038
+        },
+        {
+          "epoch": 5,
+          "train_mask_mse": 0.06200957114799431,
+          "validation_mask_mse": 0.05993501903793398
+        },
+        {
+          "epoch": 6,
+          "train_mask_mse": 0.06128563021632745,
+          "validation_mask_mse": 0.059000799899056225
+        },
+        {
+          "epoch": 7,
+          "train_mask_mse": 0.06075994288705102,
+          "validation_mask_mse": 0.05884733022689912
+        },
+        {
+          "epoch": 8,
+          "train_mask_mse": 0.06050002447620322,
+          "validation_mask_mse": 0.05843261954766846
+        },
+        {
+          "epoch": 9,
+          "train_mask_mse": 0.06029766196340432,
+          "validation_mask_mse": 0.058135288843679
+        },
+        {
+          "epoch": 10,
+          "train_mask_mse": 0.05993572871533391,
+          "validation_mask_mse": 0.05799273384927339
+        },
+        {
+          "epoch": 11,
+          "train_mask_mse": 0.0594303865932574,
+          "validation_mask_mse": 0.05750814185299177
+        },
+        {
+          "epoch": 12,
+          "train_mask_mse": 0.05868295607027613,
+          "validation_mask_mse": 0.05639556186836597
+        },
+        {
+          "epoch": 13,
+          "train_mask_mse": 0.05732510682234607,
+          "validation_mask_mse": 0.05488030228313151
+        },
+        {
+          "epoch": 14,
+          "train_mask_mse": 0.05542352515852662,
+          "validation_mask_mse": 0.05370747523382486
+        },
+        {
+          "epoch": 15,
+          "train_mask_mse": 0.053774075658979056,
+          "validation_mask_mse": 0.05115568159978725
+        },
+        {
+          "epoch": 16,
+          "train_mask_mse": 0.05183161939224286,
+          "validation_mask_mse": 0.05090309038456291
+        },
+        {
+          "epoch": 17,
+          "train_mask_mse": 0.050554113067444034,
+          "validation_mask_mse": 0.04911993173114325
+        },
+        {
+          "epoch": 18,
+          "train_mask_mse": 0.04887535428974514,
+          "validation_mask_mse": 0.04686235055776969
+        },
+        {
+          "epoch": 19,
+          "train_mask_mse": 0.04692004808724936,
+          "validation_mask_mse": 0.044711061059593576
+        },
+        {
+          "epoch": 20,
+          "train_mask_mse": 0.04597169919988629,
+          "validation_mask_mse": 0.04454653982117644
+        },
+        {
+          "epoch": 21,
+          "train_mask_mse": 0.044350726271352024,
+          "validation_mask_mse": 0.042535410048674616
+        },
+        {
+          "epoch": 22,
+          "train_mask_mse": 0.043316646324266544,
+          "validation_mask_mse": 0.0421331160063619
+        },
+        {
+          "epoch": 23,
+          "train_mask_mse": 0.04247299212239454,
+          "validation_mask_mse": 0.04114481265814552
+        },
+        {
+          "epoch": 24,
+          "train_mask_mse": 0.04159284761966493,
+          "validation_mask_mse": 0.04154640907845781
+        },
+        {
+          "epoch": 25,
+          "train_mask_mse": 0.041134698079419815,
+          "validation_mask_mse": 0.040536082876084165
+        }
+      ],
+      "carbon": {
+        "project_name": "heavy_baseline",
+        "emissions_g": 0.0002796393867689788,
+        "energy_kwh": 6.74805470002362e-06,
+        "duration_s": 3.7146961060007015,
+        "tracker_duration_s": 2.107045537999511,
+        "cpu_energy_kwh": 1.1941639472474506e-06,
+        "ram_energy_kwh": 5.55389075277617e-06,
+        "gpu_energy_kwh": 0.0,
+        "cpu_power_w": 2.098843530177213,
+        "ram_power_w": 10.0,
+        "cpu_utilization_percent": 10.1,
+        "tracking_mode": "machine",
+        "power_source": "codecarbon_cpu_load_tdp_estimate",
+        "cpu_model": "INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.30GHz",
+        "cpu_count": 5,
+        "country_iso_code": "FRA",
+        "codecarbon_version": "3.3.3",
+        "carbon_intensity_g_per_kwh": 41.44
+      }
+    },
+    "evaluation": {
+      "model_path": "artifacts/heavy_baseline.npz",
+      "model_sha256": "52d3b6d05dd7691873ac2577783046b50395e23b8ab6a08ba6e754d893d1032a",
+      "eval_sha256": "fcc55f35bcf73aa0634be8fcd5fe30fe7ec50f7deb37c6a775709e5019d08256",
+      "model": {
+        "type": "spectral_mask_mlp",
+        "input_dim": 129,
+        "hidden_layers": [
+          256,
+          256,
+          256
+        ],
+        "output_dim": 129,
+        "selected_features": null,
+        "activation": "relu",
+        "output_activation": "sigmoid",
+        "parameter_count": 198017
+      },
+      "metrics": {
+        "snr_db": 5.5113396899482865,
+        "snr_std_db": 2.6772392304421997,
+        "noisy_snr_db": 1.1472134054843917,
+        "snr_improvement_db": 4.364126284463895,
+        "snr_improvement_std_db": 3.0875894843577116,
+        "test_clips": 1000
+      },
+      "inference": {
+        "clips_per_repeat": 1000,
+        "repeats": 10,
+        "total_inferences": 10000,
+        "emissions_g_per_1000": 1.7570318082675657e-06,
+        "energy_kwh_per_1000": 4.239941622267291e-08,
+        "throughput_clips_per_s": 73373.01179467636,
+        "measurement": {
+          "project_name": "inference_1000_clips",
+          "emissions_g": 1.7570318082675656e-05,
+          "energy_kwh": 4.2399416222672916e-07,
+          "duration_s": 0.13628989400058344,
+          "tracker_duration_s": 0.12623620399972424,
+          "cpu_energy_kwh": 7.43828372274434e-08,
+          "ram_energy_kwh": 3.4961132499928575e-07,
+          "gpu_energy_kwh": 0.0,
+          "cpu_power_w": 2.0621963070969604,
+          "ram_power_w": 10.0,
+          "cpu_utilization_percent": 0.0,
+          "tracking_mode": "machine",
+          "power_source": "codecarbon_cpu_load_tdp_estimate",
+          "cpu_model": "INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.30GHz",
+          "cpu_count": 5,
+          "country_iso_code": "FRA",
+          "codecarbon_version": "3.3.3",
+          "carbon_intensity_g_per_kwh": 41.44
+        }
+      },
+      "evaluation_total": {
+        "emissions_g": 2.5487627051651995e-05,
+        "energy_kwh": 6.150489153390925e-07,
+        "setup": {
+          "project_name": "eval_setup",
+          "emissions_g": 7.877059563181104e-06,
+          "energy_kwh": 1.9008348366749772e-07,
+          "duration_s": 1.705480264000471,
+          "tracker_duration_s": 0.14326059999984864,
+          "cpu_energy_kwh": 3.327089755609634e-08,
+          "ram_energy_kwh": 1.5681258611140137e-07,
+          "gpu_energy_kwh": 0.0,
+          "cpu_power_w": 2.0571559213608452,
+          "ram_power_w": 10.0,
+          "cpu_utilization_percent": 0.0,
+          "tracking_mode": "machine",
+          "power_source": "codecarbon_cpu_load_tdp_estimate",
+          "cpu_model": "INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.30GHz",
+          "cpu_count": 5,
+          "country_iso_code": "FRA",
+          "codecarbon_version": "3.3.3",
+          "carbon_intensity_g_per_kwh": 41.43999999999999
+        },
+        "metrics": {
+          "project_name": "eval_metrics",
+          "emissions_g": 4.024940579523294e-08,
+          "energy_kwh": 9.712694448656597e-10,
+          "duration_s": 0.016139649999786343,
+          "tracker_duration_s": 0.003250665999985358,
+          "cpu_energy_kwh": 1.987027781069628e-10,
+          "ram_energy_kwh": 7.725666667586969e-10,
+          "gpu_energy_kwh": 0.0,
+          "cpu_power_w": 2.0,
+          "ram_power_w": 10.0,
+          "cpu_utilization_percent": 0.0,
+          "tracking_mode": "machine",
+          "power_source": "codecarbon_cpu_load_tdp_estimate",
+          "cpu_model": "INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.30GHz",
+          "cpu_count": 5,
+          "country_iso_code": "FRA",
+          "codecarbon_version": "3.3.3",
+          "carbon_intensity_g_per_kwh": 41.44
+        }
+      }
+    },
+    "e_dev_increment_g": 0.0003051270138206308,
+    "e_dev_cumulative_g": 0.0003311504349745944,
+    "e_inf_g_per_1000": 1.7570318082675657e-06
+  },
+  "initialization_checks": [
+    {
+      "name": "initialization_smoke",
+      "training": {
+        "status": "success",
+        "model_path": "artifacts/candidates/smoke.npz",
+        "config": {
+          "hidden_layers": [
+            8
+          ],
+          "epochs": 2,
+          "batch_size": 128,
+          "learning_rate": 0.003,
+          "weight_decay": 1e-06,
+          "seed": 42
+        },
+        "model": {
+          "type": "spectral_mask_mlp",
+          "input_dim": 129,
+          "hidden_layers": [
+            8
+          ],
+          "output_dim": 129,
+          "selected_features": null,
+          "activation": "relu",
+          "output_activation": "sigmoid",
+          "parameter_count": 2201
+        },
+        "best_validation_mask_mse": 0.07670678432010147,
+        "history": [
+          {
+            "epoch": 1,
+            "train_mask_mse": 0.1933225536000749,
+            "validation_mask_mse": 0.14246295861217542
+          },
+          {
+            "epoch": 2,
+            "train_mask_mse": 0.10797550832653631,
+            "validation_mask_mse": 0.07670678432010147
+          }
+        ],
+        "carbon": {
+          "project_name": "initialization_smoke",
+          "emissions_g": 1.872063306313697e-05,
+          "energy_kwh": 4.517527283575524e-07,
+          "duration_s": 1.8058318649999592,
+          "tracker_duration_s": 0.23101066599997466,
+          "cpu_energy_kwh": 7.947403946892486e-08,
+          "ram_energy_kwh": 3.7227868888862756e-07,
+          "gpu_energy_kwh": 0.0,
+          "cpu_power_w": 2.0657427941599744,
+          "ram_power_w": 10.0,
+          "cpu_utilization_percent": 0.0,
+          "tracking_mode": "machine",
+          "power_source": "codecarbon_cpu_load_tdp_estimate",
+          "cpu_model": "INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.30GHz",
+          "cpu_count": 5,
+          "country_iso_code": "FRA",
+          "codecarbon_version": "3.3.3",
+          "carbon_intensity_g_per_kwh": 41.44
+        }
+      },
+      "evaluation": {
+        "model_path": "artifacts/candidates/smoke.npz",
+        "model_sha256": "7dd23c2aae465070a19b0b8cc73e5e7dd7ab6abbad785ec79c41f4ecc79cff7d",
+        "eval_sha256": "fcc55f35bcf73aa0634be8fcd5fe30fe7ec50f7deb37c6a775709e5019d08256",
+        "model": {
+          "type": "spectral_mask_mlp",
+          "input_dim": 129,
+          "hidden_layers": [
+            8
+          ],
+          "output_dim": 129,
+          "selected_features": null,
+          "activation": "relu",
+          "output_activation": "sigmoid",
+          "parameter_count": 2201
+        },
+        "metrics": {
+          "snr_db": 1.4393774178050585,
+          "snr_std_db": 0.544746385108435,
+          "noisy_snr_db": 1.1472134054843917,
+          "snr_improvement_db": 0.29216401232066685,
+          "snr_improvement_std_db": 3.333056101213679,
+          "test_clips": 1000
+        },
+        "inference": {
+          "clips_per_repeat": 1000,
+          "repeats": 1,
+          "total_inferences": 1000,
+          "emissions_g_per_1000": 4.987398390633946e-08,
+          "energy_kwh_per_1000": 1.2035227776626318e-09,
+          "throughput_clips_per_s": 42647.38049765657,
+          "measurement": {
+            "project_name": "inference_1000_clips",
+            "emissions_g": 4.987398390633946e-08,
+            "energy_kwh": 1.2035227776626318e-09,
+            "duration_s": 0.02344809900000655,
+            "tracker_duration_s": 0.012116234000018267,
+            "cpu_energy_kwh": 2.44303333324246e-10,
+            "ram_energy_kwh": 9.592194443383858e-10,
+            "gpu_energy_kwh": 0.0,
+            "cpu_power_w": 2.0,
+            "ram_power_w": 10.0,
+            "cpu_utilization_percent": 0.0,
+            "tracking_mode": "machine",
+            "power_source": "codecarbon_cpu_load_tdp_estimate",
+            "cpu_model": "INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.30GHz",
+            "cpu_count": 5,
+            "country_iso_code": "FRA",
+            "codecarbon_version": "3.3.3",
+            "carbon_intensity_g_per_kwh": 41.44
+          }
+        },
+        "evaluation_total": {
+          "emissions_g": 7.302788090826581e-06,
+          "energy_kwh": 1.7622558134234027e-07,
+          "setup": {
+            "project_name": "eval_setup",
+            "emissions_g": 7.206146143100178e-06,
+            "energy_kwh": 1.738934880091742e-07,
+            "duration_s": 1.7198004699999956,
+            "tracker_duration_s": 0.14409554600001684,
+            "cpu_energy_kwh": 3.0082185231450436e-08,
+            "ram_energy_kwh": 1.4381130277772376e-07,
+            "gpu_energy_kwh": 0.0,
+            "cpu_power_w": 2.041666666666667,
+            "ram_power_w": 10.0,
+            "cpu_utilization_percent": 0.0,
+            "tracking_mode": "machine",
+            "power_source": "codecarbon_cpu_load_tdp_estimate",
+            "cpu_model": "INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.30GHz",
+            "cpu_count": 5,
+            "country_iso_code": "FRA",
+            "codecarbon_version": "3.3.3",
+            "carbon_intensity_g_per_kwh": 41.44
+          },
+          "metrics": {
+            "project_name": "eval_metrics",
+            "emissions_g": 4.676796382006312e-08,
+            "energy_kwh": 1.1285705555034536e-09,
+            "duration_s": 0.01308121099998516,
+            "tracker_duration_s": 0.003954141000008349,
+            "cpu_energy_kwh": 2.281538888837531e-10,
+            "ram_energy_kwh": 9.004166666197004e-10,
+            "gpu_energy_kwh": 0.0,
+            "cpu_power_w": 2.0,
+            "ram_power_w": 10.0,
+            "cpu_utilization_percent": 0.0,
+            "tracking_mode": "machine",
+            "power_source": "codecarbon_cpu_load_tdp_estimate",
+            "cpu_model": "INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.30GHz",
+            "cpu_count": 5,
+            "country_iso_code": "FRA",
+            "codecarbon_version": "3.3.3",
+            "carbon_intensity_g_per_kwh": 41.44
+          }
+        }
+      },
+      "e_dev_increment_g": 2.6023421153963552e-05
+    }
+  ],
+  "cumulative_dev_emissions_g": 0.0003822944916281976,
+  "iterations": [
+    {
+      "iteration": 0,
+      "hypothesis": "Établir une baseline frugale à une couche cachée de 24 unités et mesurer son compromis SNR/carbone.",
+      "decision": "BASELINE",
+      "model_path": "artifacts/best_model.npz",
+      "parameter_count": 6345,
+      "metrics": {
+        "snr_db": 3.6023206627414392,
+        "snr_std_db": 1.6408737684845307,
+        "noisy_snr_db": 1.1472134054843917,
+        "snr_improvement_db": 2.455107257257048,
+        "snr_improvement_std_db": 3.060787710985251,
+        "test_clips": 1000
+      },
+      "training": {
+        "status": "success",
+        "model_path": "artifacts/candidates/iter0.npz",
+        "config": {
+          "hidden_layers": [
+            24
+          ],
+          "epochs": 40,
+          "batch_size": 128,
+          "learning_rate": 0.003,
+          "weight_decay": 1e-06,
+          "seed": 42
+        },
+        "model": {
+          "type": "spectral_mask_mlp",
+          "input_dim": 129,
+          "hidden_layers": [
+            24
+          ],
+          "output_dim": 129,
+          "selected_features": null,
+          "activation": "relu",
+          "output_activation": "sigmoid",
+          "parameter_count": 6345
+        },
+        "best_validation_mask_mse": 0.04913994559894663,
+        "history": [
+          {
+            "epoch": 1,
+            "train_mask_mse": 0.18115169313778529,
+            "validation_mask_mse": 0.10933020595767741
+          },
+          {
+            "epoch": 2,
+            "train_mask_mse": 0.08098416474322112,
+            "validation_mask_mse": 0.06352894957759851
+          },
+          {
+            "epoch": 3,
+            "train_mask_mse": 0.06394183876024452,
+            "validation_mask_mse": 0.060437870355351954
+          },
+          {
+            "epoch": 4,
+            "train_mask_mse": 0.0618375792467702,
+            "validation_mask_mse": 0.059412486566748614
+          },
+          {
+            "epoch": 5,
+            "train_mask_mse": 0.061223231657515816,
+            "validation_mask_mse": 0.059128204499728804
+          },
+          {
+            "epoch": 6,
+            "train_mask_mse": 0.06092124092253569,
+            "validation_mask_mse": 0.05892183919722456
+          },
+          {
+            "epoch": 7,
+            "train_mask_mse": 0.06079116596438237,
+            "validation_mask_mse": 0.058989394127034966
+          },
+          {
+            "epoch": 8,
+            "train_mask_mse": 0.06072131203695362,
+            "validation_mask_mse": 0.058763095329230956
+          },
+          {
+            "epoch": 9,
+            "train_mask_mse": 0.06067019361527324,
+            "validation_mask_mse": 0.05862111049559084
+          },
+          {
+            "epoch": 10,
+            "train_mask_mse": 0.06060443715829652,
+            "validation_mask_mse": 0.05859839455022251
+          },
+          {
+            "epoch": 11,
+            "train_mask_mse": 0.06052556691686006,
+            "validation_mask_mse": 0.05851066895509208
+          },
+          {
+            "epoch": 12,
+            "train_mask_mse": 0.06044966251530295,
+            "validation_mask_mse": 0.05848254086379005
+          },
+          {
+            "epoch": 13,
+            "train_mask_mse": 0.06033567038676528,
+            "validation_mask_mse": 0.05835174601506052
+          },
+          {
+            "epoch": 14,
+            "train_mask_mse": 0.06026875790575376,
+            "validation_mask_mse": 0.05822561045119956
+          },
+          {
+            "epoch": 15,
+            "train_mask_mse": 0.06016109927280258,
+            "validation_mask_mse": 0.05807623181527533
+          },
+          {
+            "epoch": 16,
+            "train_mask_mse": 0.05997300747607964,
+            "validation_mask_mse": 0.05807990141045192
+          },
+          {
+            "epoch": 17,
+            "train_mask_mse": 0.059868005158832546,
+            "validation_mask_mse": 0.057854002689606325
+          },
+          {
+            "epoch": 18,
+            "train_mask_mse": 0.059663241945437304,
+            "validation_mask_mse": 0.05764289913251978
+          },
+          {
+            "epoch": 19,
+            "train_mask_mse": 0.0594192765866277,
+            "validation_mask_mse": 0.0575309278780198
+          },
+          {
+            "epoch": 20,
+            "train_mask_mse": 0.05920443671053488,
+            "validation_mask_mse": 0.05719828728276009
+          },
+          {
+            "epoch": 21,
+            "train_mask_mse": 0.05894625388329354,
+            "validation_mask_mse": 0.056881255584377594
+          },
+          {
+            "epoch": 22,
+            "train_mask_mse": 0.058611443366185,
+            "validation_mask_mse": 0.05682947071654348
+          },
+          {
+            "epoch": 23,
+            "train_mask_mse": 0.058344497152226144,
+            "validation_mask_mse": 0.05600408932967479
+          },
+          {
+            "epoch": 24,
+            "train_mask_mse": 0.05785491034337949,
+            "validation_mask_mse": 0.05562644894745963
+          },
+          {
+            "epoch": 25,
+            "train_mask_mse": 0.05740941949238301,
+            "validation_mask_mse": 0.05518368229617688
+          },
+          {
+            "epoch": 26,
+            "train_mask_mse": 0.05693892216053709,
+            "validation_mask_mse": 0.05473867742414905
+          },
+          {
+            "epoch": 27,
+            "train_mask_mse": 0.056544627331746845,
+            "validation_mask_mse": 0.05455260077694663
+          },
+          {
+            "epoch": 28,
+            "train_mask_mse": 0.055973195492715705,
+            "validation_mask_mse": 0.05378931746791062
+          },
+          {
+            "epoch": 29,
+            "train_mask_mse": 0.05558225101200691,
+            "validation_mask_mse": 0.053295698726362556
+          },
+          {
+            "epoch": 30,
+            "train_mask_mse": 0.055066487267128754,
+            "validation_mask_mse": 0.05301069130251883
+          },
+          {
+            "epoch": 31,
+            "train_mask_mse": 0.054488784642547056,
+            "validation_mask_mse": 0.05262404801622506
+          },
+          {
+            "epoch": 32,
+            "train_mask_mse": 0.054205615115808924,
+            "validation_mask_mse": 0.051825942624083174
+          },
+          {
+            "epoch": 33,
+            "train_mask_mse": 0.05352272602336757,
+            "validation_mask_mse": 0.05142361525849529
+          },
+          {
+            "epoch": 34,
+            "train_mask_mse": 0.05308979990670691,
+            "validation_mask_mse": 0.05111730932531043
+          },
+          {
+            "epoch": 35,
+            "train_mask_mse": 0.05254565719784053,
+            "validation_mask_mse": 0.05049511175197911
+          },
+          {
+            "epoch": 36,
+            "train_mask_mse": 0.05208653388926559,
+            "validation_mask_mse": 0.05028427006315569
+          },
+          {
+            "epoch": 37,
+            "train_mask_mse": 0.05183014823730733,
+            "validation_mask_mse": 0.05044645570910041
+          },
+          {
+            "epoch": 38,
+            "train_mask_mse": 0.0514053746091972,
+            "validation_mask_mse": 0.04939299451612572
+          },
+          {
+            "epoch": 39,
+            "train_mask_mse": 0.050883188273280464,
+            "validation_mask_mse": 0.049212477968897536
+          },
+          {
+            "epoch": 40,
+            "train_mask_mse": 0.05059299462241562,
+            "validation_mask_mse": 0.04913994559894663
+          }
+        ],
+        "carbon": {
+          "project_name": "iter0_frugal_baseline",
+          "emissions_g": 5.100409257011159e-05,
+          "energy_kwh": 1.2307937396262451e-06,
+          "duration_s": 2.010791998000059,
+          "tracker_duration_s": 0.45716067000012117,
+          "cpu_energy_kwh": 2.1779956740138694e-07,
+          "ram_energy_kwh": 1.0129941722248584e-06,
+          "gpu_energy_kwh": 0.0,
+          "cpu_power_w": 2.0743865492426394,
+          "ram_power_w": 10.0,
+          "cpu_utilization_percent": 0.0,
+          "tracking_mode": "machine",
+          "power_source": "codecarbon_cpu_load_tdp_estimate",
+          "cpu_model": "INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.30GHz",
+          "cpu_count": 5,
+          "country_iso_code": "FRA",
+          "codecarbon_version": "3.3.3",
+          "carbon_intensity_g_per_kwh": 41.44
+        }
+      },
+      "evaluation": {
+        "model_path": "artifacts/candidates/iter0.npz",
+        "model_sha256": "8307aa4c4f4e207356e0f5aa0a18d1431ae1f83ab94a93e2b91e917df15d21f8",
+        "eval_sha256": "fcc55f35bcf73aa0634be8fcd5fe30fe7ec50f7deb37c6a775709e5019d08256",
+        "model": {
+          "type": "spectral_mask_mlp",
+          "input_dim": 129,
+          "hidden_layers": [
+            24
+          ],
+          "output_dim": 129,
+          "selected_features": null,
+          "activation": "relu",
+          "output_activation": "sigmoid",
+          "parameter_count": 6345
+        },
+        "metrics": {
+          "snr_db": 3.6023206627414392,
+          "snr_std_db": 1.6408737684845307,
+          "noisy_snr_db": 1.1472134054843917,
+          "snr_improvement_db": 2.455107257257048,
+          "snr_improvement_std_db": 3.060787710985251,
+          "test_clips": 1000
+        },
+        "inference": {
+          "clips_per_repeat": 1000,
+          "repeats": 10,
+          "total_inferences": 10000,
+          "emissions_g_per_1000": 4.959159329979835e-09,
+          "energy_kwh_per_1000": 1.1967083325240914e-10,
+          "throughput_clips_per_s": 195537.07356476635,
+          "measurement": {
+            "project_name": "inference_1000_clips",
+            "emissions_g": 4.959159329979835e-08,
+            "energy_kwh": 1.1967083325240915e-09,
+            "duration_s": 0.05114119700010633,
+            "tracker_duration_s": 0.041842534000352316,
+            "cpu_energy_kwh": 2.425138887297685e-10,
+            "ram_energy_kwh": 9.54194443794323e-10,
+            "gpu_energy_kwh": 0.0,
+            "cpu_power_w": 2.0,
+            "ram_power_w": 10.0,
+            "cpu_utilization_percent": 0.0,
+            "tracking_mode": "machine",
+            "power_source": "codecarbon_cpu_load_tdp_estimate",
+            "cpu_model": "INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.30GHz",
+            "cpu_count": 5,
+            "country_iso_code": "FRA",
+            "codecarbon_version": "3.3.3",
+            "carbon_intensity_g_per_kwh": 41.44
+          }
+        },
+        "evaluation_total": {
+          "emissions_g": 1.3996408349161758e-07,
+          "energy_kwh": 3.3775116672687646e-09,
+          "setup": {
+            "project_name": "eval_setup",
+            "emissions_g": 5.204995226166729e-08,
+            "energy_kwh": 1.2560316665460253e-09,
+            "duration_s": 1.6776405310001792,
+            "tracker_duration_s": 0.13193468999998004,
+            "cpu_energy_kwh": 2.598594442638892e-10,
+            "ram_energy_kwh": 9.961722222821361e-10,
+            "gpu_energy_kwh": 0.0,
+            "cpu_power_w": 2.0,
+            "ram_power_w": 10.0,
+            "cpu_utilization_percent": 0.0,
+            "tracking_mode": "machine",
+            "power_source": "codecarbon_cpu_load_tdp_estimate",
+            "cpu_model": "INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.30GHz",
+            "cpu_count": 5,
+            "country_iso_code": "FRA",
+            "codecarbon_version": "3.3.3",
+            "carbon_intensity_g_per_kwh": 41.44
+          },
+          "metrics": {
+            "project_name": "eval_metrics",
+            "emissions_g": 3.832253793015196e-08,
+            "energy_kwh": 9.247716681986477e-10,
+            "duration_s": 0.01079930499963666,
+            "tracker_duration_s": 0.002587393000794691,
+            "cpu_energy_kwh": 1.902022222566302e-10,
+            "ram_energy_kwh": 7.345694459420176e-10,
+            "gpu_energy_kwh": 0.0,
+            "cpu_power_w": 2.0,
+            "ram_power_w": 10.0,
+            "cpu_utilization_percent": 0.0,
+            "tracking_mode": "machine",
+            "power_source": "codecarbon_cpu_load_tdp_estimate",
+            "cpu_model": "INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.30GHz",
+            "cpu_count": 5,
+            "country_iso_code": "FRA",
+            "codecarbon_version": "3.3.3",
+            "carbon_intensity_g_per_kwh": 41.44
+          }
+        }
+      },
+      "e_dev_increment_g": 5.1144056653603206e-05,
+      "e_dev_cumulative_g": 0.0003822944916281976,
+      "e_inf_g_per_1000": 4.959159329979835e-09,
+      "e_inf_base_g_per_1000": 1.7570318082675657e-06,
+      "delta_e_inf_g_per_1000": 1.7520726489375859e-06,
+      "break_even_inferences": 218195.57074874247,
+      "carbon_roi_1m_percent": 358.30444521329196,
+      "roles": {
+        "researcher": "Baseline frugale à 6 345 paramètres contre 198 017 pour la référence lourde.",
+        "engineer": "Entraînement NumPy initial sans modification du benchmark.",
+        "carbon_auditor": "Mesures CodeCarbon séquentielles de la préparation, de l’entraînement, de l’inférence et des métriques.",
+        "critic": "Baseline frugale acceptée comme référence de Pareto pour les itérations suivantes."
+      },
+      "commit_tag": "iter_0_BASELINE"
+    }
+  ],
+  "updated_at": "2026-12-19T19:43:12.397875+00:00",
+  "best_iteration": 0
 }
