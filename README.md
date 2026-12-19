@@ -4,6 +4,27 @@ Projet de R&D à échelle réelle pour prédire des **distogrammes Cα à 8 clas
 
 Ce projet ne prétend pas réimplémenter AlphaFold ou ESMFold : il isole le compromis entre la taille d’un encodeur de langage protéique et une tête de prédiction de distances.
 
+## Résultat confirmatoire — holdout de 48 protéines
+
+| Métrique | Baseline 650M | **8M distillé** |
+|---|---:|---:|
+| Top-L/5 long-range | 0,2741 | **0,2301** |
+| Top-L long-range | 0,1870 | **0,1271** |
+| ROC-AUC long-range | 0,7797 | **0,6907** |
+| Average precision long-range | 0,1714 | **0,1230** |
+| Macro F1 | 0,2148 | **0,1902** |
+| Weighted F1 | 0,3603 | **0,3608** |
+| Accuracy | 0,3376 | **0,4079** |
+| E_inf / 1 000 protéines | 0,149803 gCO2eq | **0,002998 gCO2eq** |
+| Débit | 1,644 protéines/s | **81,705 protéines/s** |
+
+- **7 434 657 paramètres** contre 649 474 557 : **−98,855 %**.
+- Le modèle frugal conserve **83,97 %** du top-L/5 long-range avec **2,00 %** de l’empreinte, soit **−97,999 % d’E_inf** et un débit **49,70× supérieur**. La parité n’est pas atteinte, notamment sur le top-L long-range, la ROC-AUC et le macro-F1.
+- `E_dev` final, holdout et génération de la figure inclus : **0,137306 gCO2eq**. Break-even : **935 protéines**. Carbon ROI estimé à 1M : **+106 818 %**.
+- Ce ROI repose sur une normalisation 12×3 et des estimations CodeCarbon sans RAPL ; il ne s’agit pas de 1 000 inférences 650M littéralement exécutées ni d’une mesure au wattmètre.
+
+Livrables : [`artifacts/best_model.pt`](artifacts/best_model.pt), [`experiments_log.json`](experiments_log.json), [`results/dashboard.md`](results/dashboard.md), [`results/metrics.csv`](results/metrics.csv), [`results/protein_carbon_roi.png`](results/protein_carbon_roi.png) et [`results/contact_map_example.png`](results/contact_map_example.png). La carte utilise la protéine médiane supérieure des résultats figés ; sa génération est également comptée dans `E_dev`.
+
 ## Dataset réel et holdout indépendant
 
 - **240 protéines de développement** X-ray, 64–128 résidus, résolution ≤ 2,0 Å : 168 train, 24 validation et 48 `smoke` réservées aux tests de pipeline.
@@ -61,8 +82,9 @@ Ne pas ouvrir le holdout pour ajuster les modèles. Le protocole fixe les modèl
 
 ```bash
 .venv/bin/python -m unittest discover -s tests -v
-.venv/bin/python -m py_compile model.py esm_utils.py extract_embeddings.py train.py eval.py
+.venv/bin/python -m py_compile model.py esm_utils.py extract_embeddings.py train.py eval.py report.py generate_example.py
 sha256sum -c eval.py.sha256
+.venv/bin/python report.py --log experiments_log.json --example results/example_predictions.npz --output-dir results
 ```
 
 `eval.py` est verrouillé par `eval.py.sha256` et en lecture seule dans la session de mesure. Les métriques incluent top-L/top-L/2/top-L/5 medium et long-range, ROC-AUC, average precision, accuracy, macro/weighted F1 et la matrice de confusion 8×8.
