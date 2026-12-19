@@ -18,7 +18,7 @@ AA3_TO_1 = {
     "LEU": "L", "LYS": "K", "MET": "M", "PHE": "F", "PRO": "P",
     "SER": "S", "THR": "T", "TRP": "W", "TYR": "Y", "VAL": "V",
 }
-SPLITS = ("train", "validation", "test")
+SPLITS = ("train", "validation", "smoke")
 
 
 def build_query(limit, resolution, min_length, max_length):
@@ -140,9 +140,9 @@ def parse_candidates(output_dir, identifiers, target, resolution, min_length, ma
     save_json(output_dir / "raw" / "valid_records.json", [
         {key: value for key, value in record.items() if key != "coordinates"} for record in records
     ])
-    if len(records) < target:
+    if target is not None and len(records) < target:
         raise RuntimeError(f"Only {len(records)} valid proteins for target {target}")
-    return records[:target]
+    return records if target is None else records[:target]
 
 
 def identity_matrix(records, threshold):
@@ -195,12 +195,12 @@ def length_stats(records):
 
 
 def assign_splits(records, groups, identities, seed):
-    test_target = int(round(len(records) * 0.2))
+    smoke_target = int(round(len(records) * 0.2))
     validation_target = int(round(len(records) * 0.1))
     targets = {
-        "train": len(records) - test_target - validation_target,
+        "train": len(records) - smoke_target - validation_target,
         "validation": validation_target,
-        "test": test_target,
+        "smoke": smoke_target,
     }
     counts = {split: 0 for split in SPLITS}
     rng = np.random.default_rng(seed)

@@ -5,12 +5,12 @@
   "targets": {
     "train": 168,
     "validation": 24,
-    "test": 48
+    "smoke": 48
   },
   "counts": {
     "train": 168,
     "validation": 24,
-    "test": 48
+    "smoke": 48
   },
   "clusters": [
     {
@@ -91,7 +91,7 @@
     },
     {
       "cluster_id": "cl_0003",
-      "split": "test",
+      "split": "smoke",
       "size": 11,
       "members": [
         "2YKZ_A_2_126",
@@ -146,7 +146,7 @@
     },
     {
       "cluster_id": "cl_0006",
-      "split": "test",
+      "split": "smoke",
       "size": 8,
       "members": [
         "1SF3_A_1_105",
@@ -210,7 +210,7 @@
     },
     {
       "cluster_id": "cl_0011",
-      "split": "test",
+      "split": "smoke",
       "size": 4,
       "members": [
         "4N6X_A_9_99",
@@ -266,7 +266,7 @@
     },
     {
       "cluster_id": "cl_0016",
-      "split": "test",
+      "split": "smoke",
       "size": 3,
       "members": [
         "2I4A_A_1_107",
@@ -319,7 +319,7 @@
     },
     {
       "cluster_id": "cl_0021",
-      "split": "test",
+      "split": "smoke",
       "size": 2,
       "members": [
         "1X6X_X_26_144",
@@ -369,7 +369,7 @@
     },
     {
       "cluster_id": "cl_0026",
-      "split": "test",
+      "split": "smoke",
       "size": 2,
       "members": [
         "3LL1_A_17_120",
@@ -429,7 +429,7 @@
     },
     {
       "cluster_id": "cl_0032",
-      "split": "test",
+      "split": "smoke",
       "size": 2,
       "members": [
         "5E1Y_A_336_428",
@@ -469,7 +469,7 @@
     },
     {
       "cluster_id": "cl_0036",
-      "split": "test",
+      "split": "smoke",
       "size": 2,
       "members": [
         "6FJ7_A_-1_78",
@@ -508,7 +508,7 @@
     },
     {
       "cluster_id": "cl_0040",
-      "split": "test",
+      "split": "smoke",
       "size": 1,
       "members": [
         "1CC8_A_2_73"
@@ -562,7 +562,7 @@
     },
     {
       "cluster_id": "cl_0046",
-      "split": "test",
+      "split": "smoke",
       "size": 1,
       "members": [
         "1OK0_A_1_74"
@@ -598,7 +598,7 @@
     },
     {
       "cluster_id": "cl_0050",
-      "split": "test",
+      "split": "smoke",
       "size": 1,
       "members": [
         "1TQG_A_0_104"
@@ -652,7 +652,7 @@
     },
     {
       "cluster_id": "cl_0056",
-      "split": "test",
+      "split": "smoke",
       "size": 1,
       "members": [
         "2CHH_A_1_113"
@@ -688,7 +688,7 @@
     },
     {
       "cluster_id": "cl_0060",
-      "split": "test",
+      "split": "smoke",
       "size": 1,
       "members": [
         "2PVB_A_6_108"
@@ -742,7 +742,7 @@
     },
     {
       "cluster_id": "cl_0066",
-      "split": "test",
+      "split": "smoke",
       "size": 1,
       "members": [
         "3GOE_A_1_80"
@@ -778,7 +778,7 @@
     },
     {
       "cluster_id": "cl_0070",
-      "split": "test",
+      "split": "smoke",
       "size": 1,
       "members": [
         "3ZR8_X_68_132"
@@ -814,7 +814,7 @@
     },
     {
       "cluster_id": "cl_0074",
-      "split": "test",
+      "split": "smoke",
       "size": 1,
       "members": [
         "4AQO_A_795_880"
@@ -868,7 +868,7 @@
     },
     {
       "cluster_id": "cl_0080",
-      "split": "test",
+      "split": "smoke",
       "size": 1,
       "members": [
         "5FAF_A_148_260"
@@ -904,7 +904,7 @@
     },
     {
       "cluster_id": "cl_0084",
-      "split": "test",
+      "split": "smoke",
       "size": 1,
       "members": [
         "5JIG_A_62_127"
@@ -958,7 +958,7 @@
     },
     {
       "cluster_id": "cl_0090",
-      "split": "test",
+      "split": "smoke",
       "size": 1,
       "members": [
         "6JPT_A_2_122"
@@ -1012,7 +1012,7 @@
     },
     {
       "cluster_id": "cl_0096",
-      "split": "test",
+      "split": "smoke",
       "size": 1,
       "members": [
         "6SID_A_4_86"
@@ -1048,7 +1048,7 @@
     },
     {
       "cluster_id": "cl_0100",
-      "split": "test",
+      "split": "smoke",
       "size": 1,
       "members": [
         "7T5U_A_2_67"
@@ -1102,7 +1102,7 @@
     },
     {
       "cluster_id": "cl_0106",
-      "split": "test",
+      "split": "smoke",
       "size": 1,
       "members": [
         "9LH0_B_56_129"
@@ -1325,7 +1325,7 @@
         "max": 128
       }
     },
-    "test": {
+    "smoke": {
       "ids": [
         "2OV0_A_1_105",
         "1X6Z_A_26_144",

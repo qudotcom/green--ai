@@ -1,95 +1,87 @@
-import json
+import math
 from pathlib import Path
 
-import numpy as np
+import torch
+from torch import nn
+
+POSITION_CENTERS = (6.0, 12.0, 24.0, 48.0, 96.0)
+POSITION_WIDTHS = (3.0, 6.0, 12.0, 24.0, 48.0)
+POSITION_DIM = 2 + len(POSITION_CENTERS)
 
 
-class SpectralDenoiser:
-    def __init__(self, weights, biases, hidden_layers, input_dim, feature_indices=None, inference_dtype="float32"):
-        self.weights = [np.asarray(weight, dtype=np.float64) for weight in weights]
-        self.biases = [np.asarray(bias, dtype=np.float64) for bias in biases]
-        self.inference_dtype = np.dtype(inference_dtype)
-        if self.inference_dtype not in (np.dtype("float32"), np.dtype("float64")):
-            raise ValueError("inference_dtype must be float32 or float64")
-        self._inference_weights = [weight.astype(self.inference_dtype) for weight in self.weights]
-        self._inference_biases = [bias.astype(self.inference_dtype) for bias in self.biases]
-        self.hidden_layers = [int(width) for width in hidden_layers]
+class DistogramHead(nn.Module):
+    def __init__(self, input_dim, rank=48, hidden_dim=64, num_bins=8, dropout=0.1):
+        super().__init__()
+        if num_bins != 8:
+            raise ValueError("The locked evaluation expects 8 distance bins")
         self.input_dim = int(input_dim)
-        self.feature_indices = None if feature_indices is None else np.asarray(feature_indices, dtype=np.int64)
-        if len(self.weights) != len(self.biases) or not self.weights:
-            raise ValueError("Invalid model parameters")
-        if self.feature_indices is not None and self.weights[0].shape[0] != len(self.feature_indices):
-            raise ValueError("Feature indices do not match the first layer")
+        self.rank = int(rank)
+        self.hidden_dim = int(hidden_dim)
+        self.num_bins = int(num_bins)
+        self.dropout_probability = float(dropout)
+        self.residue_projection = nn.Sequential(
+            nn.LayerNorm(self.input_dim),
+            nn.Linear(self.input_dim, self.rank),
+            nn.GELU(),
+            nn.Linear(self.rank, self.rank),
+            nn.GELU(),
+        )
+        self.pair_mlp = nn.Sequential(
+            nn.Linear(2 * self.rank + POSITION_DIM, self.hidden_dim),
+            nn.GELU(),
+            nn.Dropout(self.dropout_probability),
+            nn.Linear(self.hidden_dim, self.num_bins),
+        )
+        self.register_buffer("position_centers", torch.tensor(POSITION_CENTERS), persistent=False)
+        self.register_buffer("position_widths", torch.tensor(POSITION_WIDTHS), persistent=False)
 
-    @classmethod
-    def initialize(cls, input_dim, hidden_layers, output_dim, seed=0):
-        rng = np.random.default_rng(seed)
-        dimensions = [int(input_dim), *[int(width) for width in hidden_layers], int(output_dim)]
-        weights = []
-        biases = []
-        for fan_in, fan_out in zip(dimensions[:-1], dimensions[1:]):
-            scale = np.sqrt(2.0 / (fan_in + fan_out))
-            weights.append(rng.normal(0.0, scale, size=(fan_in, fan_out)))
-            biases.append(np.zeros(fan_out, dtype=np.float64))
-        return cls(weights, biases, hidden_layers, input_dim)
-
-    def _select_features(self, features):
-        if self.feature_indices is None:
-            return features
-        return features[:, self.feature_indices]
-
-    def forward_with_cache(self, features):
-        activation = self._select_features(features)
-        activations = [activation]
-        for weight, bias in zip(self.weights[:-1], self.biases[:-1]):
-            activation = np.maximum(activation @ weight + bias, 0.0)
-            activations.append(activation)
-        logits = activation @ self.weights[-1] + self.biases[-1]
-        prediction = 1.0 / (1.0 + np.exp(-np.clip(logits, -30.0, 30.0)))
-        return prediction, activations
-
-    def predict_mask(self, features):
-        activation = self._select_features(features).astype(self.inference_dtype, copy=False)
-        for weight, bias in zip(self._inference_weights[:-1], self._inference_biases[:-1]):
-            activation = np.maximum(activation @ weight + bias, 0.0)
-        logits = activation @ self._inference_weights[-1] + self._inference_biases[-1]
-        return 1.0 / (1.0 + np.exp(-np.clip(logits, -30.0, 30.0)))
-
-    def count_parameters(self):
-        return int(sum(parameter.size for parameter in [*self.weights, *self.biases]))
-
-    def architecture(self):
+    def config(self):
         return {
-            "type": "spectral_mask_mlp",
             "input_dim": self.input_dim,
-            "hidden_layers": self.hidden_layers,
-            "output_dim": int(self.weights[-1].shape[1]),
-            "selected_features": None if self.feature_indices is None else self.feature_indices.tolist(),
-            "activation": "relu",
-            "output_activation": "sigmoid",
-            "inference_dtype": self.inference_dtype.name,
-            "parameter_count": self.count_parameters(),
+            "rank": self.rank,
+            "hidden_dim": self.hidden_dim,
+            "num_bins": self.num_bins,
+            "dropout": self.dropout_probability,
         }
 
-    def save(self, path):
-        destination = Path(path)
-        destination.parent.mkdir(parents=True, exist_ok=True)
-        arrays = {f"weight_{index}": value for index, value in enumerate(self.weights)}
-        arrays.update({f"bias_{index}": value for index, value in enumerate(self.biases)})
-        np.savez_compressed(destination, architecture=np.array(json.dumps(self.architecture())), **arrays)
+    def position_features(self, first, second):
+        separation = (second - first).to(self.position_centers.dtype)
+        scaled = separation[:, None]
+        radial = torch.exp(-0.5 * ((scaled - self.position_centers) / self.position_widths) ** 2)
+        logarithmic = torch.log1p(separation) / math.log1p(128.0)
+        linear = separation / 128.0
+        return torch.cat([logarithmic[:, None], linear[:, None], radial], dim=1)
 
-    @classmethod
-    def load(cls, path):
-        with np.load(Path(path), allow_pickle=False) as artifact:
-            metadata = json.loads(str(artifact["architecture"]))
-            layer_count = len(metadata["hidden_layers"]) + 1
-            weights = [artifact[f"weight_{index}"] for index in range(layer_count)]
-            biases = [artifact[f"bias_{index}"] for index in range(layer_count)]
-            return cls(
-                weights,
-                biases,
-                metadata["hidden_layers"],
-                metadata["input_dim"],
-                metadata.get("selected_features"),
-                metadata.get("inference_dtype", "float32"),
-            )
+    def forward(self, embeddings, first, second):
+        if embeddings.ndim != 2 or embeddings.shape[1] != self.input_dim:
+            raise ValueError("Invalid residue embedding shape")
+        projected = self.residue_projection(embeddings)
+        first_projected = projected[first]
+        second_projected = projected[second]
+        pair_features = torch.cat([
+            first_projected * second_projected,
+            torch.abs(first_projected - second_projected),
+            self.position_features(first, second),
+        ], dim=1)
+        return self.pair_mlp(pair_features)
+
+    def count_parameters(self):
+        return int(sum(parameter.numel() for parameter in self.parameters()))
+
+
+def save_head(head, metadata, path):
+    destination = Path(path)
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    torch.save({
+        "config": head.config(),
+        "state_dict": head.state_dict(),
+        "metadata": metadata,
+    }, destination)
+
+
+def load_head(path):
+    payload = torch.load(Path(path), map_location="cpu", weights_only=True)
+    head = DistogramHead(**payload["config"])
+    head.load_state_dict(payload["state_dict"])
+    head.eval()
+    return head, payload["metadata"]

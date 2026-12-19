@@ -1,89 +1,80 @@
-# Green AI — débruitage audio frugal et Carbon ROI
+# Green AI — distogrammes de protéines avec ESM-2 frugal
 
-Prototype de R&D sur CPU pour le débruitage de clips audio synthétiques. Une baseline spectrale profonde est comparée à des modèles à masque spectral frugaux. Le benchmark verrouillé utilise 1 000 clips de test déterministes et rapporte le SNR de sortie ainsi que le gain par rapport au signal bruité.
+Projet de R&D à échelle réelle pour prédire des **distogrammes Cα à 8 classes** à partir de séquences protéiques. Des encodeurs ESM-2 gelés de **650M, 35M et 8M paramètres** sont comparés avec la même tête structurale entraînable. Le travail mesure à la fois la précision top-L et le coût carbone de la R&D et de l’inférence.
 
-## Résultat final
+Ce projet ne prétend pas réimplémenter AlphaFold ou ESMFold : il isole le compromis entre la taille d’un encodeur de langage protéique et une tête de prédiction de distances.
 
-| Modèle | Paramètres | SNR | Gain SNR | E_inf / 1 000 inférences |
-|---|---:|---:|---:|---:|
-| Baseline lourde float64 | 198 017 | 5,511 dB | 4,364 dB | 1,584935e-06 gCO2eq |
-| **Meilleur modèle frugal, iter 2 float32** | **6 345** | **3,602 dB** | **2,455 dB** | **3,063537e-07 ± 2,747174e-09 gCO2eq** |
+## Dataset réel et holdout indépendant
 
-- Réduction des émissions unitaires : **80,67 %** par rapport à la baseline lourde et **34,91 %** par rapport à l’itération 0 float64.
-- Limite de précision : le SNR reste **1,909 dB** sous la baseline lourde ; l’objectif de parité n’est pas atteint.
-- `E_dev` final, essais ratés et mesures de confirmation inclus : **3,180749e-03 gCO2eq**.
-- Break-even final en imputant tout le coût R&D au meilleur modèle : **2 487 718 inférences**.
-- Carbon ROI final à 1 million d’inférences : **−59,80 %**. Les économies opérationnelles à 1M, **0,001278581 gCO2eq**, ne remboursent pas encore les **0,003180749 gCO2eq** de R&D mesurée. Les ROI intermédiaires positifs ne doivent pas être présentés comme le bilan final.
+- **240 protéines de développement** X-ray, 64–128 résidus, résolution ≤ 2,0 Å : 168 train, 24 validation et 48 `smoke` réservées aux tests de pipeline.
+- **48 protéines de holdout confirmatoire**, inédites pour le smoke test, l’entraînement et le choix des hyperparamètres.
+- **288 protéines au total**, avec coordonnées Cα et provenance RCSB.
+- Alignements globaux edlib : identité < **0,30** entre splits et entre le holdout et tout le développement.
+- Contacts : Cα–Cα < 8 Å ; paires medium ≥ 6 et long-range ≥ 24 en séparation de séquence.
 
-## Décisions de la boucle
+Les fichiers `data/proteins.npz`, `data/proteins.json`, `data/splits.json` et leur équivalent dans `data/holdout/` sont versionnés. Les PDB bruts et les embeddings volumineux sont reconstruits par les scripts et ignorés par Git.
 
-| Itération | Hypothèse | Décision | Enseignement |
-|---:|---|---|---|
-| 0 | Couche cachée de 24 unités, float64 | BASELINE | 6 345 paramètres, SNR 3,602 dB. |
-| 1 | Goulot de 12 unités distillé, float64 | REVERT | SNR +0,137 dB, mais E_inf +4,74 % sur la mesure consolidée. |
-| 2 | Inférence float32, poids et entraînement float64 | **WIN** | SNR inchangé et forte réduction du coût mesuré. |
-| 3 | Goulot distillé de 12 unités + float32 | REVERT | Sur trois couples répliqués, SNR +0,137 dB mais E_inf moyen +2,96 % contre iter 2. |
+## Modèle
 
-## Livrables
+L’encodeur ESM-2 est gelé. Une projection résiduelle apprentie produit des représentations de rang 48. Pour chaque paire de résidus, la tête combine produit, différence absolue et caractéristiques de séparation de séquence, puis prédit 8 classes de distance avec un MLP.
 
-- Modèle optimisé : [`artifacts/best_model.npz`](artifacts/best_model.npz).
-- Artefacts versionnés : [`artifacts/iter0.npz`](artifacts/iter0.npz), [`artifacts/iter2.npz`](artifacts/iter2.npz) et [`artifacts/heavy_baseline.npz`](artifacts/heavy_baseline.npz).
-- Historique complet, mesures brutes consolidées et décisions : [`experiments_log.json`](experiments_log.json).
-- Tableau de bord : [`results/dashboard.md`](results/dashboard.md).
-- Graphique PNG : [`results/carbon_roi.png`](results/carbon_roi.png).
-- Graphique vectoriel : [`results/carbon_roi.svg`](results/carbon_roi.svg).
-- Données du graphique : [`results/carbon_roi.csv`](results/carbon_roi.csv).
+L’entraînement équilibre les classes de distance, utilise AdamW et sélectionne le checkpoint uniquement sur la validation par **top-L/5 long-range**. La distillation 35M → 8M est pré-enregistrée dans [`PROTOCOL.md`](PROTOCOL.md).
 
-## Installation et vérification
+## Installation
 
 ```bash
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
-.venv/bin/python -m unittest discover -s tests -v
-.venv/bin/python -m py_compile model.py carbon_utils.py eval.py train.py report.py
-sha256sum -c eval.py.sha256
-.venv/bin/python report.py --log experiments_log.json --output-dir results
 ```
 
-## Reproduire le modèle final
+Le requirements utilise l’index CPU officiel PyTorch en index supplémentaire. Les checkpoints ESM-2 sont téléchargés depuis Hugging Face au premier usage et mis en cache hors du repository.
+
+## Reproduction
 
 ```bash
-.venv/bin/python train.py \
-  --output artifacts/best_model.npz \
-  --metrics results/raw/final_train.json \
-  --hidden-layers 24 \
-  --epochs 40 \
-  --learning-rate 0.003 \
-  --project-name final_float32
+.venv/bin/python -m data.prepare_dataset --target 240 --candidate-limit 600
+.venv/bin/python -m data.prepare_holdout --target 48
 
-.venv/bin/python eval.py \
-  --model artifacts/best_model.npz \
-  --output results/raw/final_eval.json \
-  --repeats 1000
+.venv/bin/python extract_embeddings.py --model-key esm2_650M --split development --batch-size 2 --start 0 --limit 96
+.venv/bin/python extract_embeddings.py --model-key esm2_650M --split development --batch-size 2 --start 96 --limit 96
+
+.venv/bin/python train.py --model-key esm2_650M \
+  --output artifacts/heavy_650M.pt --metrics results/raw/heavy_train.json \
+  --epochs 30 --rank 48 --hidden-dim 64 --max-pairs 1024 \
+  --project-name heavy_650M
+
+.venv/bin/python eval.py --model-key esm2_650M --head artifacts/heavy_650M.pt \
+  --data-dir data --split validation --output results/raw/heavy_validation.json
 ```
 
-Les poids et les gradients restent en float64 ; seul le pipeline `predict_mask` utilise des poids et activations float32. La validation utilise le forward float64 courant afin de ne jamais sélectionner des poids sur la base d’un cache obsolète. Toute nouvelle exécution crée un nouveau coût R&D à ajouter au journal : les chiffres livrés correspondent uniquement aux mesures consignées dans `experiments_log.json`.
+L’évaluation confirmatoire utilise explicitement :
 
-Pour rejouer les états historiques exacts, utiliser les tags `iter_0_BASELINE`, `iter_1_REVERT`, `iter_2_WIN` et `iter_3_REVERT`.
+```bash
+.venv/bin/python eval.py --model-key <MODELE> --head <HEAD> \
+  --data-dir data/holdout --split test --output results/raw/final_eval.json \
+  --example-output results/example_predictions.npz
+```
 
-## Intégrité scientifique
+Ne pas ouvrir le holdout pour ajuster les modèles. Le protocole fixe les modèles, les hyperparamètres et la règle Keep/Revert avant les expériences formelles.
 
-`eval.py` est verrouillé par `eval.py.sha256` et par des permissions en lecture seule dans la session de mesure. L’Engineer ne peut modifier que `model.py` et `train.py`. Les graines, les splits, le prétraitement et la métrique sont fixes. Les émissions et résultats des tentatives invalides ou revertées sont conservés dans le journal.
+## Vérification
+
+```bash
+.venv/bin/python -m unittest discover -s tests -v
+.venv/bin/python -m py_compile model.py esm_utils.py extract_embeddings.py train.py eval.py
+sha256sum -c eval.py.sha256
+```
+
+`eval.py` est verrouillé par `eval.py.sha256` et en lecture seule dans la session de mesure. Les métriques incluent top-L/top-L/2/top-L/5 medium et long-range, ROC-AUC, average precision, accuracy, macro/weighted F1 et la matrice de confusion 8×8.
 
 ## Comptabilité carbone
 
-- `E_dev` cumule les entraînements, conversions et évaluations depuis l’initialisation, y compris les candidats revertés, la tentative défectueuse et les confirmations.
-- `E_inf` mesure uniquement le pipeline d’inférence, normalisé pour 1 000 clips. La génération des données et le calcul des métriques sont comptés dans le coût d’évaluation de R&D, pas dans `E_inf`.
-- `ΔE_inf = E_inf_base − E_inf`.
-- `Break-even = E_dev / ΔE_inf × 1000` inférences.
-- `Carbon ROI à 1M = ((1000 × ΔE_inf) − E_dev) / E_dev × 100 %`.
+- `E_dev` inclut acquisition, préparation, faisabilité, smoke tests, extraction, entraînement et évaluation, y compris les échecs mesurés.
+- `E_inf` est mesuré sur 12 protéines stratifiées × 3 répétitions du pipeline complet encodeur + tête, puis normalisé à 1 000 protéines.
+- `ΔE_inf = E_inf_base − E_inf`, `Break-even = E_dev / ΔE_inf × 1000` et `Carbon ROI à 1M = ((1000 × ΔE_inf) − E_dev) / E_dev × 100 %`.
+- CodeCarbon fonctionne sans RAPL : les puissances sont estimées par CPU-load/TDP avec intensité France. Ce ne sont pas des mesures au wattmètre.
+- La première acquisition RCSB interrompue n’a pas sauvegardé son tracker : le total mesuré est une borne inférieure. Les téléchargements réseau de checkpoints ne sont pas convertis en émissions inventées.
 
-Les mesures préliminaires utilisent 10 répétitions, les mesures consolidées 200. La comparaison finale iter 2 / iter 3 utilise **trois évaluations indépendantes de 1 000 répétitions par modèle**, en alternant l’ordre. `E_inf` final est la moyenne de ces trois mesures et l’incertitude affichée est l’écart-type échantillon. Les confirmations tardives sont assignées à l’itération du modèle mesuré, sans double comptage dans le cumul final.
+## Orchestration
 
-CodeCarbon fonctionne sans RAPL : la puissance CPU est estimée par son mode de charge CPU/TDP, avec une intensité hors ligne pour la France. Les valeurs ne constituent pas une mesure directe au wattmètre. Le coût des appels LLM et du raisonnement humain n’est pas mesuré.
-
-## Orchestration et limites
-
-Les contrats `agents/researcher.md`, `engineer.md`, `carbon_auditor.md` et `critic.md` séparent les responsabilités. Aucun outil de création de sub-agents n’était disponible : les rôles ont été exécutés séquentiellement par l’orchestrateur. Il ne s’agit pas de quatre processus d’agents indépendants.
-
-Les résultats portent sur un jeu synthétique et un seul split de test. Ils démontrent la méthode de mesure et d’optimisation, pas une généralisation à des enregistrements réels ni une parité avec la baseline lourde.
+Les contrats dans `agents/` séparent Researcher, Engineer, Carbon_Auditor et Critic. Aucun outil de sub-agents indépendants n’est disponible dans la session : les rôles sont exécutés séquentiellement par l’orchestrateur et cette limite est consignée dans `experiments_log.json`.

@@ -1,0 +1,507 @@
+{
+  "method": "Fresh PDB entries with edlib global identity < 0.30 to every development protein and every other holdout protein",
+  "identity_threshold": 0.3,
+  "reference_max_identity": 0.2920353982300885,
+  "internal_max_identity": 0.2857142857142857,
+  "counts": {
+    "test": 48
+  },
+  "targets": {
+    "test": 48
+  },
+  "clusters": [
+    {
+      "cluster_id": "holdout_0000",
+      "split": "test",
+      "size": 1,
+      "members": [
+        "5HUB_A_8_86"
+      ],
+      "mean_length": 79.0
+    },
+    {
+      "cluster_id": "holdout_0001",
+      "split": "test",
+      "size": 1,
+      "members": [
+        "9V62_A_1_106"
+      ],
+      "mean_length": 106.0
+    },
+    {
+      "cluster_id": "holdout_0002",
+      "split": "test",
+      "size": 1,
+      "members": [
+        "2O90_A_1_115"
+      ],
+      "mean_length": 115.0
+    },
+    {
+      "cluster_id": "holdout_0003",
+      "split": "test",
+      "size": 1,
+      "members": [
+        "4Q2L_A_4_67"
+      ],
+      "mean_length": 64.0
+    },
+    {
+      "cluster_id": "holdout_0004",
+      "split": "test",
+      "size": 1,
+      "members": [
+        "7CX5_A_136_223"
+      ],
+      "mean_length": 88.0
+    },
+    {
+      "cluster_id": "holdout_0005",
+      "split": "test",
+      "size": 1,
+      "members": [
+        "8GQQ_A_-3_95"
+      ],
+      "mean_length": 99.0
+    },
+    {
+      "cluster_id": "holdout_0006",
+      "split": "test",
+      "size": 1,
+      "members": [
+        "1JBE_A_2_74"
+      ],
+      "mean_length": 73.0
+    },
+    {
+      "cluster_id": "holdout_0007",
+      "split": "test",
+      "size": 1,
+      "members": [
+        "3O1C_A_12_126"
+      ],
+      "mean_length": 115.0
+    },
+    {
+      "cluster_id": "holdout_0008",
+      "split": "test",
+      "size": 1,
+      "members": [
+        "3T7L_A_735_808"
+      ],
+      "mean_length": 74.0
+    },
+    {
+      "cluster_id": "holdout_0009",
+      "split": "test",
+      "size": 1,
+      "members": [
+        "4GS3_A_7_80"
+      ],
+      "mean_length": 74.0
+    },
+    {
+      "cluster_id": "holdout_0010",
+      "split": "test",
+      "size": 1,
+      "members": [
+        "7OGW_A_5_72"
+      ],
+      "mean_length": 68.0
+    },
+    {
+      "cluster_id": "holdout_0011",
+      "split": "test",
+      "size": 1,
+      "members": [
+        "1BKR_A_2_109"
+      ],
+      "mean_length": 108.0
+    },
+    {
+      "cluster_id": "holdout_0012",
+      "split": "test",
+      "size": 1,
+      "members": [
+        "1D4T_A_1_104"
+      ],
+      "mean_length": 104.0
+    },
+    {
+      "cluster_id": "holdout_0013",
+      "split": "test",
+      "size": 1,
+      "members": [
+        "1GMX_A_1_64"
+      ],
+      "mean_length": 64.0
+    },
+    {
+      "cluster_id": "holdout_0014",
+      "split": "test",
+      "size": 1,
+      "members": [
+        "1T2I_A_1_96"
+      ],
+      "mean_length": 96.0
+    },
+    {
+      "cluster_id": "holdout_0015",
+      "split": "test",
+      "size": 1,
+      "members": [
+        "1T8K_A_1_77"
+      ],
+      "mean_length": 77.0
+    },
+    {
+      "cluster_id": "holdout_0016",
+      "split": "test",
+      "size": 1,
+      "members": [
+        "2WRA_A_5_93"
+      ],
+      "mean_length": 89.0
+    },
+    {
+      "cluster_id": "holdout_0017",
+      "split": "test",
+      "size": 1,
+      "members": [
+        "3P4H_A_0_117"
+      ],
+      "mean_length": 118.0
+    },
+    {
+      "cluster_id": "holdout_0018",
+      "split": "test",
+      "size": 1,
+      "members": [
+        "47XU_A_2_73"
+      ],
+      "mean_length": 72.0
+    },
+    {
+      "cluster_id": "holdout_0019",
+      "split": "test",
+      "size": 1,
+      "members": [
+        "4ES1_A_-3_87"
+      ],
+      "mean_length": 91.0
+    },
+    {
+      "cluster_id": "holdout_0020",
+      "split": "test",
+      "size": 1,
+      "members": [
+        "4HE6_A_334_422"
+      ],
+      "mean_length": 89.0
+    },
+    {
+      "cluster_id": "holdout_0021",
+      "split": "test",
+      "size": 1,
+      "members": [
+        "5AUL_A_657_720"
+      ],
+      "mean_length": 64.0
+    },
+    {
+      "cluster_id": "holdout_0022",
+      "split": "test",
+      "size": 1,
+      "members": [
+        "5ILU_A_340_436"
+      ],
+      "mean_length": 97.0
+    },
+    {
+      "cluster_id": "holdout_0023",
+      "split": "test",
+      "size": 1,
+      "members": [
+        "5IWH_A_1_97"
+      ],
+      "mean_length": 97.0
+    },
+    {
+      "cluster_id": "holdout_0024",
+      "split": "test",
+      "size": 1,
+      "members": [
+        "5OD4_A_94_163"
+      ],
+      "mean_length": 70.0
+    },
+    {
+      "cluster_id": "holdout_0025",
+      "split": "test",
+      "size": 1,
+      "members": [
+        "5OHQ_A_977_1086"
+      ],
+      "mean_length": 110.0
+    },
+    {
+      "cluster_id": "holdout_0026",
+      "split": "test",
+      "size": 1,
+      "members": [
+        "6EXX_A_391_469"
+      ],
+      "mean_length": 79.0
+    },
+    {
+      "cluster_id": "holdout_0027",
+      "split": "test",
+      "size": 1,
+      "members": [
+        "6RRV_A_959_1085"
+      ],
+      "mean_length": 127.0
+    },
+    {
+      "cluster_id": "holdout_0028",
+      "split": "test",
+      "size": 1,
+      "members": [
+        "7MW7_A_0_117"
+      ],
+      "mean_length": 118.0
+    },
+    {
+      "cluster_id": "holdout_0029",
+      "split": "test",
+      "size": 1,
+      "members": [
+        "7YUG_A_207_323"
+      ],
+      "mean_length": 117.0
+    },
+    {
+      "cluster_id": "holdout_0030",
+      "split": "test",
+      "size": 1,
+      "members": [
+        "9R7B_A_2_115"
+      ],
+      "mean_length": 114.0
+    },
+    {
+      "cluster_id": "holdout_0031",
+      "split": "test",
+      "size": 1,
+      "members": [
+        "4WWB_A_37_148"
+      ],
+      "mean_length": 112.0
+    },
+    {
+      "cluster_id": "holdout_0032",
+      "split": "test",
+      "size": 1,
+      "members": [
+        "5W0H_A_257_336"
+      ],
+      "mean_length": 80.0
+    },
+    {
+      "cluster_id": "holdout_0033",
+      "split": "test",
+      "size": 1,
+      "members": [
+        "1SAU_A_2_115"
+      ],
+      "mean_length": 114.0
+    },
+    {
+      "cluster_id": "holdout_0034",
+      "split": "test",
+      "size": 1,
+      "members": [
+        "1TUK_A_1_67"
+      ],
+      "mean_length": 67.0
+    },
+    {
+      "cluster_id": "holdout_0035",
+      "split": "test",
+      "size": 1,
+      "members": [
+        "2GZV_A_45_109"
+      ],
+      "mean_length": 65.0
+    },
+    {
+      "cluster_id": "holdout_0036",
+      "split": "test",
+      "size": 1,
+      "members": [
+        "2WJ5_A_1_96"
+      ],
+      "mean_length": 96.0
+    },
+    {
+      "cluster_id": "holdout_0037",
+      "split": "test",
+      "size": 1,
+      "members": [
+        "3U01_A_2_75"
+      ],
+      "mean_length": 74.0
+    },
+    {
+      "cluster_id": "holdout_0038",
+      "split": "test",
+      "size": 1,
+      "members": [
+        "6Z5Z_A_2_89"
+      ],
+      "mean_length": 88.0
+    },
+    {
+      "cluster_id": "holdout_0039",
+      "split": "test",
+      "size": 1,
+      "members": [
+        "2YXF_A_0_98"
+      ],
+      "mean_length": 99.0
+    },
+    {
+      "cluster_id": "holdout_0040",
+      "split": "test",
+      "size": 1,
+      "members": [
+        "3K6I_A_1_99"
+      ],
+      "mean_length": 99.0
+    },
+    {
+      "cluster_id": "holdout_0041",
+      "split": "test",
+      "size": 1,
+      "members": [
+        "6N3D_A_258_353"
+      ],
+      "mean_length": 96.0
+    },
+    {
+      "cluster_id": "holdout_0042",
+      "split": "test",
+      "size": 1,
+      "members": [
+        "6SWI_A_290_410"
+      ],
+      "mean_length": 121.0
+    },
+    {
+      "cluster_id": "holdout_0043",
+      "split": "test",
+      "size": 1,
+      "members": [
+        "4LWU_A_21_105"
+      ],
+      "mean_length": 85.0
+    },
+    {
+      "cluster_id": "holdout_0044",
+      "split": "test",
+      "size": 1,
+      "members": [
+        "6ELM_A_452_549"
+      ],
+      "mean_length": 98.0
+    },
+    {
+      "cluster_id": "holdout_0045",
+      "split": "test",
+      "size": 1,
+      "members": [
+        "9GRF_A_799_898"
+      ],
+      "mean_length": 100.0
+    },
+    {
+      "cluster_id": "holdout_0046",
+      "split": "test",
+      "size": 1,
+      "members": [
+        "9IW5_A_2_100"
+      ],
+      "mean_length": 99.0
+    },
+    {
+      "cluster_id": "holdout_0047",
+      "split": "test",
+      "size": 1,
+      "members": [
+        "1XMT_A_5_99"
+      ],
+      "mean_length": 95.0
+    }
+  ],
+  "splits": {
+    "test": {
+      "ids": [
+        "5HUB_A_8_86",
+        "9V62_A_1_106",
+        "2O90_A_1_115",
+        "4Q2L_A_4_67",
+        "7CX5_A_136_223",
+        "8GQQ_A_-3_95",
+        "1JBE_A_2_74",
+        "3O1C_A_12_126",
+        "3T7L_A_735_808",
+        "4GS3_A_7_80",
+        "7OGW_A_5_72",
+        "1BKR_A_2_109",
+        "1D4T_A_1_104",
+        "1GMX_A_1_64",
+        "1T2I_A_1_96",
+        "1T8K_A_1_77",
+        "2WRA_A_5_93",
+        "3P4H_A_0_117",
+        "47XU_A_2_73",
+        "4ES1_A_-3_87",
+        "4HE6_A_334_422",
+        "5AUL_A_657_720",
+        "5ILU_A_340_436",
+        "5IWH_A_1_97",
+        "5OD4_A_94_163",
+        "5OHQ_A_977_1086",
+        "6EXX_A_391_469",
+        "6RRV_A_959_1085",
+        "7MW7_A_0_117",
+        "7YUG_A_207_323",
+        "9R7B_A_2_115",
+        "4WWB_A_37_148",
+        "5W0H_A_257_336",
+        "1SAU_A_2_115",
+        "1TUK_A_1_67",
+        "2GZV_A_45_109",
+        "2WJ5_A_1_96",
+        "3U01_A_2_75",
+        "6Z5Z_A_2_89",
+        "2YXF_A_0_98",
+        "3K6I_A_1_99",
+        "6N3D_A_258_353",
+        "6SWI_A_290_410",
+        "4LWU_A_21_105",
+        "6ELM_A_452_549",
+        "9GRF_A_799_898",
+        "9IW5_A_2_100",
+        "1XMT_A_5_99"
+      ],
+      "length_stats": {
+        "count": 48,
+        "mean": 92.58333333333333,
+        "std": 17.72572675206545,
+        "min": 64,
+        "max": 127
+      }
+    }
+  }
+}

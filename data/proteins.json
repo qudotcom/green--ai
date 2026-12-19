@@ -2494,7 +2494,7 @@
       "length": 105,
       "source_url": "https://files.rcsb.org/download/2OV0.pdb",
       "cluster_id": "cl_0006",
-      "split": "test"
+      "split": "smoke"
     },
     {
       "id": "3X34_A_8_94",
@@ -2520,7 +2520,7 @@
       "length": 119,
       "source_url": "https://files.rcsb.org/download/1X6Z.pdb",
       "cluster_id": "cl_0021",
-      "split": "test"
+      "split": "smoke"
     },
     {
       "id": "7A5M_A_0_111",
@@ -2689,7 +2689,7 @@
       "length": 125,
       "source_url": "https://files.rcsb.org/download/2YKZ.pdb",
       "cluster_id": "cl_0003",
-      "split": "test"
+      "split": "smoke"
     },
     {
       "id": "3ZQV_A_2_126",
@@ -2702,7 +2702,7 @@
       "length": 125,
       "source_url": "https://files.rcsb.org/download/3ZQV.pdb",
       "cluster_id": "cl_0003",
-      "split": "test"
+      "split": "smoke"
     },
     {
       "id": "4EIC_A_1_93",
@@ -2741,7 +2741,7 @@
       "length": 96,
       "source_url": "https://files.rcsb.org/download/5EMB.pdb",
       "cluster_id": "cl_0011",
-      "split": "test"
+      "split": "smoke"
     },
     {
       "id": "6AIQ_A_1_83",
@@ -2806,7 +2806,7 @@
       "length": 76,
       "source_url": "https://files.rcsb.org/download/6Q00.pdb",
       "cluster_id": "cl_0036",
-      "split": "test"
+      "split": "smoke"
     },
     {
       "id": "6UN0_A_0_95",
@@ -2923,7 +2923,7 @@
       "length": 78,
       "source_url": "https://files.rcsb.org/download/2QDV.pdb",
       "cluster_id": "cl_0006",
-      "split": "test"
+      "split": "smoke"
     },
     {
       "id": "3UI6_A_36_131",
@@ -2975,7 +2975,7 @@
       "length": 105,
       "source_url": "https://files.rcsb.org/download/2IDQ.pdb",
       "cluster_id": "cl_0006",
-      "split": "test"
+      "split": "smoke"
     },
     {
       "id": "2YL7_A_2_126",
@@ -2988,7 +2988,7 @@
       "length": 125,
       "source_url": "https://files.rcsb.org/download/2YL7.pdb",
       "cluster_id": "cl_0003",
-      "split": "test"
+      "split": "smoke"
     },
     {
       "id": "3G21_A_150_226",
@@ -3014,7 +3014,7 @@
       "length": 65,
       "source_url": "https://files.rcsb.org/download/3ZR8.pdb",
       "cluster_id": "cl_0070",
-      "split": "test"
+      "split": "smoke"
     },
     {
       "id": "3ZTM_A_2_126",
@@ -3027,7 +3027,7 @@
       "length": 125,
       "source_url": "https://files.rcsb.org/download/3ZTM.pdb",
       "cluster_id": "cl_0003",
-      "split": "test"
+      "split": "smoke"
     },
     {
       "id": "5GJI_A_324_430",
@@ -3079,7 +3079,7 @@
       "length": 103,
       "source_url": "https://files.rcsb.org/download/2PVB.pdb",
       "cluster_id": "cl_0060",
-      "split": "test"
+      "split": "smoke"
     },
     {
       "id": "5IG6_A_341_455",
@@ -3105,7 +3105,7 @@
       "length": 124,
       "source_url": "https://files.rcsb.org/download/5NC0.pdb",
       "cluster_id": "cl_0003",
-      "split": "test"
+      "split": "smoke"
     },
     {
       "id": "9LH0_B_56_129",
@@ -3118,7 +3118,7 @@
       "length": 74,
       "source_url": "https://files.rcsb.org/download/9LH0.pdb",
       "cluster_id": "cl_0106",
-      "split": "test"
+      "split": "smoke"
     },
     {
       "id": "1IQZ_A_1_81",
@@ -3157,7 +3157,7 @@
       "length": 105,
       "source_url": "https://files.rcsb.org/download/2GBA.pdb",
       "cluster_id": "cl_0006",
-      "split": "test"
+      "split": "smoke"
     },
     {
       "id": "2PPN_A_1_107",
@@ -3183,7 +3183,7 @@
       "length": 78,
       "source_url": "https://files.rcsb.org/download/2QDW.pdb",
       "cluster_id": "cl_0006",
-      "split": "test"
+      "split": "smoke"
     },
     {
       "id": "6CNW_A_1_116",
@@ -3274,7 +3274,7 @@
       "length": 74,
       "source_url": "https://files.rcsb.org/download/1OK0.pdb",
       "cluster_id": "cl_0046",
-      "split": "test"
+      "split": "smoke"
     },
     {
       "id": "1VBW_A_1_68",
@@ -3352,7 +3352,7 @@
       "length": 110,
       "source_url": "https://files.rcsb.org/download/6Q6T.pdb",
       "cluster_id": "cl_0016",
-      "split": "test"
+      "split": "smoke"
     },
     {
       "id": "1OT6_A_1_125",
@@ -3404,7 +3404,7 @@
       "length": 126,
       "source_url": "https://files.rcsb.org/download/2YL0.pdb",
       "cluster_id": "cl_0003",
-      "split": "test"
+      "split": "smoke"
     },
     {
       "id": "3WGE_A_186_296",
@@ -3417,7 +3417,7 @@
       "length": 111,
       "source_url": "https://files.rcsb.org/download/3WGE.pdb",
       "cluster_id": "cl_0016",
-      "split": "test"
+      "split": "smoke"
     },
     {
       "id": "3X35_A_8_92",
@@ -3469,7 +3469,7 @@
       "length": 96,
       "source_url": "https://files.rcsb.org/download/4Z8J.pdb",
       "cluster_id": "cl_0011",
-      "split": "test"
+      "split": "smoke"
     },
     {
       "id": "5II6_A_42_117",
@@ -3599,7 +3599,7 @@
       "length": 119,
       "source_url": "https://files.rcsb.org/download/1X6X.pdb",
       "cluster_id": "cl_0021",
-      "split": "test"
+      "split": "smoke"
     },
     {
       "id": "2XOD_A_1_118",
@@ -3677,7 +3677,7 @@
       "length": 121,
       "source_url": "https://files.rcsb.org/download/6JPT.pdb",
       "cluster_id": "cl_0090",
-      "split": "test"
+      "split": "smoke"
     },
     {
       "id": "1C75_A_22_92",
@@ -3781,7 +3781,7 @@
       "length": 80,
       "source_url": "https://files.rcsb.org/download/3GOE.pdb",
       "cluster_id": "cl_0066",
-      "split": "test"
+      "split": "smoke"
     },
     {
       "id": "3LL1_A_17_120",
@@ -3794,7 +3794,7 @@
       "length": 104,
       "source_url": "https://files.rcsb.org/download/3LL1.pdb",
       "cluster_id": "cl_0026",
-      "split": "test"
+      "split": "smoke"
     },
     {
       "id": "3LL2_A_17_121",
@@ -3807,7 +3807,7 @@
       "length": 105,
       "source_url": "https://files.rcsb.org/download/3LL2.pdb",
       "cluster_id": "cl_0026",
-      "split": "test"
+      "split": "smoke"
     },
     {
       "id": "3WCQ_A_1_97",
@@ -3898,7 +3898,7 @@
       "length": 105,
       "source_url": "https://files.rcsb.org/download/1TQG.pdb",
       "cluster_id": "cl_0050",
-      "split": "test"
+      "split": "smoke"
     },
     {
       "id": "1UNQ_A_0_116",
@@ -4041,7 +4041,7 @@
       "length": 86,
       "source_url": "https://files.rcsb.org/download/4AQO.pdb",
       "cluster_id": "cl_0074",
-      "split": "test"
+      "split": "smoke"
     },
     {
       "id": "4ZC9_A_42_168",
@@ -4132,7 +4132,7 @@
       "length": 113,
       "source_url": "https://files.rcsb.org/download/2CHH.pdb",
       "cluster_id": "cl_0056",
-      "split": "test"
+      "split": "smoke"
     },
     {
       "id": "2EWI_A_1_107",
@@ -4184,7 +4184,7 @@
       "length": 107,
       "source_url": "https://files.rcsb.org/download/2I4A.pdb",
       "cluster_id": "cl_0016",
-      "split": "test"
+      "split": "smoke"
     },
     {
       "id": "2IDS_A_1_105",
@@ -4197,7 +4197,7 @@
       "length": 105,
       "source_url": "https://files.rcsb.org/download/2IDS.pdb",
       "cluster_id": "cl_0006",
-      "split": "test"
+      "split": "smoke"
     },
     {
       "id": "2PND_A_0_118",
@@ -4405,7 +4405,7 @@
       "length": 66,
       "source_url": "https://files.rcsb.org/download/5JIG.pdb",
       "cluster_id": "cl_0084",
-      "split": "test"
+      "split": "smoke"
     },
     {
       "id": "5OBK_A_13_140",
@@ -4535,7 +4535,7 @@
       "length": 84,
       "source_url": "https://files.rcsb.org/download/9F6S.pdb",
       "cluster_id": "cl_0011",
-      "split": "test"
+      "split": "smoke"
     },
     {
       "id": "4BPF_A_2_86",
@@ -4561,7 +4561,7 @@
       "length": 93,
       "source_url": "https://files.rcsb.org/download/5E1Y.pdb",
       "cluster_id": "cl_0032",
-      "split": "test"
+      "split": "smoke"
     },
     {
       "id": "5E21_A_334_428",
@@ -4574,7 +4574,7 @@
       "length": 95,
       "source_url": "https://files.rcsb.org/download/5E21.pdb",
       "cluster_id": "cl_0032",
-      "split": "test"
+      "split": "smoke"
     },
     {
       "id": "7A3M_A_1_64",
@@ -4652,7 +4652,7 @@
       "length": 72,
       "source_url": "https://files.rcsb.org/download/1CC8.pdb",
       "cluster_id": "cl_0040",
-      "split": "test"
+      "split": "smoke"
     },
     {
       "id": "1I27_A_445_517",
@@ -4730,7 +4730,7 @@
       "length": 105,
       "source_url": "https://files.rcsb.org/download/4P5S.pdb",
       "cluster_id": "cl_0006",
-      "split": "test"
+      "split": "smoke"
     },
     {
       "id": "5AOT_A_410_511",
@@ -4808,7 +4808,7 @@
       "length": 66,
       "source_url": "https://files.rcsb.org/download/7T5U.pdb",
       "cluster_id": "cl_0100",
-      "split": "test"
+      "split": "smoke"
     },
     {
       "id": "8E1K_A_2_95",
@@ -4834,7 +4834,7 @@
       "length": 125,
       "source_url": "https://files.rcsb.org/download/2YL1.pdb",
       "cluster_id": "cl_0003",
-      "split": "test"
+      "split": "smoke"
     },
     {
       "id": "3AHW_A_1_114",
@@ -4873,7 +4873,7 @@
       "length": 125,
       "source_url": "https://files.rcsb.org/download/3ZQY.pdb",
       "cluster_id": "cl_0003",
-      "split": "test"
+      "split": "smoke"
     },
     {
       "id": "4EIE_A_4_85",
@@ -4990,7 +4990,7 @@
       "length": 125,
       "source_url": "https://files.rcsb.org/download/2YL3.pdb",
       "cluster_id": "cl_0003",
-      "split": "test"
+      "split": "smoke"
     },
     {
       "id": "3OV5_A_51_134",
@@ -5185,7 +5185,7 @@
       "length": 105,
       "source_url": "https://files.rcsb.org/download/1SF3.pdb",
       "cluster_id": "cl_0006",
-      "split": "test"
+      "split": "smoke"
     },
     {
       "id": "2E3W_A_1_124",
@@ -5224,7 +5224,7 @@
       "length": 125,
       "source_url": "https://files.rcsb.org/download/2YLG.pdb",
       "cluster_id": "cl_0003",
-      "split": "test"
+      "split": "smoke"
     },
     {
       "id": "3EUN_A_1_81",
@@ -5276,7 +5276,7 @@
       "length": 124,
       "source_url": "https://files.rcsb.org/download/3ZTZ.pdb",
       "cluster_id": "cl_0003",
-      "split": "test"
+      "split": "smoke"
     },
     {
       "id": "4AFF_A_47_116",
@@ -5328,7 +5328,7 @@
       "length": 91,
       "source_url": "https://files.rcsb.org/download/4N6X.pdb",
       "cluster_id": "cl_0011",
-      "split": "test"
+      "split": "smoke"
     },
     {
       "id": "5B8D_A_1109_1207",
@@ -5380,7 +5380,7 @@
       "length": 113,
       "source_url": "https://files.rcsb.org/download/5FAF.pdb",
       "cluster_id": "cl_0080",
-      "split": "test"
+      "split": "smoke"
     },
     {
       "id": "5J0D_A_1081_1197",
@@ -5458,7 +5458,7 @@
       "length": 80,
       "source_url": "https://files.rcsb.org/download/6FJ7.pdb",
       "cluster_id": "cl_0036",
-      "split": "test"
+      "split": "smoke"
     },
     {
       "id": "6QJK_A_306_402",
@@ -5484,7 +5484,7 @@
       "length": 83,
       "source_url": "https://files.rcsb.org/download/6SID.pdb",
       "cluster_id": "cl_0096",
-      "split": "test"
+      "split": "smoke"
     },
     {
       "id": "6YQN_A_42_166",
