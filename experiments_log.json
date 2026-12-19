@@ -552,7 +552,7 @@
       "e_dev_increment_g": 2.6023421153963552e-05
     }
   ],
-  "cumulative_dev_emissions_g": 0.0009719653841829673,
+  "cumulative_dev_emissions_g": 0.001034527906785077,
   "iterations": [
     {
       "iteration": 0,
@@ -1608,10 +1608,188 @@
       },
       "code_restore_ref": "iter_0_BASELINE",
       "commit_tag": "iter_1_REVERT"
+    },
+    {
+      "iteration": 2,
+      "hypothesis": "Conserver l’architecture iter 0 et les poids float64, mais exécuter les multiplications et activations d’inférence en float32 pour réduire le temps de calcul et la bande passante mémoire.",
+      "decision": "WIN",
+      "model_path": "artifacts/best_model.npz",
+      "parameter_count": 6345,
+      "metrics": {
+        "snr_db": 3.602320703682422,
+        "snr_std_db": 1.6408737511548355,
+        "noisy_snr_db": 1.1472134054843917,
+        "snr_improvement_db": 2.4551072981980298,
+        "snr_improvement_std_db": 3.060787708213757,
+        "test_clips": 1000
+      },
+      "training": {
+        "status": "success",
+        "model_path": "artifacts/candidates/iter2.npz",
+        "config": {
+          "conversion": "float64_weights_float32_inference",
+          "epochs": 0
+        },
+        "model": {
+          "type": "spectral_mask_mlp",
+          "input_dim": 129,
+          "hidden_layers": [
+            24
+          ],
+          "output_dim": 129,
+          "selected_features": null,
+          "activation": "relu",
+          "output_activation": "sigmoid",
+          "inference_dtype": "float32",
+          "parameter_count": 6345
+        },
+        "best_validation_mask_mse": null,
+        "history": [],
+        "carbon": {
+          "project_name": "iter2_float32_conversion",
+          "emissions_g": 6.632773569160943e-08,
+          "energy_kwh": 1.6005727724809226e-09,
+          "duration_s": 1.6255147569991095,
+          "tracker_duration_s": 0.0852902049991826,
+          "cpu_energy_kwh": 3.1705611036159097e-10,
+          "ram_energy_kwh": 1.2835166621193316e-09,
+          "gpu_energy_kwh": 0.0,
+          "cpu_power_w": 2.0,
+          "ram_power_w": 10.0,
+          "cpu_utilization_percent": 0.0,
+          "tracking_mode": "machine",
+          "power_source": "codecarbon_cpu_load_tdp_estimate",
+          "cpu_model": "INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.30GHz",
+          "cpu_count": 5,
+          "country_iso_code": "FRA",
+          "codecarbon_version": "3.3.3",
+          "carbon_intensity_g_per_kwh": 41.44
+        }
+      },
+      "evaluation": {
+        "model_path": "artifacts/candidates/iter2.npz",
+        "model_sha256": "0b4eabede36c4908ec2311c5c4184befaded632d50ae5e040b36de9a30b6fffa",
+        "eval_sha256": "fcc55f35bcf73aa0634be8fcd5fe30fe7ec50f7deb37c6a775709e5019d08256",
+        "model": {
+          "type": "spectral_mask_mlp",
+          "input_dim": 129,
+          "hidden_layers": [
+            24
+          ],
+          "output_dim": 129,
+          "selected_features": null,
+          "activation": "relu",
+          "output_activation": "sigmoid",
+          "inference_dtype": "float32",
+          "parameter_count": 6345
+        },
+        "metrics": {
+          "snr_db": 3.602320703682422,
+          "snr_std_db": 1.6408737511548355,
+          "noisy_snr_db": 1.1472134054843917,
+          "snr_improvement_db": 2.4551072981980298,
+          "snr_improvement_std_db": 3.060787708213757,
+          "test_clips": 1000
+        },
+        "inference": {
+          "clips_per_repeat": 1000,
+          "repeats": 200,
+          "total_inferences": 200000,
+          "emissions_g_per_1000": 3.119537390826919e-07,
+          "energy_kwh_per_1000": 7.527841194080405e-09,
+          "throughput_clips_per_s": 438020.8012579714,
+          "measurement": {
+            "project_name": "inference_1000_clips",
+            "emissions_g": 6.239074781653838e-05,
+            "energy_kwh": 1.505568238816081e-06,
+            "duration_s": 0.4565993199994409,
+            "tracker_duration_s": 0.4468106980002631,
+            "cpu_energy_kwh": 2.6550567770519023e-07,
+            "ram_energy_kwh": 1.2400625611108906e-06,
+            "gpu_energy_kwh": 0.0,
+            "cpu_power_w": 2.070071532453146,
+            "ram_power_w": 10.0,
+            "cpu_utilization_percent": 0.0,
+            "tracking_mode": "machine",
+            "power_source": "codecarbon_cpu_load_tdp_estimate",
+            "cpu_model": "INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.30GHz",
+            "cpu_count": 5,
+            "country_iso_code": "FRA",
+            "codecarbon_version": "3.3.3",
+            "carbon_intensity_g_per_kwh": 41.43999999999999
+          }
+        },
+        "evaluation_total": {
+          "emissions_g": 6.249619486641809e-05,
+          "energy_kwh": 1.5081128104830624e-06,
+          "setup": {
+            "project_name": "eval_setup",
+            "emissions_g": 6.43488839472411e-08,
+            "energy_kwh": 1.5528205585724207e-09,
+            "duration_s": 1.700699805000113,
+            "tracker_duration_s": 0.13904580300004454,
+            "cpu_energy_kwh": 3.170427781798127e-10,
+            "ram_energy_kwh": 1.2357777803926081e-09,
+            "gpu_energy_kwh": 0.0,
+            "cpu_power_w": 2.0,
+            "ram_power_w": 10.0,
+            "cpu_utilization_percent": 0.0,
+            "tracking_mode": "machine",
+            "power_source": "codecarbon_cpu_load_tdp_estimate",
+            "cpu_model": "INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.30GHz",
+            "cpu_count": 5,
+            "country_iso_code": "FRA",
+            "codecarbon_version": "3.3.3",
+            "carbon_intensity_g_per_kwh": 41.43999999999999
+          },
+          "metrics": {
+            "project_name": "eval_metrics",
+            "emissions_g": 4.109816593247363e-08,
+            "energy_kwh": 9.917511084091127e-10,
+            "duration_s": 0.011524028001076658,
+            "tracker_duration_s": 0.0026040939992526546,
+            "cpu_energy_kwh": 2.0312611013650894e-10,
+            "ram_energy_kwh": 7.886249982726036e-10,
+            "gpu_energy_kwh": 0.0,
+            "cpu_power_w": 2.0,
+            "ram_power_w": 10.0,
+            "cpu_utilization_percent": 0.0,
+            "tracking_mode": "machine",
+            "power_source": "codecarbon_cpu_load_tdp_estimate",
+            "cpu_model": "INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.30GHz",
+            "cpu_count": 5,
+            "country_iso_code": "FRA",
+            "codecarbon_version": "3.3.3",
+            "carbon_intensity_g_per_kwh": 41.44
+          }
+        }
+      },
+      "e_dev_increment_g": 6.25625226021097e-05,
+      "e_dev_cumulative_g": 0.001034527906785077,
+      "e_inf_g_per_1000": 3.119537390826919e-07,
+      "e_inf_base_g_per_1000": 1.5849348197487225e-06,
+      "delta_e_inf_g_per_1000": 1.2729810806660306e-06,
+      "break_even_inferences": 812681.2900029955,
+      "carbon_roi_1m_percent": 23.0494675220484,
+      "acceptance": {
+        "max_snr_drop_db": 0.05,
+        "min_inference_emissions_reduction_percent": 10.0,
+        "alternative": "SNR supérieur ou égal avec E_inf inférieur ou égal",
+        "observed_snr_delta_db": 4.094098260409851e-08,
+        "observed_inference_emissions_reduction_percent": 33.71699357599437,
+        "passed": true
+      },
+      "roles": {
+        "researcher": "Conserver l’architecture iter 0 et les poids float64, mais exécuter les multiplications et activations d’inférence en float32 pour réduire le temps de calcul et la bande passante mémoire.",
+        "engineer": "Inférence float32 implémentée dans model.py uniquement ; forward de training et poids sauvegardés conservés en float64. Première tentative réussie.",
+        "carbon_auditor": "Conversion et évaluation à 200 répétitions mesurées avec CodeCarbon ; émissions ajoutées au cumul sans effacer les essais revertés.",
+        "critic": "KEEP : SNR +0.000000041 dB et E_inf réduit de 33.716994 % ; domination du Pareto opérationnel iter 0. Le ROI cumulé conserve le coût sunk des itérations précédentes."
+      },
+      "commit_tag": "iter_2_WIN"
     }
   ],
-  "updated_at": "2026-12-19T19:45:03.688117+00:00",
-  "best_iteration": 0,
+  "updated_at": "2026-12-19T19:46:00.144908+00:00",
+  "best_iteration": 2,
   "measurement_protocol": {
     "authoritative_inference_repeats": 200,
     "clips_per_repeat": 1000,

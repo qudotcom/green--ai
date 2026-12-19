@@ -7,6 +7,7 @@ Mesures CodeCarbon hors ligne, intensité France. `E_dev` inclut les entraîneme
 | Baseline lourde | RÉFÉRENCE | 5.511 | 4.364 | 198017 | n/a | 0.000002 | 0 | n/a | n/a |
 | 0 | BASELINE | 3.602 | 2.455 | 6345 | 0.000801 | 0.000000 | 0.000001 | 719 038 | 39.07 % |
 | 1 | REVERT | 3.740 | 2.592 | 3237 | 0.000972 | 0.000000 | 0.000001 | 890 100 | 12.35 % |
+| 2 | WIN | 3.602 | 2.455 | 6345 | 0.001035 | 0.000000 | 0.000001 | 812 681 | 23.05 % |
 
 **Source d’énergie :** codecarbon_cpu_load_tdp_estimate. Les valeurs sont des estimations CodeCarbon en l’absence de RAPL, pas une mesure directe au wattmètre.
 

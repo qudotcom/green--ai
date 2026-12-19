@@ -5,9 +5,14 @@ import numpy as np
 
 
 class SpectralDenoiser:
-    def __init__(self, weights, biases, hidden_layers, input_dim, feature_indices=None):
+    def __init__(self, weights, biases, hidden_layers, input_dim, feature_indices=None, inference_dtype="float32"):
         self.weights = [np.asarray(weight, dtype=np.float64) for weight in weights]
         self.biases = [np.asarray(bias, dtype=np.float64) for bias in biases]
+        self.inference_dtype = np.dtype(inference_dtype)
+        if self.inference_dtype not in (np.dtype("float32"), np.dtype("float64")):
+            raise ValueError("inference_dtype must be float32 or float64")
+        self._inference_weights = [weight.astype(self.inference_dtype) for weight in self.weights]
+        self._inference_biases = [bias.astype(self.inference_dtype) for bias in self.biases]
         self.hidden_layers = [int(width) for width in hidden_layers]
         self.input_dim = int(input_dim)
         self.feature_indices = None if feature_indices is None else np.asarray(feature_indices, dtype=np.int64)
@@ -44,7 +49,11 @@ class SpectralDenoiser:
         return prediction, activations
 
     def predict_mask(self, features):
-        return self.forward_with_cache(features)[0]
+        activation = self._select_features(features).astype(self.inference_dtype, copy=False)
+        for weight, bias in zip(self._inference_weights[:-1], self._inference_biases[:-1]):
+            activation = np.maximum(activation @ weight + bias, 0.0)
+        logits = activation @ self._inference_weights[-1] + self._inference_biases[-1]
+        return 1.0 / (1.0 + np.exp(-np.clip(logits, -30.0, 30.0)))
 
     def count_parameters(self):
         return int(sum(parameter.size for parameter in [*self.weights, *self.biases]))
@@ -58,6 +67,7 @@ class SpectralDenoiser:
             "selected_features": None if self.feature_indices is None else self.feature_indices.tolist(),
             "activation": "relu",
             "output_activation": "sigmoid",
+            "inference_dtype": self.inference_dtype.name,
             "parameter_count": self.count_parameters(),
         }
 
@@ -81,4 +91,5 @@ class SpectralDenoiser:
                 metadata["hidden_layers"],
                 metadata["input_dim"],
                 metadata.get("selected_features"),
+                metadata.get("inference_dtype", "float32"),
             )
