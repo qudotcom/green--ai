@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "task": "synthetic_audio_denoising_cpu",
+  "created_at": "2026-12-19T17:40:56Z",
+  "country_iso_code": "FRA",
+  "eval_sha256": "fcc55f35bcf73aa0634be8fcd5fe30fe7ec50f7deb37c6a775709e5019d08256",
+  "power_source": "codecarbon_cpu_load_tdp_estimate",
+  "inference_normalization": 1000,
+  "roi_horizon_inferences": 1000000,
+  "role_execution": "sequential_orchestrator_no_subagent_tool",
+  "baseline_heavy": null,
+  "initialization_checks": [],
+  "cumulative_dev_emissions_g": 0.0,
+  "iterations": []
+}
