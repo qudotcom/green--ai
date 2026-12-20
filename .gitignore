@@ -5,6 +5,7 @@ __pycache__/
 data/raw/
 data/cache/
 data/cache_v3/
+data/cache_v4/
 embeddings/
 artifacts/candidates/
 results/raw/

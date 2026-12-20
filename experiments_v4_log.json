@@ -2,27 +2,526 @@
   "schema_version": 1,
   "task": "frugal_650M_quantization_and_fresh_RCSB_holdout_V4",
   "created_at": "2026-12-20T13:58:06.886Z",
-  "updated_at": "2026-12-20T13:58:06.886Z",
-  "status": "protocol_sealed",
+  "updated_at": "2026-12-20T14:39:32.900122+00:00",
+  "status": "candidate_selected_awaiting_holdout",
   "protocol": "PROTOCOL_V4.md",
   "protocol_sha256": "9cb2ef1486ed4ae68758e1d3f99ac4099fb7e0d2eaf4edc51ed11d83db3b1e22",
   "country_iso_code": "FRA",
   "power_source": "codecarbon_cpu_load_tdp_estimate",
   "role_execution": "Researcher, Engineer, Carbon_Auditor and Critic executed sequentially by the orchestrator; no independent subagent tool is available",
   "prior_v1_v2_v3_dev_emissions_g": 2.1932659785531503,
-  "v4_dev_emissions_g": 0.0,
-  "cumulative_dev_emissions_g": 2.1932659785531503,
+  "v4_dev_emissions_g": 0.22812790266649086,
+  "cumulative_dev_emissions_g": 2.4213938812196414,
   "initialization_checks": [],
-  "development_measurements": [],
+  "development_measurements": [
+    {
+      "source": "results/raw/v4_prepare_FP32.json",
+      "category": "quantization_preparation",
+      "status": "success",
+      "emissions_g": 0.0007131072433357697,
+      "carbon": {
+        "project_name": "v4_prepare_FP32",
+        "emissions_g": 0.0007131072433357697,
+        "energy_kwh": 1.7208186373932667e-05,
+        "duration_s": 5.507110213000033,
+        "tracker_duration_s": 3.912648390000072,
+        "cpu_energy_kwh": 6.491791471155092e-06,
+        "ram_energy_kwh": 1.0716394902777576e-05,
+        "gpu_energy_kwh": 0.0,
+        "cpu_power_w": 5.402092573779153,
+        "ram_power_w": 10.0,
+        "cpu_utilization_percent": 36.800000000000004,
+        "tracking_mode": "machine",
+        "power_source": "codecarbon_cpu_load_tdp_estimate",
+        "cpu_model": "INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.30GHz",
+        "cpu_count": 5,
+        "country_iso_code": "FRA",
+        "codecarbon_version": "3.3.3",
+        "carbon_intensity_g_per_kwh": 41.44
+      }
+    },
+    {
+      "source": "results/raw/v4_prepare_INT8-ALL-PC.json",
+      "category": "quantization_preparation",
+      "status": "success",
+      "emissions_g": 0.002130515260094579,
+      "carbon": {
+        "project_name": "v4_prepare_INT8-ALL-PC",
+        "emissions_g": 0.002130515260094579,
+        "energy_kwh": 5.1412047782205095e-05,
+        "duration_s": 15.612132436000024,
+        "tracker_duration_s": 14.04174208500001,
+        "cpu_energy_kwh": 1.2587457471093832e-05,
+        "ram_energy_kwh": 3.882459031111125e-05,
+        "gpu_energy_kwh": 0.0,
+        "cpu_power_w": 3.1551445294728038,
+        "ram_power_w": 10.0,
+        "cpu_utilization_percent": 33.41538461538462,
+        "tracking_mode": "machine",
+        "power_source": "codecarbon_cpu_load_tdp_estimate",
+        "cpu_model": "INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.30GHz",
+        "cpu_count": 5,
+        "country_iso_code": "FRA",
+        "codecarbon_version": "3.3.3",
+        "carbon_intensity_g_per_kwh": 41.44
+      }
+    },
+    {
+      "source": "results/raw/v4_prepare_INT8-ALL.json",
+      "category": "quantization_preparation",
+      "status": "success",
+      "emissions_g": 0.0018357388013036401,
+      "carbon": {
+        "project_name": "v4_prepare_INT8-ALL",
+        "emissions_g": 0.0018357388013036401,
+        "energy_kwh": 4.429871624767472e-05,
+        "duration_s": 13.502611601000012,
+        "tracker_duration_s": 11.921072550999952,
+        "cpu_energy_kwh": 1.1382298572674585e-05,
+        "ram_energy_kwh": 3.291641767500014e-05,
+        "gpu_energy_kwh": 0.0,
+        "cpu_power_w": 3.3286490529910964,
+        "ram_power_w": 10.0,
+        "cpu_utilization_percent": 34.10909090909091,
+        "tracking_mode": "machine",
+        "power_source": "codecarbon_cpu_load_tdp_estimate",
+        "cpu_model": "INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.30GHz",
+        "cpu_count": 5,
+        "country_iso_code": "FRA",
+        "codecarbon_version": "3.3.3",
+        "carbon_intensity_g_per_kwh": 41.44
+      }
+    },
+    {
+      "source": "results/raw/v4_prepare_INT8-FFN.json",
+      "category": "quantization_preparation",
+      "status": "success",
+      "emissions_g": 0.0016083846636677128,
+      "carbon": {
+        "project_name": "v4_prepare_INT8-FFN",
+        "emissions_g": 0.0016083846636677128,
+        "energy_kwh": 3.8812371227502725e-05,
+        "duration_s": 12.297579294999991,
+        "tracker_duration_s": 10.72582605499997,
+        "cpu_energy_kwh": 9.186474813614279e-06,
+        "ram_energy_kwh": 2.962589641388844e-05,
+        "gpu_energy_kwh": 0.0,
+        "cpu_power_w": 2.9813507181748,
+        "ram_power_w": 10.0,
+        "cpu_utilization_percent": 30.630000000000003,
+        "tracking_mode": "machine",
+        "power_source": "codecarbon_cpu_load_tdp_estimate",
+        "cpu_model": "INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.30GHz",
+        "cpu_count": 5,
+        "country_iso_code": "FRA",
+        "codecarbon_version": "3.3.3",
+        "carbon_intensity_g_per_kwh": 41.44
+      }
+    },
+    {
+      "source": "results/raw/v4_reload_INT8-ALL.json",
+      "category": "quantization_preparation",
+      "status": "success",
+      "emissions_g": 0.0012304177416553824,
+      "carbon": {
+        "project_name": "v4_reload_INT8-ALL",
+        "emissions_g": 0.0012304177416553824,
+        "energy_kwh": 2.969154781986927e-05,
+        "duration_s": 9.885636945999977,
+        "tracker_duration_s": 8.27387642099984,
+        "cpu_energy_kwh": 6.910699364313856e-06,
+        "ram_energy_kwh": 2.278084845555542e-05,
+        "gpu_energy_kwh": 0.0,
+        "cpu_power_w": 3.6411753856616214,
+        "ram_power_w": 10.0,
+        "cpu_utilization_percent": 29.125,
+        "tracking_mode": "machine",
+        "power_source": "codecarbon_cpu_load_tdp_estimate",
+        "cpu_model": "INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.30GHz",
+        "cpu_count": 5,
+        "country_iso_code": "FRA",
+        "codecarbon_version": "3.3.3",
+        "carbon_intensity_g_per_kwh": 41.44
+      }
+    },
+    {
+      "source": "results/raw/v4_selection_FP32.json",
+      "category": "selection_evaluation",
+      "status": "success",
+      "emissions_g": 0.10605904532595051,
+      "carbon": {
+        "emissions_g": 0.10605904532595051,
+        "energy_kwh": 0.0025593398968617406
+      }
+    },
+    {
+      "source": "results/raw/v4_selection_INT8-ALL-PC.json",
+      "category": "selection_evaluation",
+      "status": "success",
+      "emissions_g": 0.055883929525922665,
+      "carbon": {
+        "emissions_g": 0.055883929525922665,
+        "energy_kwh": 0.0013485504229228443
+      }
+    },
+    {
+      "source": "results/raw/v4_selection_INT8-ALL.json",
+      "category": "selection_evaluation",
+      "status": "success",
+      "emissions_g": 0.05787897084002051,
+      "carbon": {
+        "emissions_g": 0.05787897084002051,
+        "energy_kwh": 0.001396693311776557
+      }
+    },
+    {
+      "source": "results/raw/v4_unit_tests.json",
+      "category": "unit_tests",
+      "status": "success",
+      "emissions_g": 0.0007877344085512954,
+      "carbon": {
+        "project_name": "v3_full_unit_test_suite",
+        "emissions_g": 0.0007877344085512954,
+        "energy_kwh": 1.9009034955388404e-05,
+        "duration_s": 7.417022538999845,
+        "tracker_duration_s": 5.688344757999857,
+        "cpu_energy_kwh": 3.3397185026109856e-06,
+        "ram_energy_kwh": 1.5669316452777416e-05,
+        "gpu_energy_kwh": 0.0,
+        "cpu_power_w": 2.119998761379239,
+        "ram_power_w": 10.0,
+        "cpu_utilization_percent": 13.6,
+        "tracking_mode": "machine",
+        "power_source": "codecarbon_cpu_load_tdp_estimate",
+        "cpu_model": "INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.30GHz",
+        "cpu_count": 5,
+        "country_iso_code": "FRA",
+        "codecarbon_version": "3.3.3",
+        "carbon_intensity_g_per_kwh": 41.44
+      }
+    },
+    {
+      "source": "results/v4_selection.json",
+      "category": "candidate_selection",
+      "status": "candidate_selected_before_holdout_opening",
+      "emissions_g": 5.885598878436819e-08,
+      "carbon": {
+        "project_name": "v4_candidate_selection",
+        "emissions_g": 5.885598878436819e-08,
+        "energy_kwh": 1.4202699996227844e-09,
+        "duration_s": 1.9126329370001258,
+        "tracker_duration_s": 0.104127612999946,
+        "cpu_energy_kwh": 3.004338888482986e-10,
+        "ram_energy_kwh": 1.1198361107744859e-09,
+        "gpu_energy_kwh": 0.0,
+        "cpu_power_w": 2.0,
+        "ram_power_w": 10.0,
+        "cpu_utilization_percent": 0.0,
+        "tracking_mode": "machine",
+        "power_source": "codecarbon_cpu_load_tdp_estimate",
+        "cpu_model": "INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.30GHz",
+        "cpu_count": 5,
+        "country_iso_code": "FRA",
+        "codecarbon_version": "3.3.3",
+        "carbon_intensity_g_per_kwh": 41.440000000000005
+      }
+    }
+  ],
   "unquantified_costs": [
     "Sandbox restoration and Git recovery before the V4 tracker was initialized",
     "Python virtualenv reconstruction and pip dependency installation",
-    "Hugging Face dataset and checkpoint network downloads; no network emissions are invented"
+    "Hugging Face dataset and checkpoint network downloads; no network emissions are invented",
+    "Interrupted Hugging Face downloads of unused TensorFlow and safetensors formats",
+    "First quantized-artifact reload harness called CarbonMeasurement.summary before tracker shutdown; corrected and rerun",
+    "Third FP16 attempt killed during artifact serialization after prediction; tracker not finalized"
   ],
-  "candidate_selection": null,
+  "candidate_selection": {
+    "schema_version": 1,
+    "created_at": "2026-12-20T14:38:53.990138+00:00",
+    "status": "candidate_selected_before_holdout_opening",
+    "selection_rule": "top-L/5 drop <= 0.02 and lower E_inf; rank by top-L/5, ROC-AUC, then lower E_inf",
+    "validation_record_count": 256,
+    "baseline": {
+      "variant": "FP32",
+      "metrics": {
+        "top_l_long": 0.515266218699983,
+        "top_l_long_std": 0.19983036152888453,
+        "top_l_long_count": 256,
+        "top_l_2_long": 0.6616076702544622,
+        "top_l_2_long_std": 0.23491662828182275,
+        "top_l_2_long_count": 256,
+        "top_l_5_long": 0.7893695506204939,
+        "top_l_5_long_std": 0.245973498143281,
+        "top_l_5_long_count": 256,
+        "roc_auc_long": 0.9137968973406948,
+        "roc_auc_long_std": 0.09552841718558332,
+        "roc_auc_long_count": 249,
+        "average_precision_long": 0.46441571302306006,
+        "average_precision_long_std": 0.17152397881118783,
+        "average_precision_long_count": 249,
+        "protein_count": 256
+      },
+      "inference": {
+        "records": [
+          {
+            "id": "valid-00000-of-00001_00611",
+            "index": 611,
+            "length": 40
+          },
+          {
+            "id": "valid-00000-of-00001_01321",
+            "index": 1321,
+            "length": 90
+          },
+          {
+            "id": "valid-00000-of-00001_00981",
+            "index": 981,
+            "length": 116
+          },
+          {
+            "id": "valid-00000-of-00001_00559",
+            "index": 559,
+            "length": 142
+          },
+          {
+            "id": "valid-00000-of-00001_00805",
+            "index": 805,
+            "length": 166
+          },
+          {
+            "id": "valid-00000-of-00001_00676",
+            "index": 676,
+            "length": 200
+          },
+          {
+            "id": "valid-00000-of-00001_00654",
+            "index": 654,
+            "length": 242
+          },
+          {
+            "id": "valid-00000-of-00001_00606",
+            "index": 606,
+            "length": 275
+          },
+          {
+            "id": "valid-00000-of-00001_01144",
+            "index": 1144,
+            "length": 314
+          },
+          {
+            "id": "valid-00000-of-00001_01462",
+            "index": 1462,
+            "length": 363
+          },
+          {
+            "id": "valid-00000-of-00001_00937",
+            "index": 937,
+            "length": 441
+          },
+          {
+            "id": "valid-00000-of-00001_00813",
+            "index": 813,
+            "length": 1836
+          }
+        ],
+        "repeats": [
+          {
+            "repeat": 1,
+            "seconds": 34.36712234699985,
+            "pair_count": 1924428
+          },
+          {
+            "repeat": 2,
+            "seconds": 35.819257091000054,
+            "pair_count": 1924428
+          },
+          {
+            "repeat": 3,
+            "seconds": 36.98901724699999,
+            "pair_count": 1924428
+          }
+        ],
+        "inference_count": 36,
+        "duration_s": 107.1753966849999,
+        "throughput_proteins_per_s": 0.33589798697743944,
+        "emissions_g_per_1000": 0.7047445048518406,
+        "energy_kwh_per_1000": 0.017006382839088816,
+        "carbon": {
+          "project_name": "v4_inference_FP32",
+          "emissions_g": 0.02537080217466626,
+          "energy_kwh": 0.0006122297822071974,
+          "duration_s": 107.19440816899987,
+          "tracker_duration_s": 107.17912860499996,
+          "cpu_energy_kwh": 0.00031485818277108646,
+          "ram_energy_kwh": 0.0002973715994361113,
+          "gpu_energy_kwh": 0.0,
+          "cpu_power_w": 10.47571029715987,
+          "ram_power_w": 10.0,
+          "cpu_utilization_percent": 77.0766355140187,
+          "tracking_mode": "machine",
+          "power_source": "codecarbon_cpu_load_tdp_estimate",
+          "cpu_model": "INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.30GHz",
+          "cpu_count": 5,
+          "country_iso_code": "FRA",
+          "codecarbon_version": "3.3.3",
+          "carbon_intensity_g_per_kwh": 41.44
+        }
+      },
+      "selection_payload": "results/raw/v4_selection_FP32.json",
+      "selection_payload_sha256": "1232f087b1492e7a217ff3a144e370303b50a37a06176b0d29a84c81bd1a265e"
+    },
+    "selected": {
+      "variant": "INT8-ALL",
+      "top_l_5_long": 0.7890041584122423,
+      "top_l_long": 0.508577160347613,
+      "roc_auc_long": 0.9112360486070299,
+      "average_precision_long": 0.45946098870244206,
+      "top_l_5_drop_vs_FP32": 0.00036539220825160257,
+      "emissions_g_per_1000": 0.4769848280402078,
+      "emissions_reduction_vs_FP32_percent": 32.3180493417987,
+      "throughput_proteins_per_s": 0.5099066020920867,
+      "throughput_speedup_vs_FP32": 1.5180400653199941,
+      "eligible": true,
+      "artifact_path": "data/raw/v4_quantized/INT8-ALL.pt",
+      "artifact_sha256": "08354b2d4284978f11cce35726a6d1dcf37149ab96c0c2d4eac8adea495a27e6",
+      "selection_payload": "results/raw/v4_selection_INT8-ALL.json",
+      "selection_payload_sha256": "44c4505524d961d27932303b734b9524b0828b023a8d745c2322c9bdad2c7dae"
+    },
+    "candidates": [
+      {
+        "variant": "INT8-ALL",
+        "top_l_5_long": 0.7890041584122423,
+        "top_l_long": 0.508577160347613,
+        "roc_auc_long": 0.9112360486070299,
+        "average_precision_long": 0.45946098870244206,
+        "top_l_5_drop_vs_FP32": 0.00036539220825160257,
+        "emissions_g_per_1000": 0.4769848280402078,
+        "emissions_reduction_vs_FP32_percent": 32.3180493417987,
+        "throughput_proteins_per_s": 0.5099066020920867,
+        "throughput_speedup_vs_FP32": 1.5180400653199941,
+        "eligible": true,
+        "artifact_path": "data/raw/v4_quantized/INT8-ALL.pt",
+        "artifact_sha256": "08354b2d4284978f11cce35726a6d1dcf37149ab96c0c2d4eac8adea495a27e6",
+        "selection_payload": "results/raw/v4_selection_INT8-ALL.json",
+        "selection_payload_sha256": "44c4505524d961d27932303b734b9524b0828b023a8d745c2322c9bdad2c7dae"
+      },
+      {
+        "variant": "INT8-ALL-PC",
+        "top_l_5_long": 0.7847532123263763,
+        "top_l_long": 0.5097792707995267,
+        "roc_auc_long": 0.9111164599937254,
+        "average_precision_long": 0.46005427807574867,
+        "top_l_5_drop_vs_FP32": 0.004616338294117561,
+        "emissions_g_per_1000": 0.43873798092529454,
+        "emissions_reduction_vs_FP32_percent": 37.74510082664199,
+        "throughput_proteins_per_s": 0.5569759583779165,
+        "throughput_speedup_vs_FP32": 1.6581699800878107,
+        "eligible": true,
+        "artifact_path": "data/raw/v4_quantized/INT8-ALL-PC.pt",
+        "artifact_sha256": "234a752a9d8138add3264e2a0934f5bc8753fb1302b05cc9e04de0119f297ee5",
+        "selection_payload": "results/raw/v4_selection_INT8-ALL-PC.json",
+        "selection_payload_sha256": "1b5934fce4c94d218ebc0bd5c0b427bd505d9e21dfadb799f783c8633f96a58e"
+      }
+    ],
+    "abandoned_variants": [
+      {
+        "variant": "INT8-FFN",
+        "reason": "Abandoned after three attempts: two OS OOM kills on the 1836-residue validation protein; third attempt invalidated and stopped because its proposed fix touched frozen shared V3 modules",
+        "attempt_paths": [
+          "results/raw/v4_selection_INT8-FFN_attempt1_oom.json",
+          "results/raw/v4_selection_INT8-FFN_attempt2_oom.json",
+          "results/raw/v4_selection_INT8-FFN_attempt3_invalidated.json"
+        ],
+        "metrics_used_for_selection": false,
+        "eligible_for_selection": false
+      },
+      {
+        "variant": "FP16-WEIGHTS",
+        "reason": "Three attempts failed; final attempt predicted successfully but was killed during artifact serialization",
+        "attempt_paths": [
+          "results/raw/v4_prepare_FP16-WEIGHTS_oom_attempt1.json",
+          "results/raw/v4_prepare_FP16-WEIGHTS_oom_attempt2.json",
+          "results/raw/v4_prepare_FP16-WEIGHTS_oom_attempt3.json"
+        ],
+        "last_prediction_max_abs_difference": 7.569789886474609e-06,
+        "eligible_for_selection": false
+      }
+    ],
+    "execution_incidents": [
+      "A short holdout acquisition accidentally overlapped the first INT8-FFN attempt; it was terminated, both attempts were marked unquantified, and no overlapping measurement is used for E_inf",
+      "Shared V3 files contact_head.py and model_v3.py were restored; no V1/V2/V3 code, logs, checkpoints or metrics are changed by V4"
+    ],
+    "fresh_holdout_prediction_metrics_computed": false,
+    "historical_V3_tests_used_for_selection": false,
+    "protocol_sha256": "9cb2ef1486ed4ae68758e1d3f99ac4099fb7e0d2eaf4edc51ed11d83db3b1e22",
+    "quantization_script_sha256": "29a2aaa136df2dfb330065c7ba49add5bcf60e54fbebab69515ac72a1d87ea47",
+    "carbon": {
+      "project_name": "v4_candidate_selection",
+      "emissions_g": 5.885598878436819e-08,
+      "energy_kwh": 1.4202699996227844e-09,
+      "duration_s": 1.9126329370001258,
+      "tracker_duration_s": 0.104127612999946,
+      "cpu_energy_kwh": 3.004338888482986e-10,
+      "ram_energy_kwh": 1.1198361107744859e-09,
+      "gpu_energy_kwh": 0.0,
+      "cpu_power_w": 2.0,
+      "ram_power_w": 10.0,
+      "cpu_utilization_percent": 0.0,
+      "tracking_mode": "machine",
+      "power_source": "codecarbon_cpu_load_tdp_estimate",
+      "cpu_model": "INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.30GHz",
+      "cpu_count": 5,
+      "country_iso_code": "FRA",
+      "codecarbon_version": "3.3.3",
+      "carbon_intensity_g_per_kwh": 41.440000000000005
+    }
+  },
   "holdout": {
     "status": "not_yet_opened",
     "prediction_metrics_computed": false
   },
-  "final_selection": null
+  "final_selection": null,
+  "unquantified_measurements": [
+    {
+      "source": "results/raw/v4_holdout_acquire_attempt1_interrupted.json",
+      "error": "Interrupted to restore sequential measurement after accidental overlap with INT8-FFN selection",
+      "reason": "No finalized emissions tracker"
+    },
+    {
+      "source": "results/raw/v4_prepare_FP16-WEIGHTS_oom_attempt1.json",
+      "error": "Process killed by OS during monolithic dynamic conversion; tracker not finalized",
+      "reason": "No finalized emissions tracker"
+    },
+    {
+      "source": "results/raw/v4_prepare_FP16-WEIGHTS_oom_attempt2.json",
+      "error": "Process killed by OS during module-by-module conversion attempt; tracker not finalized",
+      "reason": "No finalized emissions tracker"
+    },
+    {
+      "source": "results/raw/v4_prepare_FP16-WEIGHTS_oom_attempt3.json",
+      "error": "Process killed by OS during artifact serialization after successful variant prediction; tracker not finalized",
+      "reason": "No finalized emissions tracker"
+    },
+    {
+      "source": "results/raw/v4_selection_INT8-FFN_attempt1_oom.json",
+      "error": "OS killed the process while predicting record 256/256 (length 1836); 255 prediction caches completed",
+      "reason": "No finalized emissions tracker"
+    },
+    {
+      "source": "results/raw/v4_selection_INT8-FFN_attempt2_oom.json",
+      "error": "OS killed a fresh process on record 256/256 (length 1836) while loading 255 valid caches",
+      "reason": "No finalized emissions tracker"
+    },
+    {
+      "source": "results/raw/v4_selection_INT8-FFN_attempt3_invalidated.json",
+      "error": "Stopped and invalidated before completion because the proposed memory fix modified shared V3 modules frozen by PROTOCOL_V4; no metrics from this attempt are used",
+      "reason": "No finalized emissions tracker"
+    }
+  ],
+  "carbon_accounting": {
+    "e_dev_includes": "All finalized measured V4 acquisition, preparation, selection, evaluation, holdout and report costs",
+    "e_inf": "Normalized separately from sequential 12x3 complete-inference benchmarks",
+    "convention": "Benchmarks are included in E_dev and normalized as E_inf; they are not independent physical totals to add",
+    "lower_bound": true
+  }
 }
