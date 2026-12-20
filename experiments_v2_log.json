@@ -2,7 +2,7 @@
   "schema_version": 1,
   "task": "PDB_distogram_PairCNN_V2",
   "created_at": "2026-12-20T01:14:43.747492+00:00",
-  "updated_at": "2026-12-20T01:14:43.752483+00:00",
+  "updated_at": "2026-12-20T01:23:43.404892+00:00",
   "protocol": "PROTOCOL_V2.md",
   "lock_manifest": "eval_v2.lock.json",
   "lock": {
@@ -19,8 +19,8 @@
   "country_iso_code": "FRA",
   "power_source": "codecarbon_cpu_load_tdp_estimate",
   "prior_v1_dev_emissions_g": 0.1373062590154116,
-  "v2_dev_emissions_g": 0.23583337021771875,
-  "cumulative_dev_emissions_g": 0.3731396292331304,
+  "v2_dev_emissions_g": 0.2943081658661306,
+  "cumulative_dev_emissions_g": 0.4316144248815422,
   "initialization_checks": [
     {
       "name": "v2_smoke_train",
@@ -24036,8 +24036,262 @@
     "model_path": "artifacts/best_model_v2.pt",
     "model_sha256": "e5d47d02c40cae220ee9b5596fa11e274dd9052b64083cbdcfc3533153b6bb3f",
     "objective_passed": true,
-    "holdout_opened": false,
-    "reason": "All V2 validation objectives passed; fresh holdout required before confirmatory claims"
+    "holdout_opened": true,
+    "reason": "All V2 validation objectives passed; fresh holdout required before confirmatory claims",
+    "holdout_opened_at": "2026-12-20T01:23:43.404892+00:00"
   },
-  "final_selection": null
+  "final_selection": null,
+  "holdout_v2_preparation": {
+    "status": "opened",
+    "opened_at": "2026-12-20T01:23:43.404892+00:00",
+    "identity_threshold_exclusive": 0.3,
+    "acquisition": {
+      "start": 600,
+      "requested": 600,
+      "total_count": 5891,
+      "downloaded": 1136,
+      "failures": [
+        {
+          "pdb_id": "7P6V",
+          "error": "HTTPError: 404 Client Error: Not Found for url: https://files.rcsb.org/download/7P6V.pdb"
+        },
+        {
+          "pdb_id": "7QF4",
+          "error": "HTTPError: 404 Client Error: Not Found for url: https://files.rcsb.org/download/7QF4.pdb"
+        },
+        {
+          "pdb_id": "8YME",
+          "error": "HTTPError: 404 Client Error: Not Found for url: https://files.rcsb.org/download/8YME.pdb"
+        },
+        {
+          "pdb_id": "9PG4",
+          "error": "HTTPError: 404 Client Error: Not Found for url: https://files.rcsb.org/download/9PG4.pdb"
+        },
+        {
+          "pdb_id": "9GYL",
+          "error": "HTTPError: 404 Client Error: Not Found for url: https://files.rcsb.org/download/9GYL.pdb"
+        },
+        {
+          "pdb_id": "29LY",
+          "error": "HTTPError: 404 Client Error: Not Found for url: https://files.rcsb.org/download/29LY.pdb"
+        },
+        {
+          "pdb_id": "29MC",
+          "error": "HTTPError: 404 Client Error: Not Found for url: https://files.rcsb.org/download/29MC.pdb"
+        },
+        {
+          "pdb_id": "29MD",
+          "error": "HTTPError: 404 Client Error: Not Found for url: https://files.rcsb.org/download/29MD.pdb"
+        },
+        {
+          "pdb_id": "6ZF9",
+          "error": "HTTPError: 404 Client Error: Not Found for url: https://files.rcsb.org/download/6ZF9.pdb"
+        },
+        {
+          "pdb_id": "7B21",
+          "error": "HTTPError: 404 Client Error: Not Found for url: https://files.rcsb.org/download/7B21.pdb"
+        },
+        {
+          "pdb_id": "7NMC",
+          "error": "HTTPError: 404 Client Error: Not Found for url: https://files.rcsb.org/download/7NMC.pdb"
+        },
+        {
+          "pdb_id": "7NMO",
+          "error": "HTTPError: 404 Client Error: Not Found for url: https://files.rcsb.org/download/7NMO.pdb"
+        },
+        {
+          "pdb_id": "7NMT",
+          "error": "HTTPError: 404 Client Error: Not Found for url: https://files.rcsb.org/download/7NMT.pdb"
+        },
+        {
+          "pdb_id": "9YBV",
+          "error": "HTTPError: 404 Client Error: Not Found for url: https://files.rcsb.org/download/9YBV.pdb"
+        },
+        {
+          "pdb_id": "8VPY",
+          "error": "HTTPError: 404 Client Error: Not Found for url: https://files.rcsb.org/download/8VPY.pdb"
+        },
+        {
+          "pdb_id": "9QNV",
+          "error": "HTTPError: 404 Client Error: Not Found for url: https://files.rcsb.org/download/9QNV.pdb"
+        },
+        {
+          "pdb_id": "7AV9",
+          "error": "HTTPError: 404 Client Error: Not Found for url: https://files.rcsb.org/download/7AV9.pdb"
+        },
+        {
+          "pdb_id": "8RF3",
+          "error": "HTTPError: 404 Client Error: Not Found for url: https://files.rcsb.org/download/8RF3.pdb"
+        },
+        {
+          "pdb_id": "7NN5",
+          "error": "HTTPError: 404 Client Error: Not Found for url: https://files.rcsb.org/download/7NN5.pdb"
+        },
+        {
+          "pdb_id": "32SC",
+          "error": "HTTPError: 404 Client Error: Not Found for url: https://files.rcsb.org/download/32SC.pdb"
+        },
+        {
+          "pdb_id": "6TVU",
+          "error": "HTTPError: 404 Client Error: Not Found for url: https://files.rcsb.org/download/6TVU.pdb"
+        },
+        {
+          "pdb_id": "7NMY",
+          "error": "HTTPError: 404 Client Error: Not Found for url: https://files.rcsb.org/download/7NMY.pdb"
+        },
+        {
+          "pdb_id": "9FJ7",
+          "error": "HTTPError: 404 Client Error: Not Found for url: https://files.rcsb.org/download/9FJ7.pdb"
+        },
+        {
+          "pdb_id": "9FWX",
+          "error": "HTTPError: 404 Client Error: Not Found for url: https://files.rcsb.org/download/9FWX.pdb"
+        },
+        {
+          "pdb_id": "6Z7M",
+          "error": "HTTPError: 404 Client Error: Not Found for url: https://files.rcsb.org/download/6Z7M.pdb"
+        },
+        {
+          "pdb_id": "9LYG",
+          "error": "HTTPError: 404 Client Error: Not Found for url: https://files.rcsb.org/download/9LYG.pdb"
+        },
+        {
+          "pdb_id": "8V92",
+          "error": "HTTPError: 404 Client Error: Not Found for url: https://files.rcsb.org/download/8V92.pdb"
+        },
+        {
+          "pdb_id": "6SWN",
+          "error": "HTTPError: 404 Client Error: Not Found for url: https://files.rcsb.org/download/6SWN.pdb"
+        },
+        {
+          "pdb_id": "7NPZ",
+          "error": "HTTPError: 404 Client Error: Not Found for url: https://files.rcsb.org/download/7NPZ.pdb"
+        },
+        {
+          "pdb_id": "9GET",
+          "error": "HTTPError: 404 Client Error: Not Found for url: https://files.rcsb.org/download/9GET.pdb"
+        },
+        {
+          "pdb_id": "6TPZ",
+          "error": "HTTPError: 404 Client Error: Not Found for url: https://files.rcsb.org/download/6TPZ.pdb"
+        },
+        {
+          "pdb_id": "7NQ0",
+          "error": "HTTPError: 404 Client Error: Not Found for url: https://files.rcsb.org/download/7NQ0.pdb"
+        },
+        {
+          "pdb_id": "8BXV",
+          "error": "HTTPError: 404 Client Error: Not Found for url: https://files.rcsb.org/download/8BXV.pdb"
+        },
+        {
+          "pdb_id": "8BXW",
+          "error": "HTTPError: 404 Client Error: Not Found for url: https://files.rcsb.org/download/8BXW.pdb"
+        },
+        {
+          "pdb_id": "8PXA",
+          "error": "HTTPError: 404 Client Error: Not Found for url: https://files.rcsb.org/download/8PXA.pdb"
+        },
+        {
+          "pdb_id": "9QRK",
+          "error": "HTTPError: 404 Client Error: Not Found for url: https://files.rcsb.org/download/9QRK.pdb"
+        },
+        {
+          "pdb_id": "9F1L",
+          "error": "HTTPError: 404 Client Error: Not Found for url: https://files.rcsb.org/download/9F1L.pdb"
+        },
+        {
+          "pdb_id": "7P6W",
+          "error": "HTTPError: 404 Client Error: Not Found for url: https://files.rcsb.org/download/7P6W.pdb"
+        }
+      ],
+      "carbon": {
+        "project_name": "rcsb_acquisition_page_600",
+        "emissions_g": 0.055114263447945525,
+        "energy_kwh": 0.0013299773998056354,
+        "duration_s": 400.83657649400266,
+        "tracker_duration_s": 399.2358500299997,
+        "cpu_energy_kwh": 0.0002217499722556924,
+        "ram_energy_kwh": 0.0011082274275499408,
+        "gpu_energy_kwh": 0.0,
+        "cpu_power_w": 2.000131394668468,
+        "ram_power_w": 10.0,
+        "cpu_utilization_percent": 0.20100250626566415,
+        "tracking_mode": "machine",
+        "power_source": "codecarbon_cpu_load_tdp_estimate",
+        "cpu_model": "INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.30GHz",
+        "cpu_count": 5,
+        "country_iso_code": "FRA",
+        "codecarbon_version": "3.3.3",
+        "carbon_intensity_g_per_kwh": 41.44
+      }
+    },
+    "failed_preparation": {
+      "error": "RuntimeError: Only 20 independent V2 holdout proteins available",
+      "carbon": {
+        "project_name": "holdout_v2_preparation",
+        "emissions_g": 0.0011814643757542642,
+        "energy_kwh": 2.851024072766082e-05,
+        "duration_s": 10.091435869002453,
+        "tracker_duration_s": 8.537408877000416,
+        "cpu_energy_kwh": 5.062073122109282e-06,
+        "ram_energy_kwh": 2.3448167605551538e-05,
+        "gpu_energy_kwh": 0.0,
+        "cpu_power_w": 2.1338510088259097,
+        "ram_power_w": 10.0,
+        "cpu_utilization_percent": 23.875,
+        "tracking_mode": "machine",
+        "power_source": "codecarbon_cpu_load_tdp_estimate",
+        "cpu_model": "INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.30GHz",
+        "cpu_count": 5,
+        "country_iso_code": "FRA",
+        "codecarbon_version": "3.3.3",
+        "carbon_intensity_g_per_kwh": 41.43999999999999
+      }
+    },
+    "successful_preparation": {
+      "development_proteins": 288,
+      "holdout_proteins": 96,
+      "reference_max_identity": 0.2990654205607477,
+      "internal_max_identity": 0.2924528301886793,
+      "length_stats": {
+        "count": 96,
+        "mean": 92.39583333333333,
+        "std": 17.3045509227743,
+        "min": 64,
+        "max": 123
+      },
+      "carbon": {
+        "project_name": "holdout_v2_preparation",
+        "emissions_g": 0.0021790678247120706,
+        "energy_kwh": 5.258368302876619e-05,
+        "duration_s": 17.369225965001533,
+        "tracker_duration_s": 15.77431125700241,
+        "cpu_energy_kwh": 9.32431560652464e-06,
+        "ram_energy_kwh": 4.325936742224156e-05,
+        "gpu_energy_kwh": 0.0,
+        "cpu_power_w": 2.1381685203621323,
+        "ram_power_w": 10.0,
+        "cpu_utilization_percent": 18.793333333333333,
+        "tracking_mode": "machine",
+        "power_source": "codecarbon_cpu_load_tdp_estimate",
+        "cpu_model": "INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.30GHz",
+        "cpu_count": 5,
+        "country_iso_code": "FRA",
+        "codecarbon_version": "3.3.3",
+        "carbon_intensity_g_per_kwh": 41.43999999999999
+      }
+    },
+    "dataset": {
+      "data_dir": "data/holdout_v2",
+      "split": "test",
+      "protein_count": 96,
+      "proteins_sha256": "b61322b54d0ebe3b26dd78f6647efb8fae1d2ec75563e25e1f84dfd746ef1a57",
+      "proteins_json_sha256": "f13ccb773c32eb3666f1a63412f1d310a1bbd44e60d7dac97cc842924c1649c4",
+      "splits_sha256": "a10dacdb16de0b4ca34cbfdd253209e99f29272965b377f500d505d7bf9fd676",
+      "reference_max_identity": 0.2990654205607477,
+      "internal_max_identity": 0.2924528301886793
+    },
+    "emissions_increment_g": 0.05847479564841186,
+    "model_changes_after_opening_allowed": false
+  }
 }
