@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "task": "frugal_650M_quantization_and_fresh_RCSB_holdout_V4",
+  "created_at": "2026-12-20T13:58:06.886Z",
+  "updated_at": "2026-12-20T13:58:06.886Z",
+  "status": "protocol_sealed",
+  "protocol": "PROTOCOL_V4.md",
+  "protocol_sha256": "9cb2ef1486ed4ae68758e1d3f99ac4099fb7e0d2eaf4edc51ed11d83db3b1e22",
+  "country_iso_code": "FRA",
+  "power_source": "codecarbon_cpu_load_tdp_estimate",
+  "role_execution": "Researcher, Engineer, Carbon_Auditor and Critic executed sequentially by the orchestrator; no independent subagent tool is available",
+  "prior_v1_v2_v3_dev_emissions_g": 2.1932659785531503,
+  "v4_dev_emissions_g": 0.0,
+  "cumulative_dev_emissions_g": 2.1932659785531503,
+  "initialization_checks": [],
+  "development_measurements": [],
+  "unquantified_costs": [
+    "Sandbox restoration and Git recovery before the V4 tracker was initialized",
+    "Python virtualenv reconstruction and pip dependency installation",
+    "Hugging Face dataset and checkpoint network downloads; no network emissions are invented"
+  ],
+  "candidate_selection": null,
+  "holdout": {
+    "status": "not_yet_opened",
+    "prediction_metrics_computed": false
+  },
+  "final_selection": null
+}
