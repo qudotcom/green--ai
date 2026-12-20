@@ -1,8 +1,25 @@
 # Green AI — distogrammes de protéines avec ESM-2 et PairCNN frugal
 
-Benchmark réel et reproductible de prédiction de **distogrammes Cα à 8 classes** à partir de séquences protéiques. La V2 compare des encodeurs ESM-2 gelés et une tête à convolutions de paires, tout en mesurant séparément le coût de R&D et le coût d’inférence avec CodeCarbon.
+Benchmark réel et reproductible de prédiction structurale à partir de séquences protéiques. La V2 compare des encodeurs ESM-2 gelés et une tête à convolutions de paires sur des distogrammes Cα à 8 classes ; la V3 passe aux contacts binaires Cα < 8 Å sur trRosetta et CASP16. Chaque version mesure séparément le coût de R&D et le coût d’inférence avec CodeCarbon.
 
-Ce projet ne réimplémente ni AlphaFold ni ESMFold : il isole le compromis précision/énergie d’une tâche structurale définie, sur de petites protéines X-ray.
+Ce projet ne réimplémente ni AlphaFold ni ESMFold : il isole le compromis précision/énergie de tâches structurales définies. V1/V2 utilisent de petites protéines X-ray ; V3 utilise les splits trRosetta à grande échelle et un holdout CASP16 validé contre des PDB natifs.
+
+## Résultat V3 grande échelle — trRosetta et CASP16, décision REVERT
+
+La V3 évalue de vrais contacts **Cα < 8 Å depuis la séquence seule**, sans MSA ni template, sur **12 041 protéines train**, **1 505 validation** et **1 505 test** trRosetta, puis sur **35 lignes CASP16 vérifiées / 16 cibles natives uniques**. Le candidat `supervised_150M` epoch 5 a été sélectionné sur 256 validations et commité dans `d49c46c` **avant** toute métrique test ou CASP16.
+
+| Périmètre | Candidat 150M top-L/5 | 650M top-L/5 | Candidat ROC-AUC | 650M ROC-AUC |
+|---|---:|---:|---:|---:|
+| Test direct, 256 protéines | 0,6153 | **0,7606** | **0,8802** | 0,9166 |
+| CASP16, macro 16 cibles | 0,4021 | **0,4700** | 0,8745 | **0,8762** |
+| Test complet, 1 505 protéines | 0,6618 | non évalué sur ce périmètre | 0,8854 | non évalué sur ce périmètre |
+
+- **Décision pré-enregistrée : REVERT.** Les écarts top-L/5 contre le 650M sont de **−0,1453** sur le test direct et **−0,0680** sur CASP16, au-delà de la tolérance de 0,02 ; le critère étendu échoue également. Le candidat n’est pas promu et aucune nouvelle itération n’a été lancée après l’ouverture des holdouts.
+- Le compromis carbone est réel : E_inf **0,287461 contre 0,548679 gCO2eq/1 000 inférences** (**−47,61 %**), débit **1,90× supérieur**, et **147 729 202 contre 649 401 642 paramètres** (**−77,25 %**). Cela ne compense pas la perte de précision selon le protocole.
+- Signaux secondaires honnêtes : sur CASP16, le ROC-AUC du candidat est proche du 650M ; dans le sous-groupe d’identité < 0,30 (**12 cibles**), il est de **0,87308 contre 0,87101**, tandis que le top-L/5 reste inférieur (**0,38775 contre 0,44565**). Ces résultats secondaires n’ont servi à aucun ajustement.
+- Dernier journal carbone : E_dev V3 **1,731063 gCO2eq**, cumul V1+V2+V3 **2,193266 gCO2eq**, break-even V3 **6 627 inférences**, ROI à 1M **14 990,05 %**. Le ROI ne change pas la décision scientifique. Le journal fait autorité sur les snapshots des figures.
+
+Livrables : [`README_V3.md`](README_V3.md), [`results/v3_dashboard.md`](results/v3_dashboard.md), [`results/v3_final_report.json`](results/v3_final_report.json), [`experiments_v3_log.json`](experiments_v3_log.json), [`results/v3_performance_carbon_roi.png`](results/v3_performance_carbon_roi.png), [`results/v3_validation_selection.png`](results/v3_validation_selection.png) et [`results/v3_audit.json`](results/v3_audit.json) (**364 contrôles réussis**). Les sections ci-dessous décrivent les expériences V1/V2 historiques, avec leurs propres datasets et protocoles gelés.
 
 ## Résultat confirmatoire V2 — nouveau holdout de 96 protéines
 

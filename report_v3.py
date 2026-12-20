@@ -7,6 +7,7 @@ from pathlib import Path
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from matplotlib.ticker import NullFormatter
 import numpy as np
 
 from carbon_utils import CarbonMeasurement, carbon_roi_metrics, save_json, sha256_file
@@ -282,13 +283,25 @@ def make_figures(report, output_dir):
                 zorder=4 if candidate else 3,
             )
             short_label = "Candidat" if candidate else row["model_key"].replace("esm2_", "")
-            axis.annotate(short_label, (x, y), xytext=(5, 5), textcoords="offset points", fontsize=9)
+            if candidate:
+                offset = (-96, 20)
+            elif row["model_key"] == "esm2_150M":
+                offset = (16, -26)
+            elif row["model_key"] == "esm2_650M":
+                offset = (-42, 10)
+            else:
+                offset = (6, 6)
+            axis.annotate(short_label, (x, y), xytext=offset, textcoords="offset points", fontsize=9)
         axis.set_xscale("log")
+        axis.set_xlim(0.04, 0.8)
+        axis.set_xticks([0.05, 0.1, 0.2, 0.5])
+        axis.set_xticklabels(["0,05", "0,10", "0,20", "0,50"])
+        axis.xaxis.set_minor_formatter(NullFormatter())
         axis.set_xlabel("E_inf (gCO2eq / 1 000 inférences, échelle log)")
         axis.set_ylabel("Top-L/5 long-range")
         axis.set_title(title)
         axis.grid(True, which="both", alpha=0.25)
-        axis.set_ylim(bottom=0.0)
+        axis.set_ylim(0.0, max(row["metrics"]["top_l_5_long"] for row in report[key]) + 0.10)
     roi_values = [
         report["final_selection"]["roi_v3"]["carbon_roi_1m_percent"],
         report["final_selection"]["roi_cumulative"]["carbon_roi_1m_percent"],
@@ -305,9 +318,10 @@ def make_figures(report, output_dir):
     fig.suptitle(f"Green AI V3 — décision {report['final_selection']['decision']}", fontsize=15, fontweight="bold")
     fig.tight_layout()
     performance = save_figure_deterministic(fig, Path(output_dir) / "v3_performance_carbon_roi")
-    fig, axis = plt.subplots(figsize=(9, 5.5))
+    fig, (axis, zoom) = plt.subplots(1, 2, figsize=(13, 5.5), gridspec_kw={"width_ratios": [1.35, 1.0]})
     experiments = sorted({row["experiment"] for row in report["selection"]["candidates"]})
-    for experiment in experiments:
+    styles = [("--", "s"), (":", "^"), ("-.", "D"), ("-", "o")]
+    for experiment, (linestyle, marker) in zip(experiments, styles):
         rows = sorted(
             [row for row in report["selection"]["candidates"] if row["experiment"] == experiment],
             key=lambda row: row["epoch"],
@@ -315,10 +329,22 @@ def make_figures(report, output_dir):
         axis.plot(
             [row["epoch"] for row in rows],
             [row["top_l_5_long"] for row in rows],
-            marker="o",
+            marker=marker,
+            linestyle=linestyle,
+            markersize=6,
             linewidth=2,
             label=experiment,
         )
+        if "35M" in experiment:
+            zoom.plot(
+                [row["epoch"] for row in rows],
+                [row["top_l_5_long"] for row in rows],
+                marker=marker,
+                linestyle=linestyle,
+                markersize=7,
+                linewidth=2,
+                label=experiment,
+            )
     selected = report["selection"]["selected"]
     axis.scatter(
         selected["epoch"],
@@ -335,8 +361,15 @@ def make_figures(report, output_dir):
     axis.set_ylabel("Top-L/5 long-range — 256 validations")
     axis.set_title("Sélection pré-holdout, sans lecture du test ni de CASP16")
     axis.grid(True, alpha=0.25)
-    axis.legend(fontsize=8)
-    fig.tight_layout()
+    zoom.set_xticks([5, 10, 20])
+    zoom.set_ylim(0.5075, 0.5125)
+    zoom.set_xlabel("Époque")
+    zoom.set_ylabel("Top-L/5")
+    zoom.set_title("Zoom sur les deux candidats 35M")
+    zoom.grid(True, alpha=0.25)
+    handles, labels = axis.get_legend_handles_labels()
+    fig.legend(handles, labels, fontsize=8, loc="lower center", bbox_to_anchor=(0.5, -0.08), ncol=3)
+    fig.tight_layout(rect=(0.0, 0.08, 1.0, 1.0))
     validation = save_figure_deterministic(fig, Path(output_dir) / "v3_validation_selection")
     return {"performance_carbon_roi": performance, "validation_selection": validation}
 

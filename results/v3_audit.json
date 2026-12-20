@@ -1,0 +1,1908 @@
+{
+  "status": "passed",
+  "check_count": 364,
+  "failure_count": 0,
+  "computed": {
+    "v3_dev_emissions_g": 1.7310626425679017,
+    "cumulative_dev_emissions_g": 2.1932659785531503,
+    "primary_criterion_passed": false,
+    "extended_criterion_passed": false,
+    "decision": "REVERT",
+    "roi_v3": {
+      "delta_e_inf_g_per_1000": 0.26121814420370953,
+      "break_even_inferences": 6626.885157020111,
+      "carbon_roi_1m_percent": 14990.04571990601
+    }
+  },
+  "checks": [
+    {
+      "name": "protocol_frozen_hash",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "v1_eval_lock",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "v2_lock_eval_v2.py",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "v2_lock_model_v2.py",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "v2_lock_train_v2.py",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "v2_lock_eval.py",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "v2_lock_esm_utils.py",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "v2_lock_data/dataset.py",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "v3_carbon_sum",
+      "passed": true,
+      "details": {
+        "actual": 1.7310626425679017,
+        "expected": 1.7310626425679017
+      }
+    },
+    {
+      "name": "cumulative_carbon_sum",
+      "passed": true,
+      "details": {
+        "actual": 2.1932659785531503,
+        "expected": 2.1932659785531503
+      }
+    },
+    {
+      "name": "carbon_dedup_results/raw/v3_benchmark_sample_35M.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v3_benchmark_sample_35M.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v3_benchmark_sample_35M.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v3_benchmark_sample_8M.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v3_benchmark_sample_8M.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v3_benchmark_sample_8M.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v3_extract_predict_casp16_esm2_150M_direct.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v3_extract_predict_casp16_esm2_150M_direct.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v3_extract_predict_casp16_esm2_150M_direct.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v3_extract_predict_casp16_esm2_35M_direct.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v3_extract_predict_casp16_esm2_35M_direct.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v3_extract_predict_casp16_esm2_35M_direct.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v3_extract_predict_casp16_esm2_650M_direct.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v3_extract_predict_casp16_esm2_650M_direct.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v3_extract_predict_casp16_esm2_650M_direct.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v3_extract_predict_casp16_esm2_8M_direct.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v3_extract_predict_casp16_esm2_8M_direct.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v3_extract_predict_casp16_esm2_8M_direct.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v3_extract_predict_test_candidate_full.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v3_extract_predict_test_candidate_full.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v3_extract_predict_test_candidate_full.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v3_extract_predict_test_esm2_150M_direct.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v3_extract_predict_test_esm2_150M_direct.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v3_extract_predict_test_esm2_150M_direct.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v3_extract_predict_test_esm2_35M_direct.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v3_extract_predict_test_esm2_35M_direct.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v3_extract_predict_test_esm2_35M_direct.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v3_extract_predict_test_esm2_650M_direct.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v3_extract_predict_test_esm2_650M_direct.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v3_extract_predict_test_esm2_650M_direct.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v3_extract_predict_test_esm2_8M_direct.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v3_extract_predict_test_esm2_8M_direct.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v3_extract_predict_test_esm2_8M_direct.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v3_extract_predict_valid_candidate_full.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v3_extract_predict_valid_candidate_full.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v3_extract_predict_valid_candidate_full.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v3_extract_predict_valid_distill_35M_from_650M.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v3_extract_predict_valid_distill_35M_from_650M.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v3_extract_predict_valid_distill_35M_from_650M.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v3_extract_predict_valid_supervised_150M.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v3_extract_predict_valid_supervised_150M.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v3_extract_predict_valid_supervised_150M.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v3_extract_predict_valid_supervised_35M.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v3_extract_predict_valid_supervised_35M.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v3_extract_predict_valid_supervised_35M.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v3_extract_predict_valid_supervised_8M.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v3_extract_predict_valid_supervised_8M.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v3_extract_predict_valid_supervised_8M.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v3_extract_sample_150M_train.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v3_extract_sample_150M_train.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v3_extract_sample_150M_train.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v3_extract_sample_35M_train.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v3_extract_sample_35M_train.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v3_extract_sample_35M_train.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v3_extract_sample_8M_train.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v3_extract_sample_8M_train.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v3_extract_sample_8M_train.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v3_extract_teacher_650M_train.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v3_extract_teacher_650M_train.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v3_extract_teacher_650M_train.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v3_final_metrics_casp16_esm2_150M_direct.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v3_final_metrics_casp16_esm2_150M_direct.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v3_final_metrics_casp16_esm2_150M_direct.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v3_final_metrics_casp16_esm2_35M_direct.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v3_final_metrics_casp16_esm2_35M_direct.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v3_final_metrics_casp16_esm2_35M_direct.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v3_final_metrics_casp16_esm2_650M_direct.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v3_final_metrics_casp16_esm2_650M_direct.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v3_final_metrics_casp16_esm2_650M_direct.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v3_final_metrics_casp16_esm2_8M_direct.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v3_final_metrics_casp16_esm2_8M_direct.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v3_final_metrics_casp16_esm2_8M_direct.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v3_final_metrics_test_esm2_150M_candidate_full.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v3_final_metrics_test_esm2_150M_candidate_full.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v3_final_metrics_test_esm2_150M_candidate_full.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v3_final_metrics_test_esm2_150M_direct.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v3_final_metrics_test_esm2_150M_direct.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v3_final_metrics_test_esm2_150M_direct.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v3_final_metrics_test_esm2_35M_direct.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v3_final_metrics_test_esm2_35M_direct.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v3_final_metrics_test_esm2_35M_direct.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v3_final_metrics_test_esm2_650M_direct.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v3_final_metrics_test_esm2_650M_direct.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v3_final_metrics_test_esm2_650M_direct.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v3_final_metrics_test_esm2_8M_direct.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v3_final_metrics_test_esm2_8M_direct.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v3_final_metrics_test_esm2_8M_direct.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v3_final_metrics_valid_esm2_150M_candidate_full.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v3_final_metrics_valid_esm2_150M_candidate_full.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v3_final_metrics_valid_esm2_150M_candidate_full.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v3_inference_esm2_150M_candidate.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v3_inference_esm2_150M_candidate.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v3_inference_esm2_150M_candidate.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v3_inference_esm2_150M_official.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v3_inference_esm2_150M_official.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v3_inference_esm2_150M_official.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v3_inference_esm2_35M_official.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v3_inference_esm2_35M_official.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v3_inference_esm2_35M_official.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v3_inference_esm2_650M_official.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v3_inference_esm2_650M_official.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v3_inference_esm2_650M_official.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v3_inference_esm2_8M_official.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v3_inference_esm2_8M_official.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v3_inference_esm2_8M_official.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v3_inference_synthetic_candidate_smoke.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v3_inference_synthetic_candidate_smoke.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v3_inference_synthetic_candidate_smoke.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v3_inference_synthetic_official_smoke.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v3_inference_synthetic_official_smoke.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v3_inference_synthetic_official_smoke.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v3_report_generation.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v3_report_generation.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v3_report_generation.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v3_report_generation_initial.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v3_report_generation_initial.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v3_report_generation_initial.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v3_report_generation_layout1.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v3_report_generation_layout1.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v3_report_generation_layout1.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v3_report_synthetic_smoke.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v3_report_synthetic_smoke.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v3_report_synthetic_smoke.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v3_selection_metrics_distill_35M_from_650M.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v3_selection_metrics_distill_35M_from_650M.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v3_selection_metrics_distill_35M_from_650M.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v3_selection_metrics_supervised_150M.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v3_selection_metrics_supervised_150M.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v3_selection_metrics_supervised_150M.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v3_selection_metrics_supervised_35M.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v3_selection_metrics_supervised_35M.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v3_selection_metrics_supervised_35M.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v3_selection_metrics_supervised_8M.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v3_selection_metrics_supervised_8M.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v3_selection_metrics_supervised_8M.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v3_smoke_predict.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v3_smoke_predict.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v3_smoke_predict.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v3_smoke_sample.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v3_smoke_sample.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v3_smoke_sample.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v3_smoke_teacher.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v3_smoke_teacher.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v3_smoke_teacher.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v3_train_distill_35M_from_650M.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v3_train_distill_35M_from_650M.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v3_train_distill_35M_from_650M.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v3_train_supervised_150M.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v3_train_supervised_150M.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v3_train_supervised_150M.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v3_train_supervised_35M.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v3_train_supervised_35M.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v3_train_supervised_35M.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v3_train_supervised_8M.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v3_train_supervised_8M.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v3_train_supervised_8M.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v3_unit_tests.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v3_unit_tests.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v3_unit_tests.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v3_unit_tests_failed_numpy_numel.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v3_unit_tests_failed_numpy_numel.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v3_unit_tests_failed_numpy_numel.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/v3_casp16_identity_audit.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/v3_casp16_identity_audit.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/v3_casp16_identity_audit.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/v3_selection.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/v3_selection.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/v3_selection.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_lower_bound_declared",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "selection_holdout_flags_false",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "selection_256",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "selection_12_candidates",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "selection_ranking_recomputed",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "checkpoint_hash_supervised_150M_5",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "checkpoint_optimizer_supervised_150M_5",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "checkpoint_train_scope_supervised_150M_5",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "checkpoint_standardization_supervised_150M_5",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "checkpoint_hash_supervised_150M_20",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "checkpoint_optimizer_supervised_150M_20",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "checkpoint_train_scope_supervised_150M_20",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "checkpoint_standardization_supervised_150M_20",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "checkpoint_hash_supervised_150M_10",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "checkpoint_optimizer_supervised_150M_10",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "checkpoint_train_scope_supervised_150M_10",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "checkpoint_standardization_supervised_150M_10",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "checkpoint_hash_supervised_35M_10",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "checkpoint_optimizer_supervised_35M_10",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "checkpoint_train_scope_supervised_35M_10",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "checkpoint_standardization_supervised_35M_10",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "checkpoint_hash_supervised_35M_20",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "checkpoint_optimizer_supervised_35M_20",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "checkpoint_train_scope_supervised_35M_20",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "checkpoint_standardization_supervised_35M_20",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "checkpoint_hash_distill_35M_from_650M_10",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "checkpoint_optimizer_distill_35M_from_650M_10",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "checkpoint_train_scope_distill_35M_from_650M_10",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "checkpoint_standardization_distill_35M_from_650M_10",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "checkpoint_teacher_10",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "checkpoint_hash_distill_35M_from_650M_5",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "checkpoint_optimizer_distill_35M_from_650M_5",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "checkpoint_train_scope_distill_35M_from_650M_5",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "checkpoint_standardization_distill_35M_from_650M_5",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "checkpoint_teacher_5",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "checkpoint_hash_supervised_35M_5",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "checkpoint_optimizer_supervised_35M_5",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "checkpoint_train_scope_supervised_35M_5",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "checkpoint_standardization_supervised_35M_5",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "checkpoint_hash_distill_35M_from_650M_20",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "checkpoint_optimizer_distill_35M_from_650M_20",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "checkpoint_train_scope_distill_35M_from_650M_20",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "checkpoint_standardization_distill_35M_from_650M_20",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "checkpoint_teacher_20",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "checkpoint_hash_supervised_8M_10",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "checkpoint_optimizer_supervised_8M_10",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "checkpoint_train_scope_supervised_8M_10",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "checkpoint_standardization_supervised_8M_10",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "checkpoint_hash_supervised_8M_5",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "checkpoint_optimizer_supervised_8M_5",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "checkpoint_train_scope_supervised_8M_5",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "checkpoint_standardization_supervised_8M_5",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "checkpoint_hash_supervised_8M_20",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "checkpoint_optimizer_supervised_8M_20",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "checkpoint_train_scope_supervised_8M_20",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "checkpoint_standardization_supervised_8M_20",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "extraction_success_results/raw/v3_extract_sample_8M_train.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "extraction_count_results/raw/v3_extract_sample_8M_train.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "extraction_success_results/raw/v3_extract_sample_35M_train.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "extraction_count_results/raw/v3_extract_sample_35M_train.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "extraction_success_results/raw/v3_extract_sample_150M_train.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "extraction_count_results/raw/v3_extract_sample_150M_train.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "extraction_success_results/raw/v3_extract_teacher_650M_train.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "extraction_count_results/raw/v3_extract_teacher_650M_train.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "selection_commit_recorded",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "selection_commit_ancestor",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "selection_file_commit_unchanged",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "selected_checkpoint_unchanged_after_selection",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "selected_hash_consistent",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "no_post_holdout_model_changes",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "casp_manifest_hash",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "casp_proteins_hash",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "casp_manifest_counts",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "native_pdb_hash_T1206.pdb",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "native_pdb_hash_T1266.pdb",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "native_pdb_hash_T1235.pdb",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "native_pdb_hash_T1298.pdb",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "native_pdb_hash_T1272s7.pdb",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "native_pdb_hash_T1212.pdb",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "native_pdb_hash_T1272s3.pdb",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "native_pdb_hash_T1272s8.pdb",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "native_pdb_hash_T1272s2.pdb",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "native_pdb_hash_T1234.pdb",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "native_pdb_hash_T1299.pdb",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "native_pdb_hash_T1210.pdb",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "native_pdb_hash_T1201.pdb",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "native_pdb_hash_T1272s4.pdb",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "native_pdb_hash_T1272s9.pdb",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "native_pdb_hash_T1272s5.pdb",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "identity_counts",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "identity_hashes",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "identity_subgroup_counts",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "final_metrics_success_test_esm2_8M",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "final_metrics_count_test_esm2_8M",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "final_metrics_same_ids_test_esm2_8M",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "final_source_hash_test_esm2_8M",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "final_metrics_success_test_esm2_35M",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "final_metrics_count_test_esm2_35M",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "final_metrics_same_ids_test_esm2_35M",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "final_source_hash_test_esm2_35M",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "final_metrics_success_test_esm2_150M",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "final_metrics_count_test_esm2_150M",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "final_metrics_same_ids_test_esm2_150M",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "final_source_hash_test_esm2_150M",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "final_metrics_success_test_esm2_650M",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "final_metrics_count_test_esm2_650M",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "final_metrics_same_ids_test_esm2_650M",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "final_source_hash_test_esm2_650M",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "final_metrics_success_casp16_esm2_8M",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "final_metrics_count_casp16_esm2_8M",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "final_metrics_same_ids_casp16_esm2_8M",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "final_source_hash_casp16_esm2_8M",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "casp_primary_aggregation_esm2_8M_macro_per_unique_native_target",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "final_metrics_success_casp16_esm2_35M",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "final_metrics_count_casp16_esm2_35M",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "final_metrics_same_ids_casp16_esm2_35M",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "final_source_hash_casp16_esm2_35M",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "casp_primary_aggregation_esm2_35M_macro_per_unique_native_target",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "final_metrics_success_casp16_esm2_150M",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "final_metrics_count_casp16_esm2_150M",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "final_metrics_same_ids_casp16_esm2_150M",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "final_source_hash_casp16_esm2_150M",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "casp_primary_aggregation_esm2_150M_macro_per_unique_native_target",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "casp_primary_aggregation_esm2_150M_macro_per_unique_native_target",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "final_metrics_success_casp16_esm2_650M",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "final_metrics_count_casp16_esm2_650M",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "final_metrics_same_ids_casp16_esm2_650M",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "final_source_hash_casp16_esm2_650M",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "casp_primary_aggregation_esm2_650M_macro_per_unique_native_target",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "full_test_count",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "full_test_output",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "full_test_hash",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "full_valid_count",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "full_valid_output",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "full_valid_hash",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "inference_success_esm2_8M_False",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "inference_same_proteins_esm2_8M_False",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "inference_emissions_formula_esm2_8M_False",
+      "passed": true,
+      "details": {
+        "actual": 0.05007482323889433,
+        "expected": 0.05007482323889433
+      }
+    },
+    {
+      "name": "inference_throughput_formula_esm2_8M_False",
+      "passed": true,
+      "details": {
+        "actual": 4.867628121308182,
+        "expected": 4.867628121308182
+      }
+    },
+    {
+      "name": "inference_source_hash_esm2_8M_False",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "inference_success_esm2_35M_False",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "inference_same_proteins_esm2_35M_False",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "inference_emissions_formula_esm2_35M_False",
+      "passed": true,
+      "details": {
+        "actual": 0.1061709686524485,
+        "expected": 0.1061709686524485
+      }
+    },
+    {
+      "name": "inference_throughput_formula_esm2_35M_False",
+      "passed": true,
+      "details": {
+        "actual": 2.289176516217107,
+        "expected": 2.289176516217107
+      }
+    },
+    {
+      "name": "inference_source_hash_esm2_35M_False",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "inference_success_esm2_150M_False",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "inference_same_proteins_esm2_150M_False",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "inference_emissions_formula_esm2_150M_False",
+      "passed": true,
+      "details": {
+        "actual": 0.2841821592111645,
+        "expected": 0.2841821592111645
+      }
+    },
+    {
+      "name": "inference_throughput_formula_esm2_150M_False",
+      "passed": true,
+      "details": {
+        "actual": 0.8600059105392642,
+        "expected": 0.8600059105392642
+      }
+    },
+    {
+      "name": "inference_source_hash_esm2_150M_False",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "inference_success_esm2_150M_True",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "inference_same_proteins_esm2_150M_True",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "inference_emissions_formula_esm2_150M_True",
+      "passed": true,
+      "details": {
+        "actual": 0.28746109738994613,
+        "expected": 0.28746109738994613
+      }
+    },
+    {
+      "name": "inference_throughput_formula_esm2_150M_True",
+      "passed": true,
+      "details": {
+        "actual": 0.8487707579806303,
+        "expected": 0.8487707579806303
+      }
+    },
+    {
+      "name": "inference_source_hash_esm2_150M_True",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "inference_success_esm2_650M_False",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "inference_same_proteins_esm2_650M_False",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "inference_emissions_formula_esm2_650M_False",
+      "passed": true,
+      "details": {
+        "actual": 0.5486792415936557,
+        "expected": 0.5486792415936557
+      }
+    },
+    {
+      "name": "inference_throughput_formula_esm2_650M_False",
+      "passed": true,
+      "details": {
+        "actual": 0.4456035982999092,
+        "expected": 0.4456035982999092
+      }
+    },
+    {
+      "name": "inference_source_hash_esm2_650M_False",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "direct_difference_recomputed",
+      "passed": true,
+      "details": {
+        "actual": -0.14530286880196508,
+        "expected": -0.14530286880196508
+      }
+    },
+    {
+      "name": "casp_difference_recomputed",
+      "passed": true,
+      "details": {
+        "actual": -0.06797183729789336,
+        "expected": -0.06797183729789336
+      }
+    },
+    {
+      "name": "primary_criterion_recomputed",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "extended_criterion_recomputed",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "decision_recomputed",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "candidate_e_inf",
+      "passed": true,
+      "details": {
+        "actual": 0.28746109738994613,
+        "expected": 0.28746109738994613
+      }
+    },
+    {
+      "name": "baseline_e_inf",
+      "passed": true,
+      "details": {
+        "actual": 0.5486792415936557,
+        "expected": 0.5486792415936557
+      }
+    },
+    {
+      "name": "roi_v3_delta_e_inf_g_per_1000",
+      "passed": true,
+      "details": {
+        "actual": 0.26121814420370953,
+        "expected": 0.26121814420370953
+      }
+    },
+    {
+      "name": "roi_v3_break_even_inferences",
+      "passed": true,
+      "details": {
+        "actual": 6626.885157020111,
+        "expected": 6626.885157020111
+      }
+    },
+    {
+      "name": "roi_v3_carbon_roi_1m_percent",
+      "passed": true,
+      "details": {
+        "actual": 14990.04571990601,
+        "expected": 14990.04571990601
+      }
+    },
+    {
+      "name": "roi_cumulative_delta_e_inf_g_per_1000",
+      "passed": true,
+      "details": {
+        "actual": 0.26121814420370953,
+        "expected": 0.26121814420370953
+      }
+    },
+    {
+      "name": "roi_cumulative_break_even_inferences",
+      "passed": true,
+      "details": {
+        "actual": 8396.300284725796,
+        "expected": 8396.300284725796
+      }
+    },
+    {
+      "name": "roi_cumulative_carbon_roi_1m_percent",
+      "passed": true,
+      "details": {
+        "actual": 11810.007575826688,
+        "expected": 11810.007575826688
+      }
+    },
+    {
+      "name": "throughput_speedup",
+      "passed": true,
+      "details": {
+        "actual": 1.9047663915168238,
+        "expected": 1.9047663915168238
+      }
+    },
+    {
+      "name": "report_generation_success",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "report_script_hash",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "report_output_hash_results/v3_final_report.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "report_output_hash_results/v3_dashboard.md",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "report_output_hash_results/v3_metrics.csv",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "report_output_hash_results/v3_per_protein_metrics.csv",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "figure_deterministic_results/v3_performance_carbon_roi.png",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "figure_deterministic_results/v3_performance_carbon_roi.svg",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "figure_deterministic_results/v3_validation_selection.png",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "figure_deterministic_results/v3_validation_selection.svg",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "no_raw_caches_tracked",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "no_secret_files_tracked",
+      "passed": true,
+      "details": []
+    }
+  ]
+}
