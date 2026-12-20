@@ -116,12 +116,16 @@ def main():
 
             manifest = load_json("data/holdout_v4/manifest.json")
             check("holdout_manifest_sealed", manifest["status"] == "sealed_before_prediction_metrics" and manifest["prediction_metrics_computed"] is False)
+            for addendum in manifest.get("addenda", []):
+                check(f"holdout_addendum_{addendum['path']}", sha256_file(addendum["path"]) == addendum["sha256"])
             check("holdout_manifest_hash", sha256_file("data/holdout_v4/manifest.json") == log["holdout"]["manifest_sha256"] == final_payloads[selected_variant]["dataset"]["manifest_sha256"])
             check("holdout_counts", manifest["row_count"] == 256 and manifest["reference_count"] == 15470)
             check("holdout_identity_thresholds", manifest["reference_max_identity"] < 0.30 and manifest["internal_max_identity"] < 0.30)
             check("holdout_lengths", manifest["length_stats"]["count"] == 256 and manifest["length_stats"]["min"] >= 64 and manifest["length_stats"]["max"] <= 512)
             for name, key in (("proteins_npz_sha256", "proteins.npz"), ("proteins_json_sha256", "proteins.json"), ("splits_json_sha256", "splits.json")):
                 check(f"holdout_hash_{key}", sha256_file(Path("data/holdout_v4") / key) == manifest[name])
+            valid_records_path = Path(manifest["valid_records_path"])
+            check("holdout_valid_records_hash", sha256_file(valid_records_path) == manifest["valid_records_sha256"])
             audit_path = Path(manifest["candidate_audit_path"])
             identity = load_json(audit_path)
             check("holdout_audit_hash", sha256_file(audit_path) == manifest["candidate_audit_sha256"])
@@ -134,12 +138,20 @@ def main():
                 internal = archive["internal_identity"].astype(np.float64)
                 internal_max = float(np.max(internal - np.eye(len(internal))))
                 check("holdout_internal_npz_count", len(internal) == 256)
-            close("holdout_internal_max_recomputed", internal_max, manifest["internal_max_identity"])
+            check(
+                "holdout_internal_max_recomputed",
+                math.isclose(internal_max, manifest["internal_max_identity"], rel_tol=1e-6, abs_tol=1e-7),
+                {"actual": internal_max, "expected": manifest["internal_max_identity"]},
+            )
             proteins = load_json("data/holdout_v4/proteins.json")["records"]
             check("holdout_protein_json_count", len(proteins) == 256)
             for record in proteins:
-                source = Path("data/raw/pdb") / f"{record['pdb_id']}.pdb"
-                check(f"holdout_source_pdb_{record['pdb_id']}", source.exists() and sha256_file(source) == record["source_sha256"])
+                source = Path(record["source_file"])
+                expected_suffix = ".pdb" if record["source_format"] == "PDB" else ".cif"
+                check(
+                    f"holdout_source_{record['pdb_id']}",
+                    source.suffix == expected_suffix and source.exists() and sha256_file(source) == record["source_sha256"],
+                )
 
             reference_ids = None
             reference_dataset = None

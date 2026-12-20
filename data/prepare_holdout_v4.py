@@ -2,15 +2,15 @@ import argparse
 from datetime import datetime, timezone
 import json
 from pathlib import Path
-import tempfile
 
 import numpy as np
 import pyarrow.parquet as pq
+from Bio.PDB import MMCIFParser, PDBParser
 
 from carbon_utils import CarbonMeasurement, save_json, sha256_file
 from data import load_records
 from data.contact_dataset import read_casp16_records
-from data.prepare_dataset import length_stats, parse_candidates
+from data.prepare_dataset import AA3_TO_1, length_stats, structure_segments
 from data.prepare_holdout import save_holdout, sequence_identity
 
 
@@ -43,12 +43,54 @@ def candidate_identifiers(data_dir, pages):
     return list(dict.fromkeys(identifiers))
 
 
-def parse_without_overwrite(data_dir, identifiers, resolution, min_length, max_length):
-    with tempfile.TemporaryDirectory(prefix="greenai_v4_candidates_") as directory:
-        root = Path(directory)
-        (root / "raw").mkdir()
-        (root / "raw" / "pdb").symlink_to(data_dir / "raw" / "pdb", target_is_directory=True)
-        return parse_candidates(root, identifiers, None, resolution, min_length, max_length)
+def parse_without_overwrite(data_dir, identifiers, resolution, min_length, max_length, output_path):
+    pdb_parser = PDBParser(QUIET=True)
+    cif_parser = MMCIFParser(QUIET=True)
+    best_by_pdb = {}
+    for pdb_id in identifiers:
+        pdb_path = data_dir / "raw" / "pdb" / f"{pdb_id}.pdb"
+        cif_path = data_dir / "raw" / "cif" / f"{pdb_id}.cif"
+        if pdb_path.exists():
+            source_path = pdb_path
+            source_format = "PDB"
+            structure = pdb_parser.get_structure(pdb_id, source_path)
+        elif cif_path.exists():
+            source_path = cif_path
+            source_format = "mmCIF"
+            structure = cif_parser.get_structure(pdb_id, source_path)
+        else:
+            continue
+        entry_resolution = structure.header.get("resolution")
+        if entry_resolution is None or float(entry_resolution) > resolution:
+            continue
+        for chain_id, residues in structure_segments(structure):
+            length = len(residues)
+            if not min_length <= length <= max_length:
+                continue
+            sequence = "".join(AA3_TO_1[residue.resname.upper()] for residue in residues)
+            record = {
+                "id": f"{pdb_id}_{chain_id}_{residues[0].id[1]}_{residues[-1].id[1]}",
+                "pdb_id": pdb_id,
+                "chain": chain_id,
+                "start": int(residues[0].id[1]),
+                "end": int(residues[-1].id[1]),
+                "resolution": float(entry_resolution),
+                "sequence": sequence,
+                "length": length,
+                "coordinates": np.asarray([residue["CA"].coord for residue in residues], dtype=np.float32),
+                "source_url": f"https://files.rcsb.org/download/{pdb_id}.{'pdb' if source_format == 'PDB' else 'cif'}",
+                "source_format": source_format,
+                "source_file": source_path.relative_to(data_dir.parent).as_posix(),
+                "source_sha256": sha256_file(source_path),
+            }
+            current = best_by_pdb.get(pdb_id)
+            if current is None or (length, -float(entry_resolution)) > (current["length"], -current["resolution"]):
+                best_by_pdb[pdb_id] = record
+    records = sorted(best_by_pdb.values(), key=lambda item: (item["resolution"], item["pdb_id"]))
+    save_json(output_path, [
+        {key: value for key, value in record.items() if key != "coordinates"} for record in records
+    ])
+    return records
 
 
 def identity_against_references(sequence, references):
@@ -72,6 +114,8 @@ def main():
     parser.add_argument("--resolution", type=float, default=2.0)
     parser.add_argument("--min-length", type=int, default=64)
     parser.add_argument("--max-length", type=int, default=512)
+    parser.add_argument("--addenda", nargs="*", default=[])
+    parser.add_argument("--allow-shortfall", action="store_true")
     args = parser.parse_args()
     data_dir = Path(args.data_dir).resolve()
     output_dir = Path(args.output_dir)
@@ -84,7 +128,12 @@ def main():
             references = reference_sequences(data_dir)
             identifiers = candidate_identifiers(data_dir, args.pages)
             candidates = parse_without_overwrite(
-                data_dir, identifiers, args.resolution, args.min_length, args.max_length
+                data_dir,
+                identifiers,
+                args.resolution,
+                args.min_length,
+                args.max_length,
+                Path(args.results_dir) / f"v4_holdout_valid_records_{page_tag}.json",
             )
             audits = []
             selected = []
@@ -111,8 +160,6 @@ def main():
                     "accepted": accepted,
                 })
                 if accepted:
-                    source = data_dir / "raw" / "pdb" / f"{record['pdb_id']}.pdb"
-                    record["source_sha256"] = sha256_file(source)
                     record["split"] = "test"
                     record["cluster_id"] = f"holdout_v4_{len(selected):04d}"
                     record["reference_max_identity"] = maximum
@@ -144,7 +191,14 @@ def main():
                 "status": "sealed_before_prediction_metrics",
                 "prediction_metrics_computed": False,
                 "protocol_sha256": sha256_file("PROTOCOL_V4.md"),
-                "source": "RCSB PDB X-RAY resolution <= 2.0 Angstrom",
+                "addenda": [{"path": path, "sha256": sha256_file(path)} for path in args.addenda],
+                "source": "RCSB PDB/mmCIF X-RAY resolution <= 2.0 Angstrom; official source files parsed directly",
+                "source_formats": {
+                    source_format: sum(record["source_format"] == source_format for record in selected)
+                    for source_format in ("PDB", "mmCIF")
+                },
+                "valid_records_path": str(Path(args.results_dir) / f"v4_holdout_valid_records_{page_tag}.json"),
+                "valid_records_sha256": sha256_file(Path(args.results_dir) / f"v4_holdout_valid_records_{page_tag}.json"),
                 "pages": args.pages,
                 "target_count": args.target,
                 "row_count": len(selected),
@@ -173,6 +227,8 @@ def main():
             "error": f"{type(error).__name__}: {error}",
             "carbon": measurement.summary() if measurement._summary is not None else None,
         })
+        if args.allow_shortfall and "independent V4 holdout proteins available" in str(error):
+            raise SystemExit(10)
         raise
     print(json.dumps(manifest, indent=2), flush=True)
 
