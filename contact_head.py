@@ -14,17 +14,44 @@ def load_contact_regression(path):
     return weight[0], bias.reshape(())
 
 
-def attention_logits(attentions, weight, length):
+def average_product_correct(attentions, length):
     attentions = attentions[..., 1:length + 1, 1:length + 1].float()
-    batch_size, channels, _, _ = attentions.shape
-    if weight.numel() != channels:
-        raise ValueError(f"Regression has {weight.numel()} channels but attentions have {channels}")
     attentions = attentions + attentions.transpose(-1, -2)
     row_sum = attentions.sum(-1, keepdim=True)
     column_sum = attentions.sum(-2, keepdim=True)
     total_sum = attentions.sum((-1, -2), keepdim=True).clamp_min(1e-12)
-    corrected = attentions - row_sum * column_sum / total_sum
+    return attentions - row_sum * column_sum / total_sum
+
+
+def attention_logits(attentions, weight, length):
+    corrected = average_product_correct(attentions, length)
+    channels = corrected.shape[1]
+    if weight.numel() != channels:
+        raise ValueError(f"Regression has {weight.numel()} channels but attentions have {channels}")
     return torch.einsum("bcij,c->bij", corrected, weight.to(corrected.device))
+
+
+def attention_features(attentions, length, first, second):
+    corrected = average_product_correct(attentions, length)
+    first_tensor = torch.as_tensor(first, dtype=torch.long, device=corrected.device)
+    second_tensor = torch.as_tensor(second, dtype=torch.long, device=corrected.device)
+    return corrected[0][:, first_tensor, second_tensor].transpose(0, 1).cpu().numpy().astype(np.float32)
+
+
+def attention_pair_features(attentions, length, first, second):
+    cropped = attentions[..., 1:length + 1, 1:length + 1].float()
+    symmetrized = cropped + cropped.transpose(-1, -2)
+    row_sum = symmetrized.sum(-1)
+    column_sum = symmetrized.sum(-2)
+    total_sum = symmetrized.sum((-1, -2)).clamp_min(1e-12)
+    first_tensor = torch.as_tensor(first, dtype=torch.long, device=cropped.device)
+    second_tensor = torch.as_tensor(second, dtype=torch.long, device=cropped.device)
+    pairs = symmetrized[0][:, first_tensor, second_tensor]
+    rows = row_sum[0][:, first_tensor]
+    columns = column_sum[0][:, second_tensor]
+    totals = total_sum[0]
+    corrected = pairs - rows * columns / totals[:, None]
+    return corrected.transpose(0, 1).contiguous()
 
 
 def predict_contacts_full(tokenizer, model, sequence, weight, bias):
@@ -38,10 +65,9 @@ def predict_contacts_full(tokenizer, model, sequence, weight, bias):
         return torch.sigmoid(logits[0] + bias.to(logits.device)).cpu().numpy().astype(np.float32)
 
 
-def predict_contacts_streaming(tokenizer, model, sequence, weight, bias):
+def iter_attention_layers(tokenizer, model, sequence):
     encoded = tokenizer(sequence, return_tensors="pt")
     input_ids = encoded["input_ids"]
-    length = len(sequence)
     with torch.inference_mode():
         hidden = model.embeddings(input_ids=input_ids, attention_mask=encoded.get("attention_mask"), position_ids=None)
         attention_mask, _ = model._create_attention_masks(
@@ -57,7 +83,6 @@ def predict_contacts_streaming(tokenizer, model, sequence, weight, bias):
             position_embeddings = model.rotary_emb(hidden, position_ids)
         else:
             position_embeddings = None
-        logits = torch.zeros((1, length, length), dtype=torch.float32, device=hidden.device)
         for layer_index, layer in enumerate(model.encoder.layer):
             normalized = layer.attention.LayerNorm(hidden)
             attention_output, attentions = layer.attention.self(
@@ -68,9 +93,21 @@ def predict_contacts_streaming(tokenizer, model, sequence, weight, bias):
             )
             if attentions is None:
                 raise RuntimeError("Streaming contact prediction requires eager attentions")
-            heads = attentions.shape[1]
-            layer_weight = weight[layer_index * heads:(layer_index + 1) * heads]
-            logits += attention_logits(attentions, layer_weight, length).to(logits.device)
             attention_output = layer.attention.output(attention_output, hidden)
             hidden = layer.feed_forward_chunk(attention_output)
-        return torch.sigmoid(logits[0] + bias.to(logits.device)).cpu().numpy().astype(np.float32)
+            yield layer_index, attentions
+
+
+def predict_contacts_streaming(tokenizer, model, sequence, weight, bias):
+    length = len(sequence)
+    logits = None
+    for layer_index, attentions in iter_attention_layers(tokenizer, model, sequence):
+        heads = attentions.shape[1]
+        layer_weight = weight[layer_index * heads:(layer_index + 1) * heads]
+        layer_logits = attention_logits(attentions, layer_weight, length)
+        if logits is None:
+            logits = torch.zeros_like(layer_logits)
+        logits += layer_logits.to(logits.device)
+    if logits is None:
+        raise ValueError("The encoder has no attention layers")
+    return torch.sigmoid(logits[0] + bias.to(logits.device)).cpu().numpy().astype(np.float32)
