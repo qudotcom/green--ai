@@ -88,6 +88,7 @@ def make_figures(report, output_dir):
         axes[0].annotate(variant, (row["e_inf_g_per_1000"], row["metrics"]["top_l_5_long"]), xytext=(8, 8), textcoords="offset points")
     axes[0].set_xscale("log")
     axes[0].margins(x=0.35, y=0.30)
+    axes[0].set_ylim(0, max(row["metrics"]["top_l_5_long"] for row in final_rows) + 0.10)
     axes[0].set_xlabel("E_inf (gCO2eq / 1 000 inférences, log)")
     axes[0].set_ylabel("Top-L/5 long-range")
     axes[0].set_title("Holdout RCSB inédit — 256 protéines")
@@ -95,9 +96,7 @@ def make_figures(report, output_dir):
     labels = [row["variant"] for row in final_rows]
     values = [row["metrics"]["top_l_5_long"] for row in final_rows]
     bars = axes[1].bar(labels, values, color=[colors.get(v, "#2a9d8f") for v in labels])
-    low = min(values) - 0.03
-    high = max(values) + 0.02
-    axes[1].set_ylim(low, high)
+    axes[1].set_ylim(0, max(values) + 0.10)
     for bar, value in zip(bars, values):
         axes[1].annotate(f"{value:.4f}", (bar.get_x() + bar.get_width() / 2, bar.get_height()), xytext=(0, 4), textcoords="offset points", ha="center", fontsize=9)
     axes[1].set_ylabel("Top-L/5 long-range")
@@ -119,6 +118,7 @@ def make_figures(report, output_dir):
     selection = report["selection"]
     rows = [{"variant": "FP32", **selection["baseline"]}, *selection["candidates"]]
     fig, axes = plt.subplots(1, 2, figsize=(12.5, 5.2))
+    offsets = {"FP32": (7, 7), "INT8-ALL": (8, 12), "INT8-ALL-PC": (-128, -22)}
     for row in rows:
         variant = row["variant"]
         selected = selection.get("selected") and variant == selection["selected"]["variant"]
@@ -134,9 +134,14 @@ def make_figures(report, output_dir):
         )
         x = row["inference"]["emissions_g_per_1000"] if variant == "FP32" else row["emissions_g_per_1000"]
         y = row["metrics"]["top_l_5_long"] if variant == "FP32" else row["top_l_5_long"]
-        axes[0].annotate(variant, (x, y), xytext=(7, 7), textcoords="offset points", fontsize=9)
+        axes[0].annotate(variant, (x, y), xytext=offsets.get(variant, (7, 7)), textcoords="offset points", fontsize=9)
     axes[0].set_xscale("log")
     axes[0].margins(x=0.35, y=0.25)
+    validation_tops = [
+        row["metrics"]["top_l_5_long"] if row["variant"] == "FP32" else row["top_l_5_long"]
+        for row in rows
+    ]
+    axes[0].set_ylim(0, max(validation_tops) + 0.10)
     axes[0].set_xlabel("E_inf validation (gCO2eq / 1k, log)")
     axes[0].set_ylabel("Top-L/5 long-range")
     axes[0].set_title("Sélection sur 256 validations uniquement")

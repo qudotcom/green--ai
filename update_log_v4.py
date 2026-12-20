@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 import subprocess
 
-from carbon_utils import save_json, sha256_file
+from carbon_utils import carbon_roi_metrics, save_json, sha256_file
 
 
 def load_json(path):
@@ -127,6 +127,20 @@ def main():
     report_path = Path("results/v4_final_report.json")
     if report_path.exists():
         log["final_selection"] = load_json(report_path)["final_selection"]
+        log["current_carbon_roi"] = {
+            "e_dev_v4_g": log["v4_dev_emissions_g"],
+            "e_dev_cumulative_g": log["cumulative_dev_emissions_g"],
+            "roi_v4": carbon_roi_metrics(
+                log["v4_dev_emissions_g"],
+                log["final_selection"]["e_inf_g_per_1000"],
+                log["final_selection"]["e_inf_base_g_per_1000"],
+            ),
+            "roi_cumulative": carbon_roi_metrics(
+                log["cumulative_dev_emissions_g"],
+                log["final_selection"]["e_inf_g_per_1000"],
+                log["final_selection"]["e_inf_base_g_per_1000"],
+            ),
+        }
         log["status"] = "completed"
     log["updated_at"] = datetime.now(timezone.utc).isoformat()
     save_json(path, log)

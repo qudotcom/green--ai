@@ -1,0 +1,2837 @@
+{
+  "schema_version": 1,
+  "category": "audit",
+  "status": "passed",
+  "check_count": 530,
+  "failure_count": 0,
+  "log_sha256_at_audit_start": "b9a36096867f284813008a6d0bc6eb87f17e3b2dc175ae79e09b6f23d0e58daf",
+  "accounting_snapshot": "The final journal update adds this audit's own measured carbon after these checks",
+  "computed": {
+    "v4_dev_emissions_g": 1.3924530991663544,
+    "cumulative_dev_emissions_g": 3.5857190777195047,
+    "primary_criterion_passed": true,
+    "extended_criterion_passed": false,
+    "decision": "KEEP",
+    "roi_v4": {
+      "delta_e_inf_g_per_1000": 0.12252802379746773,
+      "break_even_inferences": 11362.41349874544,
+      "carbon_roi_1m_percent": 8700.947088489722
+    }
+  },
+  "checks": [
+    {
+      "name": "protocol_frozen_hash",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "v1_eval_lock",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "v2_lock_eval_v2.py",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "v2_lock_model_v2.py",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "v2_lock_train_v2.py",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "v2_lock_eval.py",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "v2_lock_esm_utils.py",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "v2_lock_data/dataset.py",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "frozen_worktree_eval.py",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "frozen_index_eval.py",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "frozen_worktree_model.py",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "frozen_index_model.py",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "frozen_worktree_train.py",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "frozen_index_train.py",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "frozen_worktree_eval_v2.py",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "frozen_index_eval_v2.py",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "frozen_worktree_model_v2.py",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "frozen_index_model_v2.py",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "frozen_worktree_train_v2.py",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "frozen_index_train_v2.py",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "frozen_worktree_eval_v3.py",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "frozen_index_eval_v3.py",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "frozen_worktree_model_v3.py",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "frozen_index_model_v3.py",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "frozen_worktree_train_v3.py",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "frozen_index_train_v3.py",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "frozen_worktree_contact_head.py",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "frozen_index_contact_head.py",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "frozen_worktree_experiments_log.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "frozen_index_experiments_log.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "frozen_worktree_experiments_v2_log.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "frozen_index_experiments_v2_log.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "frozen_worktree_experiments_v3_log.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "frozen_index_experiments_v3_log.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "frozen_worktree_results/v3_final_report.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "frozen_index_results/v3_final_report.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "frozen_worktree_results/v3_selection.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "frozen_index_results/v3_selection.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "v4_carbon_sum",
+      "passed": true,
+      "details": {
+        "actual": 1.3924530991663544,
+        "expected": 1.3924530991663544
+      }
+    },
+    {
+      "name": "cumulative_carbon_sum",
+      "passed": true,
+      "details": {
+        "actual": 3.5857190777195047,
+        "expected": 3.5857190777195047
+      }
+    },
+    {
+      "name": "carbon_dedup_data/holdout_v4/manifest.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_data/holdout_v4/manifest.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_data/holdout_v4/manifest.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/acquisition_page_1200.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/acquisition_page_1200.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/acquisition_page_1200.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/acquisition_page_1800.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/acquisition_page_1800.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/acquisition_page_1800.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/acquisition_page_2400.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/acquisition_page_2400.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/acquisition_page_2400.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/acquisition_page_3000.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/acquisition_page_3000.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/acquisition_page_3000.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/acquisition_page_3600.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/acquisition_page_3600.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/acquisition_page_3600.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/acquisition_page_4200.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/acquisition_page_4200.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/acquisition_page_4200.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/acquisition_page_4800.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/acquisition_page_4800.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/acquisition_page_4800.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/acquisition_page_5400.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/acquisition_page_5400.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/acquisition_page_5400.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/acquisition_page_6000.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/acquisition_page_6000.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/acquisition_page_6000.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/acquisition_page_6600.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/acquisition_page_6600.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/acquisition_page_6600.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/acquisition_page_7200.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/acquisition_page_7200.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/acquisition_page_7200.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/acquisition_page_7800.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/acquisition_page_7800.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/acquisition_page_7800.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/acquisition_page_8400.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/acquisition_page_8400.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/acquisition_page_8400.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v4_audit_attempt1_failed.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v4_audit_attempt1_failed.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v4_audit_attempt1_failed.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v4_audit_attempt2_passed.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v4_audit_attempt2_passed.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v4_audit_attempt2_passed.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v4_final_FP32.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v4_final_FP32.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v4_final_FP32.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v4_final_INT8-ALL.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v4_final_INT8-ALL.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v4_final_INT8-ALL.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v4_holdout_preparation_failed_1200.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v4_holdout_preparation_failed_1200.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v4_holdout_preparation_failed_1200.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v4_holdout_preparation_failed_1200_1800_2400_3000.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v4_holdout_preparation_failed_1200_1800_2400_3000.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v4_holdout_preparation_failed_1200_1800_2400_3000.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v4_holdout_preparation_failed_1200_1800_2400_3000_3600_4200_4800.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v4_holdout_preparation_failed_1200_1800_2400_3000_3600_4200_4800.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v4_holdout_preparation_failed_1200_1800_2400_3000_3600_4200_4800.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v4_holdout_preparation_failed_1200_1800_2400_3000_3600_4200_4800_5400_6000_6600.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v4_holdout_preparation_failed_1200_1800_2400_3000_3600_4200_4800_5400_6000_6600.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v4_holdout_preparation_failed_1200_1800_2400_3000_3600_4200_4800_5400_6000_6600.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v4_mmcif_parser_smoke.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v4_mmcif_parser_smoke.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v4_mmcif_parser_smoke.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v4_prepare_FP32.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v4_prepare_FP32.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v4_prepare_FP32.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v4_prepare_INT8-ALL-PC.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v4_prepare_INT8-ALL-PC.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v4_prepare_INT8-ALL-PC.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v4_prepare_INT8-ALL.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v4_prepare_INT8-ALL.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v4_prepare_INT8-ALL.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v4_prepare_INT8-FFN.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v4_prepare_INT8-FFN.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v4_prepare_INT8-FFN.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v4_reload_INT8-ALL.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v4_reload_INT8-ALL.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v4_reload_INT8-ALL.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v4_report_generation.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v4_report_generation.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v4_report_generation.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v4_report_generation_attempt1.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v4_report_generation_attempt1.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v4_report_generation_attempt1.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v4_report_generation_attempt2.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v4_report_generation_attempt2.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v4_report_generation_attempt2.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v4_selection_FP32.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v4_selection_FP32.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v4_selection_FP32.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v4_selection_INT8-ALL-PC.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v4_selection_INT8-ALL-PC.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v4_selection_INT8-ALL-PC.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v4_selection_INT8-ALL.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v4_selection_INT8-ALL.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v4_selection_INT8-ALL.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/raw/v4_unit_tests.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/raw/v4_unit_tests.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/raw/v4_unit_tests.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_dedup_results/v4_selection.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_finite_results/v4_selection.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_source_results/v4_selection.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "carbon_lower_bound_declared",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "unquantified_incidents_preserved",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "selection_holdout_flags_false",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "selection_256",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "selection_source_hash_INT8-ALL",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "selection_top_INT8-ALL",
+      "passed": true,
+      "details": {
+        "actual": 0.7890041584122423,
+        "expected": 0.7890041584122423
+      }
+    },
+    {
+      "name": "selection_e_inf_INT8-ALL",
+      "passed": true,
+      "details": {
+        "actual": 0.4769848280402078,
+        "expected": 0.4769848280402078
+      }
+    },
+    {
+      "name": "selection_eligibility_INT8-ALL",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "selection_drop_INT8-ALL",
+      "passed": true,
+      "details": {
+        "actual": 0.00036539220825160257,
+        "expected": 0.00036539220825160257
+      }
+    },
+    {
+      "name": "selection_source_hash_INT8-ALL-PC",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "selection_top_INT8-ALL-PC",
+      "passed": true,
+      "details": {
+        "actual": 0.7847532123263763,
+        "expected": 0.7847532123263763
+      }
+    },
+    {
+      "name": "selection_e_inf_INT8-ALL-PC",
+      "passed": true,
+      "details": {
+        "actual": 0.43873798092529454,
+        "expected": 0.43873798092529454
+      }
+    },
+    {
+      "name": "selection_eligibility_INT8-ALL-PC",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "selection_drop_INT8-ALL-PC",
+      "passed": true,
+      "details": {
+        "actual": 0.004616338294117561,
+        "expected": 0.004616338294117561
+      }
+    },
+    {
+      "name": "selection_ranking_recomputed",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "selection_baseline_hash",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "abandoned_variants_complete",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "abandoned_attempt_exists_results/raw/v4_selection_INT8-FFN_attempt1_oom.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "abandoned_attempt_exists_results/raw/v4_selection_INT8-FFN_attempt2_oom.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "abandoned_attempt_exists_results/raw/v4_selection_INT8-FFN_attempt3_invalidated.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "abandoned_attempt_exists_results/raw/v4_prepare_FP16-WEIGHTS_oom_attempt1.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "abandoned_attempt_exists_results/raw/v4_prepare_FP16-WEIGHTS_oom_attempt2.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "abandoned_attempt_exists_results/raw/v4_prepare_FP16-WEIGHTS_oom_attempt3.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "selection_commit_recorded",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "selection_commit_ancestor_of_holdout",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_commit_ancestor_of_HEAD",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "selection_file_commit_unchanged",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_file_commit_unchanged",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_manifest_sealed",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_addendum_PROTOCOL_V4_ADDENDUM_HOLDOUT.md",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_manifest_hash",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_counts",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_identity_thresholds",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_lengths",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_hash_proteins.npz",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_hash_proteins.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_hash_splits.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_valid_records_hash",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_audit_hash",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_audit_counts",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_accepted_count",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_accepted_eligible",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_reference_max_recomputed",
+      "passed": true,
+      "details": {
+        "actual": 0.2996108949416343,
+        "expected": 0.2996108949416343
+      }
+    },
+    {
+      "name": "holdout_internal_npz_count",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_internal_max_recomputed",
+      "passed": true,
+      "details": {
+        "actual": 0.2857142984867096,
+        "expected": 0.2857142857142857
+      }
+    },
+    {
+      "name": "holdout_protein_json_count",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_1GKM",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_2CNQ",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_2X46",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_3RWN",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_3VIF",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_3ZUC",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_4CNN",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_6EUW",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_6FVI",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_6GZ8",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_6Q49",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_6UKF",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_6ZAT",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_7K9C",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_8AXJ",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_8X0Q",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_3SK2",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_4ZA9",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_6Q7B",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_6Z5Y",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_9FMK",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_9Y8U",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_5JH8",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_6Y4E",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_9KYK",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_1XQO",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_3W07",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_5ONK",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_5RC0",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_7RM7",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_7URP",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_3TU8",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_4B9G",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_5IMA",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_6G1G",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_7U5X",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_2AXW",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_2C71",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_30CX",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_3G5S",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_4PLZ",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_5NWP",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_6ELV",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_6H40",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_6R4Z",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_6RY0",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_7ESK",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_7MPD",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_8KCE",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_8P6O",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_3MCW",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_7BLK",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_7CKA",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_7TFM",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_8G1L",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_8PHY",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_9LIE",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_9RJE",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_12NS",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_3HNY",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_5TFQ",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_6HYO",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_8AIF",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_2CI1",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_4BPS",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_4EUZ",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_5OJ5",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_6AR0",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_6FIH",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_6RGH",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_6SE1",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_8U9F",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_11CH",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_4WUI",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_5J1N",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_5LVO",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_8D0P",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_9U7W",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_9WVS",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_2ABS",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_2FBA",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_2HXS",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_2I5V",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_3U8I",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_4CNG",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_4H7W",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_4JER",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_4KEF",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_4MKN",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_4QI8",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_4RXV",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_5AQE",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_5NLH",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_5SY9",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_5Z3E",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_6H10",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_6ZFN",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_7F9J",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_7OJU",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_8B2E",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_9EB1",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_9P2G",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_9T47",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_29KY",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_3ORU",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_4MF5",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_5AJG",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_6AT8",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_6TL7",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_7Z65",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_9VYU",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_1A7S",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_6DTV",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_6E7E",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_6PZD",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_6SYV",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_6TTN",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_7ZS2",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_8U1I",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_9FS2",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_3JQ0",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_6AO9",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_6QDI",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_6YHM",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_7P5B",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_7TOI",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_8VJP",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_9IN7",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_5K6D",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_5UE1",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_5VKB",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_6JV0",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_6W1G",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_7BKF",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_7T26",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_8E18",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_8G0N",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_8JA1",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_9F8D",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_9FLN",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_9QY5",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_26AO",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_28TF",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_2FHZ",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_4EZI",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_4JP2",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_4N03",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_4W8B",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_4WN5",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_5BTY",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_5IY2",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_5NAI",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_5U5O",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_5UQZ",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_6CWM",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_6H8O",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_6NLQ",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_6UAQ",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_7TVO",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_7XTN",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_8IN3",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_8TUK",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_9EMG",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_9SJP",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_9TAS",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_2VH3",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_3OT1",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_6L7Q",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_7P2M",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_7RXF",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_9I5F",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_9PIC",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_9ZNL",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_3GAH",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_3X0T",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_4NNO",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_4UE0",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_7Q5V",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_8P8S",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_8YQK",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_9ZPJ",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_11OW",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_3WS7",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_4NLM",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_6A9S",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_6Q3F",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_6T6H",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_7BXD",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_7YZA",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_8B2F",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_8QZU",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_9BCY",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_4FS7",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_7TVC",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_7UI2",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_9T0D",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_1J98",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_1QU9",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_1VK1",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_1Z0W",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_24UX",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_2VY8",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_3RM3",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_4IGI",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_4N6K",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_4NYQ",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_4PAK",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_4Q27",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_4RFU",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_5BTW",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_5I39",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_5NR4",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_5QIF",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_5YRH",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_6A56",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_6BIO",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_6FU9",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_6GV3",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_6HBB",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_6NIB",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_6PYM",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_6QEN",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_6RA7",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_6SU5",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_6XFJ",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_7B21",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_7EHU",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_7EZI",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_7JUB",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_7NZA",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_7O5W",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_7QOE",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_7S45",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_7VUB",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_8ANX",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_8C4P",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_8DAJ",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_8G1W",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_8KC6",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_8KG4",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_8PAE",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_8UPC",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_8WT3",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_8XUK",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_8YL3",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_9G76",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_9IB6",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_9SP7",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_3BMZ",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_5LTR",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_6LHE",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_6SRT",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_6Z7A",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_8S6G",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_9FC2",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_source_9VY4",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "final_success_FP32",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "final_same_ids_FP32",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "final_same_dataset_FP32",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "final_same_benchmark_FP32",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "final_selection_commit_FP32",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "final_holdout_commit_FP32",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "final_metric_FP32_top_l_long",
+      "passed": true,
+      "details": {
+        "actual": 0.39520453280623513,
+        "expected": 0.39520453280623513
+      }
+    },
+    {
+      "name": "final_metric_std_FP32_top_l_long",
+      "passed": true,
+      "details": {
+        "actual": 0.19095515389790632,
+        "expected": 0.19095515389790632
+      }
+    },
+    {
+      "name": "final_metric_FP32_top_l_2_long",
+      "passed": true,
+      "details": {
+        "actual": 0.507023357469905,
+        "expected": 0.507023357469905
+      }
+    },
+    {
+      "name": "final_metric_std_FP32_top_l_2_long",
+      "passed": true,
+      "details": {
+        "actual": 0.23096771209427877,
+        "expected": 0.23096771209427877
+      }
+    },
+    {
+      "name": "final_metric_FP32_top_l_5_long",
+      "passed": true,
+      "details": {
+        "actual": 0.6203412893133999,
+        "expected": 0.6203412893133999
+      }
+    },
+    {
+      "name": "final_metric_std_FP32_top_l_5_long",
+      "passed": true,
+      "details": {
+        "actual": 0.26334958505368694,
+        "expected": 0.26334958505368694
+      }
+    },
+    {
+      "name": "final_metric_FP32_roc_auc_long",
+      "passed": true,
+      "details": {
+        "actual": 0.8868546598785172,
+        "expected": 0.8868546598785172
+      }
+    },
+    {
+      "name": "final_metric_std_FP32_roc_auc_long",
+      "passed": true,
+      "details": {
+        "actual": 0.1397593804189772,
+        "expected": 0.1397593804189772
+      }
+    },
+    {
+      "name": "final_metric_FP32_average_precision_long",
+      "passed": true,
+      "details": {
+        "actual": 0.3693296980950511,
+        "expected": 0.3693296980950511
+      }
+    },
+    {
+      "name": "final_metric_std_FP32_average_precision_long",
+      "passed": true,
+      "details": {
+        "actual": 0.1703296066031515,
+        "expected": 0.1703296066031515
+      }
+    },
+    {
+      "name": "final_benchmark_shape_FP32",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "final_e_inf_formula_FP32",
+      "passed": true,
+      "details": {
+        "actual": 0.22693093389263622,
+        "expected": 0.22693093389263622
+      }
+    },
+    {
+      "name": "final_energy_formula_FP32",
+      "passed": true,
+      "details": {
+        "actual": 0.005476132574629253,
+        "expected": 0.005476132574629253
+      }
+    },
+    {
+      "name": "final_throughput_formula_FP32",
+      "passed": true,
+      "details": {
+        "actual": 1.0807032985579605,
+        "expected": 1.0807032985579605
+      }
+    },
+    {
+      "name": "final_total_carbon_FP32",
+      "passed": true,
+      "details": {
+        "actual": 0.06437819320299809,
+        "expected": 0.06437819320299809
+      }
+    },
+    {
+      "name": "final_source_hash_FP32",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "final_success_INT8-ALL",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "final_same_ids_INT8-ALL",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "final_same_dataset_INT8-ALL",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "final_same_benchmark_INT8-ALL",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "final_selection_commit_INT8-ALL",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "final_holdout_commit_INT8-ALL",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "final_metric_INT8-ALL_top_l_long",
+      "passed": true,
+      "details": {
+        "actual": 0.3949426125663215,
+        "expected": 0.3949426125663215
+      }
+    },
+    {
+      "name": "final_metric_std_INT8-ALL_top_l_long",
+      "passed": true,
+      "details": {
+        "actual": 0.1902214789046615,
+        "expected": 0.1902214789046615
+      }
+    },
+    {
+      "name": "final_metric_INT8-ALL_top_l_2_long",
+      "passed": true,
+      "details": {
+        "actual": 0.5049516112065753,
+        "expected": 0.5049516112065753
+      }
+    },
+    {
+      "name": "final_metric_std_INT8-ALL_top_l_2_long",
+      "passed": true,
+      "details": {
+        "actual": 0.2295037205689306,
+        "expected": 0.2295037205689306
+      }
+    },
+    {
+      "name": "final_metric_INT8-ALL_top_l_5_long",
+      "passed": true,
+      "details": {
+        "actual": 0.6172254942751774,
+        "expected": 0.6172254942751774
+      }
+    },
+    {
+      "name": "final_metric_std_INT8-ALL_top_l_5_long",
+      "passed": true,
+      "details": {
+        "actual": 0.26234159833278575,
+        "expected": 0.26234159833278575
+      }
+    },
+    {
+      "name": "final_metric_INT8-ALL_roc_auc_long",
+      "passed": true,
+      "details": {
+        "actual": 0.8874876749716386,
+        "expected": 0.8874876749716386
+      }
+    },
+    {
+      "name": "final_metric_std_INT8-ALL_roc_auc_long",
+      "passed": true,
+      "details": {
+        "actual": 0.13724621182040112,
+        "expected": 0.13724621182040112
+      }
+    },
+    {
+      "name": "final_metric_INT8-ALL_average_precision_long",
+      "passed": true,
+      "details": {
+        "actual": 0.36567706109930503,
+        "expected": 0.36567706109930503
+      }
+    },
+    {
+      "name": "final_metric_std_INT8-ALL_average_precision_long",
+      "passed": true,
+      "details": {
+        "actual": 0.1705246098337748,
+        "expected": 0.1705246098337748
+      }
+    },
+    {
+      "name": "final_benchmark_shape_INT8-ALL",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "final_e_inf_formula_INT8-ALL",
+      "passed": true,
+      "details": {
+        "actual": 0.10440291009516849,
+        "expected": 0.10440291009516849
+      }
+    },
+    {
+      "name": "final_energy_formula_INT8-ALL",
+      "passed": true,
+      "details": {
+        "actual": 0.0025193752436092785,
+        "expected": 0.0025193752436092785
+      }
+    },
+    {
+      "name": "final_throughput_formula_INT8-ALL",
+      "passed": true,
+      "details": {
+        "actual": 2.3498715383588102,
+        "expected": 2.3498715383588102
+      }
+    },
+    {
+      "name": "final_total_carbon_INT8-ALL",
+      "passed": true,
+      "details": {
+        "actual": 0.029728083339975862,
+        "expected": 0.029728083339975862
+      }
+    },
+    {
+      "name": "final_source_hash_INT8-ALL",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "final_difference_recomputed",
+      "passed": true,
+      "details": {
+        "actual": -0.0031157950382225685,
+        "expected": -0.0031157950382225685
+      }
+    },
+    {
+      "name": "final_primary_recomputed",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "final_extended_recomputed",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "final_decision_recomputed",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "final_candidate_e_inf",
+      "passed": true,
+      "details": {
+        "actual": 0.10440291009516849,
+        "expected": 0.10440291009516849
+      }
+    },
+    {
+      "name": "final_baseline_e_inf",
+      "passed": true,
+      "details": {
+        "actual": 0.22693093389263622,
+        "expected": 0.22693093389263622
+      }
+    },
+    {
+      "name": "roi_v4_delta_e_inf_g_per_1000",
+      "passed": true,
+      "details": {
+        "actual": 0.12252802379746773,
+        "expected": 0.12252802379746773
+      }
+    },
+    {
+      "name": "roi_v4_break_even_inferences",
+      "passed": true,
+      "details": {
+        "actual": 11362.41349874544,
+        "expected": 11362.41349874544
+      }
+    },
+    {
+      "name": "roi_v4_carbon_roi_1m_percent",
+      "passed": true,
+      "details": {
+        "actual": 8700.947088489722,
+        "expected": 8700.947088489722
+      }
+    },
+    {
+      "name": "roi_cumulative_delta_e_inf_g_per_1000",
+      "passed": true,
+      "details": {
+        "actual": 0.12252802379746773,
+        "expected": 0.12252802379746773
+      }
+    },
+    {
+      "name": "roi_cumulative_break_even_inferences",
+      "passed": true,
+      "details": {
+        "actual": 29262.53063585443,
+        "expected": 29262.53063585443
+      }
+    },
+    {
+      "name": "roi_cumulative_carbon_roi_1m_percent",
+      "passed": true,
+      "details": {
+        "actual": 3317.339438082407,
+        "expected": 3317.339438082407
+      }
+    },
+    {
+      "name": "final_throughput_speedup",
+      "passed": true,
+      "details": {
+        "actual": 2.174391011385241,
+        "expected": 2.174391011385241
+      }
+    },
+    {
+      "name": "selected_artifact_hash",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "selected_artifact_bytes",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "report_source_hash_PROTOCOL_V4.md",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "report_source_hash_results/v4_selection.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "report_source_hash_results/raw/v4_final_FP32.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "report_source_hash_results/raw/v4_final_INT8-ALL.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "report_source_hash_data/holdout_v4/manifest.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "report_source_hash_data/holdout_v4/proteins.npz",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "report_source_hash_data/holdout_v4/proteins.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "report_source_hash_data/holdout_v4/splits.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "report_generation_success",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "report_script_hash",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "report_output_hash_results/v4_final_report.json",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "report_output_hash_results/v4_dashboard.md",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "report_output_hash_results/v4_metrics.csv",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "report_output_hash_results/v4_per_protein_metrics.csv",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "figure_deterministic_results/v4_performance_carbon_roi.png",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "figure_deterministic_results/v4_performance_carbon_roi.svg",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "figure_deterministic_results/v4_validation_selection.png",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "figure_deterministic_results/v4_validation_selection.svg",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "no_raw_caches_tracked",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "selected_artifact_not_tracked",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "no_secret_files_tracked",
+      "passed": true,
+      "details": []
+    }
+  ],
+  "carbon": {
+    "project_name": "v4_audit",
+    "emissions_g": 0.0003160125388917643,
+    "energy_kwh": 7.625785204917091e-06,
+    "duration_s": 3.920911569000964,
+    "tracker_duration_s": 2.3304272110017337,
+    "cpu_energy_kwh": 1.3160561021430679e-06,
+    "ram_energy_kwh": 6.309729102774023e-06,
+    "gpu_energy_kwh": 0.0,
+    "cpu_power_w": 2.0684807230504827,
+    "ram_power_w": 10.0,
+    "cpu_utilization_percent": 9.5,
+    "tracking_mode": "machine",
+    "power_source": "codecarbon_cpu_load_tdp_estimate",
+    "cpu_model": "INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.30GHz",
+    "cpu_count": 5,
+    "country_iso_code": "FRA",
+    "codecarbon_version": "3.3.3",
+    "carbon_intensity_g_per_kwh": 41.440000000000005
+  }
+}

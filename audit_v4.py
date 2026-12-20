@@ -132,7 +132,7 @@ def main():
             check("holdout_audit_counts", identity["candidate_count"] == identity["reviewed_count"] == len(identity["audits"]) and identity["selected_count"] == 256)
             accepted = [row for row in identity["audits"] if row["accepted"]]
             check("holdout_accepted_count", len(accepted) == 256)
-            check("holdout_accepted_eligible", all(row["eligible"] and row["reference_max_identity"] < 0.30 and row["internal_max_identity"] < 0.30 for row in accepted))
+            check("holdout_accepted_eligible", all(row["eligible"] and row["reference_max_identity"] < 0.30 and row["internal_max_identity_at_review"] < 0.30 for row in accepted))
             close("holdout_reference_max_recomputed", max(row["reference_max_identity"] for row in accepted), manifest["reference_max_identity"])
             with np.load("data/holdout_v4/proteins.npz", allow_pickle=False) as archive:
                 internal = archive["internal_identity"].astype(np.float64)
