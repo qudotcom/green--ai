@@ -1,0 +1,60 @@
+{
+  "selection_rule": "Upper median (index len/2 after ascending sort) of frozen holdout top_l_5_long, ties broken by protein id",
+  "selected_index": 24,
+  "protein_count": 48,
+  "record_id": "6RRV_A_959_1085",
+  "selected_holdout_metrics": {
+    "top_l_medium": 0.07874015748031496,
+    "top_l_2_medium": 0.07936507936507936,
+    "top_l_5_medium": 0.04,
+    "top_l_long": 0.06299212598425197,
+    "top_l_2_long": 0.1111111111111111,
+    "top_l_5_long": 0.16,
+    "roc_auc_long": 0.7119173049596229,
+    "average_precision_long": 0.05184031398419432
+  },
+  "purpose": "Illustration only; no model or hyperparameter changes after holdout",
+  "carbon": {
+    "heavy": {
+      "project_name": "example_heavy",
+      "emissions_g": 0.000826533397835231,
+      "energy_kwh": 1.994530400181542e-05,
+      "duration_s": 7.138951688000816,
+      "tracker_duration_s": 5.599172031998023,
+      "cpu_energy_kwh": 4.5464299351613565e-06,
+      "ram_energy_kwh": 1.5398874066654064e-05,
+      "gpu_energy_kwh": 0.0,
+      "cpu_power_w": 2.947578831602128,
+      "ram_power_w": 10.0,
+      "cpu_utilization_percent": 21.68,
+      "tracking_mode": "machine",
+      "power_source": "codecarbon_cpu_load_tdp_estimate",
+      "cpu_model": "INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.30GHz",
+      "cpu_count": 5,
+      "country_iso_code": "FRA",
+      "codecarbon_version": "3.3.3",
+      "carbon_intensity_g_per_kwh": 41.44
+    },
+    "best": {
+      "project_name": "example_best",
+      "emissions_g": 0.0002206827126234924,
+      "energy_kwh": 5.325355034350686e-06,
+      "duration_s": 1.6078473839988874,
+      "tracker_duration_s": 1.5967607679995126,
+      "cpu_energy_kwh": 8.927675315576223e-07,
+      "ram_energy_kwh": 4.432587502793063e-06,
+      "gpu_energy_kwh": 0.0,
+      "cpu_power_w": 2.0118325387707054,
+      "ram_power_w": 10.0,
+      "cpu_utilization_percent": 22.1,
+      "tracking_mode": "machine",
+      "power_source": "codecarbon_cpu_load_tdp_estimate",
+      "cpu_model": "INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.30GHz",
+      "cpu_count": 5,
+      "country_iso_code": "FRA",
+      "codecarbon_version": "3.3.3",
+      "carbon_intensity_g_per_kwh": 41.44
+    }
+  },
+  "total_emissions_g": 0.0010472161104587235
+}

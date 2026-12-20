@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-12-20T17:01:31.405417+00:00",
+  "status": "sealed_before_prediction_metrics",
+  "prediction_metrics_computed": false,
+  "protocol_sha256": "9cb2ef1486ed4ae68758e1d3f99ac4099fb7e0d2eaf4edc51ed11d83db3b1e22",
+  "addenda": [
+    {
+      "path": "PROTOCOL_V4_ADDENDUM_HOLDOUT.md",
+      "sha256": "eacfca0451b60865c0849c14d3378e37798119b8cd74787019e8413db22285e6"
+    }
+  ],
+  "source": "RCSB PDB/mmCIF X-RAY resolution <= 2.0 Angstrom; official source files parsed directly",
+  "source_formats": {
+    "PDB": 239,
+    "mmCIF": 17
+  },
+  "valid_records_path": "results/raw/v4_holdout_valid_records_1200_1800_2400_3000_3600_4200_4800_5400_6000_6600_7200_7800_8400.json",
+  "valid_records_sha256": "f5d50397b0cbe38239b8204beae6ea2929f51c188e4b215fd98cbd7cb9f1fd5e",
+  "pages": [
+    1200,
+    1800,
+    2400,
+    3000,
+    3600,
+    4200,
+    4800,
+    5400,
+    6000,
+    6600,
+    7200,
+    7800,
+    8400
+  ],
+  "target_count": 256,
+  "row_count": 256,
+  "reference_count": 15470,
+  "reference_splits": {
+    "trRosetta": 15051,
+    "prior_RCSB_V1_V2": 384,
+    "CASP16_V3_rows": 35
+  },
+  "identity_definition": "1 - edlib NW editDistance / max(sequence lengths); length ratio below 0.30 maps to zero",
+  "identity_threshold": 0.3,
+  "reference_max_identity": 0.2996108949416343,
+  "internal_max_identity": 0.2857142857142857,
+  "length_stats": {
+    "count": 256,
+    "mean": 190.40625,
+    "std": 95.34525564199564,
+    "min": 64,
+    "max": 499
+  },
+  "candidate_audit_path": "results/raw/v4_holdout_candidate_audit_1200_1800_2400_3000_3600_4200_4800_5400_6000_6600_7200_7800_8400.json",
+  "candidate_audit_sha256": "e029b313a7dc645903838b7d42c64f48b19eabe52d030196397149903568c3eb",
+  "proteins_npz_sha256": "6ea804810cc4f9b82dd2edeb1f72fc585edb0765353885633a6704f43a1581d3",
+  "proteins_json_sha256": "4382e8b64ab3bc79d68deab059835042fdc41ed8b77d3cbe549d19b2a1f6989d",
+  "splits_json_sha256": "fd4816a91dc135a5c59be58f170d1dfecc3562241c694f452d793d4fee948e8b",
+  "carbon": {
+    "project_name": "v4_holdout_preparation_1200_1800_2400_3000_3600_4200_4800_5400_6000_6600_7200_7800_8400",
+    "emissions_g": 0.1836609149709751,
+    "energy_kwh": 0.004431971886365229,
+    "duration_s": 1326.5157074280014,
+    "tracker_duration_s": 1324.8638645740011,
+    "cpu_energy_kwh": 0.0007867368688820056,
+    "ram_energy_kwh": 0.0036452350174832203,
+    "gpu_energy_kwh": 0.0,
+    "cpu_power_w": 2.1454651198595234,
+    "ram_power_w": 10.0,
+    "cpu_utilization_percent": 20.04773413897281,
+    "tracking_mode": "machine",
+    "power_source": "codecarbon_cpu_load_tdp_estimate",
+    "cpu_model": "INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.30GHz",
+    "cpu_count": 5,
+    "country_iso_code": "FRA",
+    "codecarbon_version": "3.3.3",
+    "carbon_intensity_g_per_kwh": 41.44
+  }
+}

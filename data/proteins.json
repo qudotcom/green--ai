@@ -1,0 +1,5542 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-12-19T21:47:27.906671+00:00",
+  "source": "RCSB PDB",
+  "selection": "X-RAY, resolution <= 2.0 Angstrom, longest observed standard-amino-acid segment per entry",
+  "contact_definition": "Calpha-Calpha distance < 8 Angstrom",
+  "packages": {
+    "biopython": "1.89",
+    "edlib": "1.3.9.post1",
+    "numpy": "2.5.5",
+    "requests": "2.34.2"
+  },
+  "query_response": {
+    "query_id": "ce605855-f13c-4da4-8bb7-0dcfc7e91b03",
+    "result_type": "entry",
+    "total_count": 5891,
+    "result_set": [
+      {
+        "identifier": "5D8V",
+        "score": 1.0
+      },
+      {
+        "identifier": "1UCS",
+        "score": 1.0
+      },
+      {
+        "identifier": "3A38",
+        "score": 1.0
+      },
+      {
+        "identifier": "3A39",
+        "score": 1.0
+      },
+      {
+        "identifier": "1R6J",
+        "score": 1.0
+      },
+      {
+        "identifier": "2OV0",
+        "score": 1.0
+      },
+      {
+        "identifier": "8DTS",
+        "score": 1.0
+      },
+      {
+        "identifier": "3X34",
+        "score": 1.0
+      },
+      {
+        "identifier": "1X6Z",
+        "score": 1.0
+      },
+      {
+        "identifier": "7A5M",
+        "score": 1.0
+      },
+      {
+        "identifier": "5TDA",
+        "score": 1.0
+      },
+      {
+        "identifier": "1IUA",
+        "score": 1.0
+      },
+      {
+        "identifier": "2IZQ",
+        "score": 1.0
+      },
+      {
+        "identifier": "3UI4",
+        "score": 1.0
+      },
+      {
+        "identifier": "5NFM",
+        "score": 1.0
+      },
+      {
+        "identifier": "5WQQ",
+        "score": 1.0
+      },
+      {
+        "identifier": "5WQR",
+        "score": 1.0
+      },
+      {
+        "identifier": "6SYJ",
+        "score": 1.0
+      },
+      {
+        "identifier": "5HB7",
+        "score": 1.0
+      },
+      {
+        "identifier": "1NWZ",
+        "score": 1.0
+      },
+      {
+        "identifier": "2O9S",
+        "score": 1.0
+      },
+      {
+        "identifier": "3X32",
+        "score": 1.0
+      },
+      {
+        "identifier": "2O7A",
+        "score": 1.0
+      },
+      {
+        "identifier": "2YKZ",
+        "score": 1.0
+      },
+      {
+        "identifier": "3ZQV",
+        "score": 1.0
+      },
+      {
+        "identifier": "4EIC",
+        "score": 1.0
+      },
+      {
+        "identifier": "1MC2",
+        "score": 1.0
+      },
+      {
+        "identifier": "3PYP",
+        "score": 1.0
+      },
+      {
+        "identifier": "5EMB",
+        "score": 1.0
+      },
+      {
+        "identifier": "6AIQ",
+        "score": 1.0
+      },
+      {
+        "identifier": "6AIR",
+        "score": 1.0
+      },
+      {
+        "identifier": "6ETK",
+        "score": 1.0
+      },
+      {
+        "identifier": "6ETL",
+        "score": 1.0
+      },
+      {
+        "identifier": "6Q00",
+        "score": 1.0
+      },
+      {
+        "identifier": "6UN0",
+        "score": 1.0
+      },
+      {
+        "identifier": "7AOT",
+        "score": 1.0
+      },
+      {
+        "identifier": "7P4R",
+        "score": 1.0
+      },
+      {
+        "identifier": "3WDN",
+        "score": 1.0
+      },
+      {
+        "identifier": "8K9N",
+        "score": 1.0
+      },
+      {
+        "identifier": "1V6P",
+        "score": 1.0
+      },
+      {
+        "identifier": "4HS1",
+        "score": 1.0
+      },
+      {
+        "identifier": "4K8M",
+        "score": 1.0
+      },
+      {
+        "identifier": "5L87",
+        "score": 1.0
+      },
+      {
+        "identifier": "8ERE",
+        "score": 1.0
+      },
+      {
+        "identifier": "5O99",
+        "score": 1.0
+      },
+      {
+        "identifier": "3FIL",
+        "score": 1.0
+      },
+      {
+        "identifier": "3KLR",
+        "score": 1.0
+      },
+      {
+        "identifier": "2QDV",
+        "score": 1.0
+      },
+      {
+        "identifier": "3UI6",
+        "score": 1.0
+      },
+      {
+        "identifier": "7APW",
+        "score": 1.0
+      },
+      {
+        "identifier": "8AVU",
+        "score": 1.0
+      },
+      {
+        "identifier": "8R5K",
+        "score": 1.0
+      },
+      {
+        "identifier": "1ET1",
+        "score": 1.0
+      },
+      {
+        "identifier": "2IDQ",
+        "score": 1.0
+      },
+      {
+        "identifier": "2YL7",
+        "score": 1.0
+      },
+      {
+        "identifier": "3G21",
+        "score": 1.0
+      },
+      {
+        "identifier": "3ZR8",
+        "score": 1.0
+      },
+      {
+        "identifier": "3ZTM",
+        "score": 1.0
+      },
+      {
+        "identifier": "5GJI",
+        "score": 1.0
+      },
+      {
+        "identifier": "5I5B",
+        "score": 1.0
+      },
+      {
+        "identifier": "6UGC",
+        "score": 1.0
+      },
+      {
+        "identifier": "6UMZ",
+        "score": 1.0
+      },
+      {
+        "identifier": "1J0P",
+        "score": 1.0
+      },
+      {
+        "identifier": "2PVB",
+        "score": 1.0
+      },
+      {
+        "identifier": "5IG6",
+        "score": 1.0
+      },
+      {
+        "identifier": "5NC0",
+        "score": 1.0
+      },
+      {
+        "identifier": "9LH0",
+        "score": 1.0
+      },
+      {
+        "identifier": "1IQZ",
+        "score": 1.0
+      },
+      {
+        "identifier": "1L9L",
+        "score": 1.0
+      },
+      {
+        "identifier": "2GBA",
+        "score": 1.0
+      },
+      {
+        "identifier": "2PPN",
+        "score": 1.0
+      },
+      {
+        "identifier": "2QDW",
+        "score": 1.0
+      },
+      {
+        "identifier": "3W7Y",
+        "score": 1.0
+      },
+      {
+        "identifier": "6CNW",
+        "score": 1.0
+      },
+      {
+        "identifier": "6ETM",
+        "score": 1.0
+      },
+      {
+        "identifier": "6ETN",
+        "score": 1.0
+      },
+      {
+        "identifier": "7A2X",
+        "score": 1.0
+      },
+      {
+        "identifier": "9GYD",
+        "score": 1.0
+      },
+      {
+        "identifier": "6UMY",
+        "score": 1.0
+      },
+      {
+        "identifier": "1B0Y",
+        "score": 1.0
+      },
+      {
+        "identifier": "1OK0",
+        "score": 1.0
+      },
+      {
+        "identifier": "1VBW",
+        "score": 1.0
+      },
+      {
+        "identifier": "3X33",
+        "score": 1.0
+      },
+      {
+        "identifier": "5QU8",
+        "score": 1.0
+      },
+      {
+        "identifier": "2PPP",
+        "score": 1.0
+      },
+      {
+        "identifier": "4QB3",
+        "score": 1.0
+      },
+      {
+        "identifier": "5IBN",
+        "score": 1.0
+      },
+      {
+        "identifier": "6Q6T",
+        "score": 1.0
+      },
+      {
+        "identifier": "7A31",
+        "score": 1.0
+      },
+      {
+        "identifier": "4MZC",
+        "score": 1.0
+      },
+      {
+        "identifier": "1OT6",
+        "score": 1.0
+      },
+      {
+        "identifier": "1ZZK",
+        "score": 1.0
+      },
+      {
+        "identifier": "2FLA",
+        "score": 1.0
+      },
+      {
+        "identifier": "2IDU",
+        "score": 1.0
+      },
+      {
+        "identifier": "2YL0",
+        "score": 1.0
+      },
+      {
+        "identifier": "352D",
+        "score": 1.0
+      },
+      {
+        "identifier": "3ODV",
+        "score": 1.0
+      },
+      {
+        "identifier": "3WGE",
+        "score": 1.0
+      },
+      {
+        "identifier": "3X35",
+        "score": 1.0
+      },
+      {
+        "identifier": "4XDX",
+        "score": 1.0
+      },
+      {
+        "identifier": "4Z8J",
+        "score": 1.0
+      },
+      {
+        "identifier": "5II6",
+        "score": 1.0
+      },
+      {
+        "identifier": "6FO5",
+        "score": 1.0
+      },
+      {
+        "identifier": "6YTU",
+        "score": 1.0
+      },
+      {
+        "identifier": "7AVJ",
+        "score": 1.0
+      },
+      {
+        "identifier": "7JX4",
+        "score": 1.0
+      },
+      {
+        "identifier": "7SJJ",
+        "score": 1.0
+      },
+      {
+        "identifier": "8PMF",
+        "score": 1.0
+      },
+      {
+        "identifier": "9TNG",
+        "score": 1.0
+      },
+      {
+        "identifier": "9TXE",
+        "score": 1.0
+      },
+      {
+        "identifier": "5E7W",
+        "score": 1.0
+      },
+      {
+        "identifier": "1AHO",
+        "score": 1.0
+      },
+      {
+        "identifier": "1U2H",
+        "score": 1.0
+      },
+      {
+        "identifier": "1UFY",
+        "score": 1.0
+      },
+      {
+        "identifier": "1X6X",
+        "score": 1.0
+      },
+      {
+        "identifier": "2XOD",
+        "score": 1.0
+      },
+      {
+        "identifier": "3AGN",
+        "score": 1.0
+      },
+      {
+        "identifier": "3O5Q",
+        "score": 1.0
+      },
+      {
+        "identifier": "3PUC",
+        "score": 1.0
+      },
+      {
+        "identifier": "3ZZP",
+        "score": 1.0
+      },
+      {
+        "identifier": "6JPT",
+        "score": 1.0
+      },
+      {
+        "identifier": "7A33",
+        "score": 1.0
+      },
+      {
+        "identifier": "8A3G",
+        "score": 1.0
+      },
+      {
+        "identifier": "1C75",
+        "score": 1.0
+      },
+      {
+        "identifier": "1G4I",
+        "score": 1.0
+      },
+      {
+        "identifier": "1M1Q",
+        "score": 1.0
+      },
+      {
+        "identifier": "1TG0",
+        "score": 1.0
+      },
+      {
+        "identifier": "1VL9",
+        "score": 1.0
+      },
+      {
+        "identifier": "1XMK",
+        "score": 1.0
+      },
+      {
+        "identifier": "1ZLB",
+        "score": 1.0
+      },
+      {
+        "identifier": "3GOE",
+        "score": 1.0
+      },
+      {
+        "identifier": "3LL1",
+        "score": 1.0
+      },
+      {
+        "identifier": "3LL2",
+        "score": 1.0
+      },
+      {
+        "identifier": "3WCQ",
+        "score": 1.0
+      },
+      {
+        "identifier": "4PNO",
+        "score": 1.0
+      },
+      {
+        "identifier": "5XQV",
+        "score": 1.0
+      },
+      {
+        "identifier": "6UN2",
+        "score": 1.0
+      },
+      {
+        "identifier": "7A2Y",
+        "score": 1.0
+      },
+      {
+        "identifier": "7L71",
+        "score": 1.0
+      },
+      {
+        "identifier": "7SPX",
+        "score": 1.0
+      },
+      {
+        "identifier": "8UDN",
+        "score": 1.0
+      },
+      {
+        "identifier": "6RYG",
+        "score": 1.0
+      },
+      {
+        "identifier": "4RTZ",
+        "score": 1.0
+      },
+      {
+        "identifier": "1GO6",
+        "score": 1.0
+      },
+      {
+        "identifier": "1TQG",
+        "score": 1.0
+      },
+      {
+        "identifier": "1UNQ",
+        "score": 1.0
+      },
+      {
+        "identifier": "2G58",
+        "score": 1.0
+      },
+      {
+        "identifier": "2PNE",
+        "score": 1.0
+      },
+      {
+        "identifier": "2WW6",
+        "score": 1.0
+      },
+      {
+        "identifier": "2ZPM",
+        "score": 1.0
+      },
+      {
+        "identifier": "3AZD",
+        "score": 1.0
+      },
+      {
+        "identifier": "3FSA",
+        "score": 1.0
+      },
+      {
+        "identifier": "3PSM",
+        "score": 1.0
+      },
+      {
+        "identifier": "4HVU",
+        "score": 1.0
+      },
+      {
+        "identifier": "4HVW",
+        "score": 1.0
+      },
+      {
+        "identifier": "5HMV",
+        "score": 1.0
+      },
+      {
+        "identifier": "5NFK",
+        "score": 1.0
+      },
+      {
+        "identifier": "5XR0",
+        "score": 1.0
+      },
+      {
+        "identifier": "6K9J",
+        "score": 1.0
+      },
+      {
+        "identifier": "6TX6",
+        "score": 1.0
+      },
+      {
+        "identifier": "7QYO",
+        "score": 1.0
+      },
+      {
+        "identifier": "3AGO",
+        "score": 1.0
+      },
+      {
+        "identifier": "4AQO",
+        "score": 1.0
+      },
+      {
+        "identifier": "4GZN",
+        "score": 1.0
+      },
+      {
+        "identifier": "4ZC9",
+        "score": 1.0
+      },
+      {
+        "identifier": "7A2W",
+        "score": 1.0
+      },
+      {
+        "identifier": "8A55",
+        "score": 1.0
+      },
+      {
+        "identifier": "8CHN",
+        "score": 1.0
+      },
+      {
+        "identifier": "9P34",
+        "score": 1.0
+      },
+      {
+        "identifier": "1G2Y",
+        "score": 1.0
+      },
+      {
+        "identifier": "1IR0",
+        "score": 1.0
+      },
+      {
+        "identifier": "1LKK",
+        "score": 1.0
+      },
+      {
+        "identifier": "1MSO",
+        "score": 1.0
+      },
+      {
+        "identifier": "1OAI",
+        "score": 1.0
+      },
+      {
+        "identifier": "1OT9",
+        "score": 1.0
+      },
+      {
+        "identifier": "2CHH",
+        "score": 1.0
+      },
+      {
+        "identifier": "2EWI",
+        "score": 1.0
+      },
+      {
+        "identifier": "2EWK",
+        "score": 1.0
+      },
+      {
+        "identifier": "2GKG",
+        "score": 1.0
+      },
+      {
+        "identifier": "2I4A",
+        "score": 1.0
+      },
+      {
+        "identifier": "2IDS",
+        "score": 1.0
+      },
+      {
+        "identifier": "2IDT",
+        "score": 1.0
+      },
+      {
+        "identifier": "2P5K",
+        "score": 1.0
+      },
+      {
+        "identifier": "2PND",
+        "score": 1.0
+      },
+      {
+        "identifier": "2QCP",
+        "score": 1.0
+      },
+      {
+        "identifier": "2QSK",
+        "score": 1.0
+      },
+      {
+        "identifier": "2XJI",
+        "score": 1.0
+      },
+      {
+        "identifier": "2YYX",
+        "score": 1.0
+      },
+      {
+        "identifier": "3AUB",
+        "score": 1.0
+      },
+      {
+        "identifier": "3E6Z",
+        "score": 1.0
+      },
+      {
+        "identifier": "3H31",
+        "score": 1.0
+      },
+      {
+        "identifier": "3O5P",
+        "score": 1.0
+      },
+      {
+        "identifier": "3TRV",
+        "score": 1.0
+      },
+      {
+        "identifier": "4DP9",
+        "score": 1.0
+      },
+      {
+        "identifier": "4DPB",
+        "score": 1.0
+      },
+      {
+        "identifier": "4DRQ",
+        "score": 1.0
+      },
+      {
+        "identifier": "4JP6",
+        "score": 1.0
+      },
+      {
+        "identifier": "4LN2",
+        "score": 1.0
+      },
+      {
+        "identifier": "4YNH",
+        "score": 1.0
+      },
+      {
+        "identifier": "5D14",
+        "score": 1.0
+      },
+      {
+        "identifier": "5HQ1",
+        "score": 1.0
+      },
+      {
+        "identifier": "5JIG",
+        "score": 1.0
+      },
+      {
+        "identifier": "5OBK",
+        "score": 1.0
+      },
+      {
+        "identifier": "5SV5",
+        "score": 1.0
+      },
+      {
+        "identifier": "5XQU",
+        "score": 1.0
+      },
+      {
+        "identifier": "6CDX",
+        "score": 1.0
+      },
+      {
+        "identifier": "6HG7",
+        "score": 1.0
+      },
+      {
+        "identifier": "6I7Y",
+        "score": 1.0
+      },
+      {
+        "identifier": "6L8G",
+        "score": 1.0
+      },
+      {
+        "identifier": "6NFR",
+        "score": 1.0
+      },
+      {
+        "identifier": "6RYN",
+        "score": 1.0
+      },
+      {
+        "identifier": "6YF3",
+        "score": 1.0
+      },
+      {
+        "identifier": "7B5W",
+        "score": 1.0
+      },
+      {
+        "identifier": "7Q1Q",
+        "score": 1.0
+      },
+      {
+        "identifier": "8CHP",
+        "score": 1.0
+      },
+      {
+        "identifier": "8EY3",
+        "score": 1.0
+      },
+      {
+        "identifier": "9F6S",
+        "score": 1.0
+      },
+      {
+        "identifier": "9GYN",
+        "score": 1.0
+      },
+      {
+        "identifier": "3TEU",
+        "score": 1.0
+      },
+      {
+        "identifier": "8YMG",
+        "score": 1.0
+      },
+      {
+        "identifier": "4BPF",
+        "score": 1.0
+      },
+      {
+        "identifier": "7A3M",
+        "score": 1.0
+      },
+      {
+        "identifier": "8CHQ",
+        "score": 1.0
+      },
+      {
+        "identifier": "8DZY",
+        "score": 1.0
+      },
+      {
+        "identifier": "8E09",
+        "score": 1.0
+      },
+      {
+        "identifier": "8FNS",
+        "score": 1.0
+      },
+      {
+        "identifier": "8KDX",
+        "score": 1.0
+      },
+      {
+        "identifier": "8YMI",
+        "score": 1.0
+      },
+      {
+        "identifier": "9C5S",
+        "score": 1.0
+      },
+      {
+        "identifier": "9P33",
+        "score": 1.0
+      },
+      {
+        "identifier": "5E1Y",
+        "score": 1.0
+      },
+      {
+        "identifier": "5E21",
+        "score": 1.0
+      },
+      {
+        "identifier": "9IHA",
+        "score": 1.0
+      },
+      {
+        "identifier": "8YMF",
+        "score": 1.0
+      },
+      {
+        "identifier": "1CC8",
+        "score": 1.0
+      },
+      {
+        "identifier": "1I27",
+        "score": 1.0
+      },
+      {
+        "identifier": "1M1R",
+        "score": 1.0
+      },
+      {
+        "identifier": "1RW1",
+        "score": 1.0
+      },
+      {
+        "identifier": "2NT4",
+        "score": 1.0
+      },
+      {
+        "identifier": "3ABN",
+        "score": 1.0
+      },
+      {
+        "identifier": "4JFM",
+        "score": 1.0
+      },
+      {
+        "identifier": "4P5S",
+        "score": 1.0
+      },
+      {
+        "identifier": "5AOT",
+        "score": 1.0
+      },
+      {
+        "identifier": "6ETO",
+        "score": 1.0
+      },
+      {
+        "identifier": "6ETP",
+        "score": 1.0
+      },
+      {
+        "identifier": "6QAZ",
+        "score": 1.0
+      },
+      {
+        "identifier": "7T5U",
+        "score": 1.0
+      },
+      {
+        "identifier": "8E1K",
+        "score": 1.0
+      },
+      {
+        "identifier": "9ZDI",
+        "score": 1.0
+      },
+      {
+        "identifier": "5YDE",
+        "score": 1.0
+      },
+      {
+        "identifier": "8AG2",
+        "score": 1.0
+      },
+      {
+        "identifier": "2YL1",
+        "score": 1.0
+      },
+      {
+        "identifier": "3AHW",
+        "score": 1.0
+      },
+      {
+        "identifier": "3B64",
+        "score": 1.0
+      },
+      {
+        "identifier": "3ZQY",
+        "score": 1.0
+      },
+      {
+        "identifier": "4EIE",
+        "score": 1.0
+      },
+      {
+        "identifier": "4NDT",
+        "score": 1.0
+      },
+      {
+        "identifier": "4TX0",
+        "score": 1.0
+      },
+      {
+        "identifier": "5D5Y",
+        "score": 1.0
+      },
+      {
+        "identifier": "5OAZ",
+        "score": 1.0
+      },
+      {
+        "identifier": "5Y46",
+        "score": 1.0
+      },
+      {
+        "identifier": "6EF7",
+        "score": 1.0
+      },
+      {
+        "identifier": "6YF2",
+        "score": 1.0
+      },
+      {
+        "identifier": "6BQA",
+        "score": 1.0
+      },
+      {
+        "identifier": "6DCM",
+        "score": 1.0
+      },
+      {
+        "identifier": "4MZB",
+        "score": 1.0
+      },
+      {
+        "identifier": "6N9H",
+        "score": 1.0
+      },
+      {
+        "identifier": "2YL3",
+        "score": 1.0
+      },
+      {
+        "identifier": "3OV5",
+        "score": 1.0
+      },
+      {
+        "identifier": "4EIF",
+        "score": 1.0
+      },
+      {
+        "identifier": "4OMO",
+        "score": 1.0
+      },
+      {
+        "identifier": "6HR0",
+        "score": 1.0
+      },
+      {
+        "identifier": "6KGI",
+        "score": 1.0
+      },
+      {
+        "identifier": "6MM2",
+        "score": 1.0
+      },
+      {
+        "identifier": "8DZU",
+        "score": 1.0
+      },
+      {
+        "identifier": "8YMH",
+        "score": 1.0
+      },
+      {
+        "identifier": "9HRV",
+        "score": 1.0
+      },
+      {
+        "identifier": "5I40",
+        "score": 1.0
+      },
+      {
+        "identifier": "4AOH",
+        "score": 1.0
+      },
+      {
+        "identifier": "6ENP",
+        "score": 1.0
+      },
+      {
+        "identifier": "6QJK",
+        "score": 1.0
+      },
+      {
+        "identifier": "1KF3",
+        "score": 1.0
+      },
+      {
+        "identifier": "1LWB",
+        "score": 1.0
+      },
+      {
+        "identifier": "1M9Z",
+        "score": 1.0
+      },
+      {
+        "identifier": "1SF3",
+        "score": 1.0
+      },
+      {
+        "identifier": "2E3W",
+        "score": 1.0
+      },
+      {
+        "identifier": "2QJ7",
+        "score": 1.0
+      },
+      {
+        "identifier": "2V9B",
+        "score": 1.0
+      },
+      {
+        "identifier": "2YLG",
+        "score": 1.0
+      },
+      {
+        "identifier": "3EUN",
+        "score": 1.0
+      },
+      {
+        "identifier": "3EY6",
+        "score": 1.0
+      },
+      {
+        "identifier": "3FS9",
+        "score": 1.0
+      },
+      {
+        "identifier": "3ZTZ",
+        "score": 1.0
+      },
+      {
+        "identifier": "4AFF",
+        "score": 1.0
+      },
+      {
+        "identifier": "4DPA",
+        "score": 1.0
+      },
+      {
+        "identifier": "4JFI",
+        "score": 1.0
+      },
+      {
+        "identifier": "5B8D",
+        "score": 1.0
+      },
+      {
+        "identifier": "5BT3",
+        "score": 1.0
+      },
+      {
+        "identifier": "5EI4",
+        "score": 1.0
+      },
+      {
+        "identifier": "5FAF",
+        "score": 1.0
+      },
+      {
+        "identifier": "5J0D",
+        "score": 1.0
+      },
+      {
+        "identifier": "5NYK",
+        "score": 1.0
+      },
+      {
+        "identifier": "5R4O",
+        "score": 1.0
+      },
+      {
+        "identifier": "6DBC",
+        "score": 1.0
+      },
+      {
+        "identifier": "6DDJ",
+        "score": 1.0
+      },
+      {
+        "identifier": "6FJ7",
+        "score": 1.0
+      },
+      {
+        "identifier": "6SID",
+        "score": 1.0
+      },
+      {
+        "identifier": "6YQN",
+        "score": 1.0
+      },
+      {
+        "identifier": "7PVS",
+        "score": 1.0
+      },
+      {
+        "identifier": "7RN2",
+        "score": 1.0
+      },
+      {
+        "identifier": "7SPW",
+        "score": 1.0
+      },
+      {
+        "identifier": "8OMW",
+        "score": 1.0
+      },
+      {
+        "identifier": "4J9C",
+        "score": 1.0
+      },
+      {
+        "identifier": "4N6X",
+        "score": 1.0
+      },
+      {
+        "identifier": "7ET5",
+        "score": 1.0
+      },
+      {
+        "identifier": "1QOW",
+        "score": 1.0
+      },
+      {
+        "identifier": "4DPC",
+        "score": 1.0
+      },
+      {
+        "identifier": "5HUB",
+        "score": 1.0
+      },
+      {
+        "identifier": "5NGX",
+        "score": 1.0
+      },
+      {
+        "identifier": "6TX4",
+        "score": 1.0
+      },
+      {
+        "identifier": "8CMP",
+        "score": 1.0
+      },
+      {
+        "identifier": "9V62",
+        "score": 1.0
+      },
+      {
+        "identifier": "4DRN",
+        "score": 1.0
+      },
+      {
+        "identifier": "8GQQ",
+        "score": 1.0
+      },
+      {
+        "identifier": "2O90",
+        "score": 1.0
+      },
+      {
+        "identifier": "2XL6",
+        "score": 1.0
+      },
+      {
+        "identifier": "4DP8",
+        "score": 1.0
+      },
+      {
+        "identifier": "5I89",
+        "score": 1.0
+      },
+      {
+        "identifier": "5KH9",
+        "score": 1.0
+      },
+      {
+        "identifier": "5NVG",
+        "score": 1.0
+      },
+      {
+        "identifier": "5W0G",
+        "score": 1.0
+      },
+      {
+        "identifier": "6V67",
+        "score": 1.0
+      },
+      {
+        "identifier": "6XUZ",
+        "score": 1.0
+      },
+      {
+        "identifier": "6YQO",
+        "score": 1.0
+      },
+      {
+        "identifier": "7CX5",
+        "score": 1.0
+      },
+      {
+        "identifier": "4Q2L",
+        "score": 1.0
+      },
+      {
+        "identifier": "3V1E",
+        "score": 1.0
+      },
+      {
+        "identifier": "7ZUG",
+        "score": 1.0
+      },
+      {
+        "identifier": "1JBE",
+        "score": 1.0
+      },
+      {
+        "identifier": "2XMJ",
+        "score": 1.0
+      },
+      {
+        "identifier": "2Y5M",
+        "score": 1.0
+      },
+      {
+        "identifier": "2YEO",
+        "score": 1.0
+      },
+      {
+        "identifier": "3O1C",
+        "score": 1.0
+      },
+      {
+        "identifier": "3O1X",
+        "score": 1.0
+      },
+      {
+        "identifier": "3UE7",
+        "score": 1.0
+      },
+      {
+        "identifier": "4DP7",
+        "score": 1.0
+      },
+      {
+        "identifier": "4FKA",
+        "score": 1.0
+      },
+      {
+        "identifier": "4J1P",
+        "score": 1.0
+      },
+      {
+        "identifier": "4JFJ",
+        "score": 1.0
+      },
+      {
+        "identifier": "4RQR",
+        "score": 1.0
+      },
+      {
+        "identifier": "4W9Q",
+        "score": 1.0
+      },
+      {
+        "identifier": "5TOG",
+        "score": 1.0
+      },
+      {
+        "identifier": "6ETQ",
+        "score": 1.0
+      },
+      {
+        "identifier": "6TX5",
+        "score": 1.0
+      },
+      {
+        "identifier": "6ZED",
+        "score": 1.0
+      },
+      {
+        "identifier": "7Q1R",
+        "score": 1.0
+      },
+      {
+        "identifier": "8RF6",
+        "score": 1.0
+      },
+      {
+        "identifier": "9I2I",
+        "score": 1.0
+      },
+      {
+        "identifier": "6OSN",
+        "score": 1.0
+      },
+      {
+        "identifier": "7BLA",
+        "score": 1.0
+      },
+      {
+        "identifier": "1NKD",
+        "score": 1.0
+      },
+      {
+        "identifier": "2ZJX",
+        "score": 1.0
+      },
+      {
+        "identifier": "2ZVX",
+        "score": 1.0
+      },
+      {
+        "identifier": "3T7L",
+        "score": 1.0
+      },
+      {
+        "identifier": "4GS3",
+        "score": 1.0
+      },
+      {
+        "identifier": "4P5R",
+        "score": 1.0
+      },
+      {
+        "identifier": "4QMC",
+        "score": 1.0
+      },
+      {
+        "identifier": "5AGF",
+        "score": 1.0
+      },
+      {
+        "identifier": "7APQ",
+        "score": 1.0
+      },
+      {
+        "identifier": "7OGW",
+        "score": 1.0
+      },
+      {
+        "identifier": "8E02",
+        "score": 1.0
+      },
+      {
+        "identifier": "9FMY",
+        "score": 1.0
+      },
+      {
+        "identifier": "4MPA",
+        "score": 1.0
+      },
+      {
+        "identifier": "5OHQ",
+        "score": 1.0
+      },
+      {
+        "identifier": "6XVC",
+        "score": 1.0
+      },
+      {
+        "identifier": "8A4Y",
+        "score": 1.0
+      },
+      {
+        "identifier": "1BKR",
+        "score": 1.0
+      },
+      {
+        "identifier": "1CTJ",
+        "score": 1.0
+      },
+      {
+        "identifier": "1D4T",
+        "score": 1.0
+      },
+      {
+        "identifier": "1F9I",
+        "score": 1.0
+      },
+      {
+        "identifier": "1GMX",
+        "score": 1.0
+      },
+      {
+        "identifier": "1KF2",
+        "score": 1.0
+      },
+      {
+        "identifier": "1KF4",
+        "score": 1.0
+      },
+      {
+        "identifier": "1OTA",
+        "score": 1.0
+      },
+      {
+        "identifier": "1OTB",
+        "score": 1.0
+      },
+      {
+        "identifier": "1SF5",
+        "score": 1.0
+      },
+      {
+        "identifier": "1T2I",
+        "score": 1.0
+      },
+      {
+        "identifier": "1T8K",
+        "score": 1.0
+      },
+      {
+        "identifier": "1TJ9",
+        "score": 1.0
+      },
+      {
+        "identifier": "1TK4",
+        "score": 1.0
+      },
+      {
+        "identifier": "1W7Q",
+        "score": 1.0
+      },
+      {
+        "identifier": "1ZWP",
+        "score": 1.0
+      },
+      {
+        "identifier": "2ASC",
+        "score": 1.0
+      },
+      {
+        "identifier": "2BAX",
+        "score": 1.0
+      },
+      {
+        "identifier": "2BCH",
+        "score": 1.0
+      },
+      {
+        "identifier": "2EWU",
+        "score": 1.0
+      },
+      {
+        "identifier": "2FE5",
+        "score": 1.0
+      },
+      {
+        "identifier": "2NUI",
+        "score": 1.0
+      },
+      {
+        "identifier": "2RHF",
+        "score": 1.0
+      },
+      {
+        "identifier": "2WRA",
+        "score": 1.0
+      },
+      {
+        "identifier": "2X4K",
+        "score": 1.0
+      },
+      {
+        "identifier": "2XM4",
+        "score": 1.0
+      },
+      {
+        "identifier": "3O5R",
+        "score": 1.0
+      },
+      {
+        "identifier": "3P4H",
+        "score": 1.0
+      },
+      {
+        "identifier": "3QGZ",
+        "score": 1.0
+      },
+      {
+        "identifier": "3SNF",
+        "score": 1.0
+      },
+      {
+        "identifier": "47XU",
+        "score": 1.0
+      },
+      {
+        "identifier": "4DRO",
+        "score": 1.0
+      },
+      {
+        "identifier": "4ES1",
+        "score": 1.0
+      },
+      {
+        "identifier": "4H4N",
+        "score": 1.0
+      },
+      {
+        "identifier": "4HE6",
+        "score": 1.0
+      },
+      {
+        "identifier": "4HUA",
+        "score": 1.0
+      },
+      {
+        "identifier": "4HVV",
+        "score": 1.0
+      },
+      {
+        "identifier": "4J8C",
+        "score": 1.0
+      },
+      {
+        "identifier": "4LMM",
+        "score": 1.0
+      },
+      {
+        "identifier": "4NYX",
+        "score": 1.0
+      },
+      {
+        "identifier": "4YL4",
+        "score": 1.0
+      },
+      {
+        "identifier": "5AUL",
+        "score": 1.0
+      },
+      {
+        "identifier": "5FG6",
+        "score": 1.0
+      },
+      {
+        "identifier": "5OD4",
+        "score": 1.0
+      },
+      {
+        "identifier": "6EXX",
+        "score": 1.0
+      },
+      {
+        "identifier": "6FGG",
+        "score": 1.0
+      },
+      {
+        "identifier": "6M80",
+        "score": 1.0
+      },
+      {
+        "identifier": "6MYE",
+        "score": 1.0
+      },
+      {
+        "identifier": "6RCF",
+        "score": 1.0
+      },
+      {
+        "identifier": "6RRV",
+        "score": 1.0
+      },
+      {
+        "identifier": "6S25",
+        "score": 1.0
+      },
+      {
+        "identifier": "6W2G",
+        "score": 1.0
+      },
+      {
+        "identifier": "7C65",
+        "score": 1.0
+      },
+      {
+        "identifier": "7CIO",
+        "score": 1.0
+      },
+      {
+        "identifier": "7MNK",
+        "score": 1.0
+      },
+      {
+        "identifier": "7MW7",
+        "score": 1.0
+      },
+      {
+        "identifier": "7QF3",
+        "score": 1.0
+      },
+      {
+        "identifier": "7R0L",
+        "score": 1.0
+      },
+      {
+        "identifier": "7VRM",
+        "score": 1.0
+      },
+      {
+        "identifier": "7YUG",
+        "score": 1.0
+      },
+      {
+        "identifier": "8BA6",
+        "score": 1.0
+      },
+      {
+        "identifier": "8CHR",
+        "score": 1.0
+      },
+      {
+        "identifier": "8CRK",
+        "score": 1.0
+      },
+      {
+        "identifier": "8P9G",
+        "score": 1.0
+      },
+      {
+        "identifier": "8RF5",
+        "score": 1.0
+      },
+      {
+        "identifier": "8RFC",
+        "score": 1.0
+      },
+      {
+        "identifier": "9GYU",
+        "score": 1.0
+      },
+      {
+        "identifier": "9R7B",
+        "score": 1.0
+      },
+      {
+        "identifier": "9TXQ",
+        "score": 1.0
+      },
+      {
+        "identifier": "5ILU",
+        "score": 1.0
+      },
+      {
+        "identifier": "5IWH",
+        "score": 1.0
+      },
+      {
+        "identifier": "5TDB",
+        "score": 1.0
+      },
+      {
+        "identifier": "5VNY",
+        "score": 1.0
+      },
+      {
+        "identifier": "3U97",
+        "score": 1.0
+      },
+      {
+        "identifier": "4N7F",
+        "score": 1.0
+      },
+      {
+        "identifier": "8XO3",
+        "score": 1.0
+      },
+      {
+        "identifier": "29KI",
+        "score": 1.0
+      },
+      {
+        "identifier": "3LKY",
+        "score": 1.0
+      },
+      {
+        "identifier": "3U23",
+        "score": 1.0
+      },
+      {
+        "identifier": "4WGZ",
+        "score": 1.0
+      },
+      {
+        "identifier": "4WWB",
+        "score": 1.0
+      },
+      {
+        "identifier": "5R4M",
+        "score": 1.0
+      },
+      {
+        "identifier": "5W0H",
+        "score": 1.0
+      },
+      {
+        "identifier": "6XY0",
+        "score": 1.0
+      },
+      {
+        "identifier": "7AKT",
+        "score": 1.0
+      },
+      {
+        "identifier": "8RF4",
+        "score": 1.0
+      },
+      {
+        "identifier": "5OAB",
+        "score": 1.0
+      },
+      {
+        "identifier": "34WA",
+        "score": 1.0
+      },
+      {
+        "identifier": "8PIQ",
+        "score": 1.0
+      },
+      {
+        "identifier": "1SAU",
+        "score": 1.0
+      },
+      {
+        "identifier": "1TUK",
+        "score": 1.0
+      },
+      {
+        "identifier": "2GZV",
+        "score": 1.0
+      },
+      {
+        "identifier": "2WJ5",
+        "score": 1.0
+      },
+      {
+        "identifier": "2XLE",
+        "score": 1.0
+      },
+      {
+        "identifier": "3TT8",
+        "score": 1.0
+      },
+      {
+        "identifier": "3U01",
+        "score": 1.0
+      },
+      {
+        "identifier": "5JVE",
+        "score": 1.0
+      },
+      {
+        "identifier": "5TOF",
+        "score": 1.0
+      },
+      {
+        "identifier": "5XX2",
+        "score": 1.0
+      },
+      {
+        "identifier": "5XX3",
+        "score": 1.0
+      },
+      {
+        "identifier": "6CPZ",
+        "score": 1.0
+      },
+      {
+        "identifier": "6JK3",
+        "score": 1.0
+      },
+      {
+        "identifier": "6YF1",
+        "score": 1.0
+      },
+      {
+        "identifier": "6ZEL",
+        "score": 1.0
+      },
+      {
+        "identifier": "8CHM",
+        "score": 1.0
+      },
+      {
+        "identifier": "8RF8",
+        "score": 1.0
+      },
+      {
+        "identifier": "3TYS",
+        "score": 1.0
+      },
+      {
+        "identifier": "6Z5Z",
+        "score": 1.0
+      },
+      {
+        "identifier": "5K86",
+        "score": 1.0
+      },
+      {
+        "identifier": "3V1C",
+        "score": 1.0
+      },
+      {
+        "identifier": "1ZGX",
+        "score": 1.0
+      },
+      {
+        "identifier": "2JLI",
+        "score": 1.0
+      },
+      {
+        "identifier": "2X2O",
+        "score": 1.0
+      },
+      {
+        "identifier": "2YXF",
+        "score": 1.0
+      },
+      {
+        "identifier": "3K6I",
+        "score": 1.0
+      },
+      {
+        "identifier": "4EID",
+        "score": 1.0
+      },
+      {
+        "identifier": "5JUA",
+        "score": 1.0
+      },
+      {
+        "identifier": "5R4L",
+        "score": 1.0
+      },
+      {
+        "identifier": "6J2M",
+        "score": 1.0
+      },
+      {
+        "identifier": "6N3D",
+        "score": 1.0
+      },
+      {
+        "identifier": "6SWI",
+        "score": 1.0
+      },
+      {
+        "identifier": "6TX7",
+        "score": 1.0
+      },
+      {
+        "identifier": "6U97",
+        "score": 1.0
+      },
+      {
+        "identifier": "7IRF",
+        "score": 1.0
+      },
+      {
+        "identifier": "8RFD",
+        "score": 1.0
+      },
+      {
+        "identifier": "8WQO",
+        "score": 1.0
+      },
+      {
+        "identifier": "9SRH",
+        "score": 1.0
+      },
+      {
+        "identifier": "9F1J",
+        "score": 1.0
+      },
+      {
+        "identifier": "7APT",
+        "score": 1.0
+      },
+      {
+        "identifier": "9T90",
+        "score": 1.0
+      },
+      {
+        "identifier": "1W5U",
+        "score": 1.0
+      },
+      {
+        "identifier": "2XL8",
+        "score": 1.0
+      },
+      {
+        "identifier": "2XLH",
+        "score": 1.0
+      },
+      {
+        "identifier": "4LWU",
+        "score": 1.0
+      },
+      {
+        "identifier": "5KU3",
+        "score": 1.0
+      },
+      {
+        "identifier": "6ELM",
+        "score": 1.0
+      },
+      {
+        "identifier": "6Z5X",
+        "score": 1.0
+      },
+      {
+        "identifier": "6ZNV",
+        "score": 1.0
+      },
+      {
+        "identifier": "7A2Z",
+        "score": 1.0
+      },
+      {
+        "identifier": "7RNS",
+        "score": 1.0
+      },
+      {
+        "identifier": "8DZX",
+        "score": 1.0
+      },
+      {
+        "identifier": "9GRF",
+        "score": 1.0
+      },
+      {
+        "identifier": "9IW5",
+        "score": 1.0
+      },
+      {
+        "identifier": "6EEY",
+        "score": 1.0
+      },
+      {
+        "identifier": "1B9O",
+        "score": 1.0
+      },
+      {
+        "identifier": "1F98",
+        "score": 1.0
+      },
+      {
+        "identifier": "1G2Z",
+        "score": 1.0
+      },
+      {
+        "identifier": "1HG7",
+        "score": 1.0
+      },
+      {
+        "identifier": "1I8O",
+        "score": 1.0
+      },
+      {
+        "identifier": "1J0O",
+        "score": 1.0
+      },
+      {
+        "identifier": "1K8U",
+        "score": 1.0
+      },
+      {
+        "identifier": "1KF5",
+        "score": 1.0
+      },
+      {
+        "identifier": "1KF7",
+        "score": 1.0
+      },
+      {
+        "identifier": "1KF8",
+        "score": 1.0
+      },
+      {
+        "identifier": "1VFY",
+        "score": 1.0
+      },
+      {
+        "identifier": "1XMT",
+        "score": 1.0
+      },
+      {
+        "identifier": "1ZMI",
+        "score": 1.0
+      },
+      {
+        "identifier": "2J8B",
+        "score": 1.0
+      },
+      {
+        "identifier": "2O9U",
+        "score": 1.0
+      },
+      {
+        "identifier": "2Q44",
+        "score": 1.0
+      },
+      {
+        "identifier": "2X2P",
+        "score": 1.0
+      },
+      {
+        "identifier": "2ZXY",
+        "score": 1.0
+      },
+      {
+        "identifier": "3L1E",
+        "score": 1.0
+      },
+      {
+        "identifier": "3O5O",
+        "score": 1.0
+      },
+      {
+        "identifier": "3R72",
+        "score": 1.0
+      },
+      {
+        "identifier": "3S0A",
+        "score": 1.0
+      },
+      {
+        "identifier": "3TBN",
+        "score": 1.0
+      },
+      {
+        "identifier": "3W7Z",
+        "score": 1.0
+      },
+      {
+        "identifier": "3ZZO",
+        "score": 1.0
+      },
+      {
+        "identifier": "4HE5",
+        "score": 1.0
+      },
+      {
+        "identifier": "4JFK",
+        "score": 1.0
+      },
+      {
+        "identifier": "4JIU",
+        "score": 1.0
+      },
+      {
+        "identifier": "4O06",
+        "score": 1.0
+      },
+      {
+        "identifier": "4XOF",
+        "score": 1.0
+      },
+      {
+        "identifier": "5CFW",
+        "score": 1.0
+      },
+      {
+        "identifier": "5K34",
+        "score": 1.0
+      },
+      {
+        "identifier": "5NBF",
+        "score": 1.0
+      },
+      {
+        "identifier": "6CKP",
+        "score": 1.0
+      },
+      {
+        "identifier": "6DMJ",
+        "score": 1.0
+      },
+      {
+        "identifier": "6EKG",
+        "score": 1.0
+      },
+      {
+        "identifier": "6JB9",
+        "score": 1.0
+      },
+      {
+        "identifier": "6T9Q",
+        "score": 1.0
+      },
+      {
+        "identifier": "6W47",
+        "score": 1.0
+      },
+      {
+        "identifier": "7ARS",
+        "score": 1.0
+      },
+      {
+        "identifier": "7B7I",
+        "score": 1.0
+      },
+      {
+        "identifier": "7IS4",
+        "score": 1.0
+      },
+      {
+        "identifier": "7M10",
+        "score": 1.0
+      },
+      {
+        "identifier": "7MQQ",
+        "score": 1.0
+      },
+      {
+        "identifier": "7NMR",
+        "score": 1.0
+      },
+      {
+        "identifier": "7QXL",
+        "score": 1.0
+      },
+      {
+        "identifier": "7S7J",
+        "score": 1.0
+      },
+      {
+        "identifier": "7SOQ",
+        "score": 1.0
+      },
+      {
+        "identifier": "7VRQ",
+        "score": 1.0
+      },
+      {
+        "identifier": "7W2P",
+        "score": 1.0
+      },
+      {
+        "identifier": "8CRF",
+        "score": 1.0
+      },
+      {
+        "identifier": "8PJQ",
+        "score": 1.0
+      },
+      {
+        "identifier": "9HIK",
+        "score": 1.0
+      },
+      {
+        "identifier": "9PTE",
+        "score": 1.0
+      },
+      {
+        "identifier": "9TAS",
+        "score": 1.0
+      },
+      {
+        "identifier": "9TLN",
+        "score": 1.0
+      },
+      {
+        "identifier": "3V1F",
+        "score": 1.0
+      },
+      {
+        "identifier": "8XNE",
+        "score": 1.0
+      },
+      {
+        "identifier": "6Z62",
+        "score": 1.0
+      },
+      {
+        "identifier": "1KOU",
+        "score": 1.0
+      },
+      {
+        "identifier": "4JL7",
+        "score": 1.0
+      },
+      {
+        "identifier": "5OGH",
+        "score": 1.0
+      },
+      {
+        "identifier": "6C4Q",
+        "score": 1.0
+      },
+      {
+        "identifier": "7AOU",
+        "score": 1.0
+      },
+      {
+        "identifier": "7IRO",
+        "score": 1.0
+      },
+      {
+        "identifier": "7JKY",
+        "score": 1.0
+      },
+      {
+        "identifier": "7MRA",
+        "score": 1.0
+      },
+      {
+        "identifier": "7WWZ",
+        "score": 1.0
+      },
+      {
+        "identifier": "8UQT",
+        "score": 1.0
+      },
+      {
+        "identifier": "9EY3",
+        "score": 1.0
+      },
+      {
+        "identifier": "9EY4",
+        "score": 1.0
+      },
+      {
+        "identifier": "34WC",
+        "score": 1.0
+      },
+      {
+        "identifier": "21EK",
+        "score": 1.0
+      },
+      {
+        "identifier": "6Z60",
+        "score": 1.0
+      },
+      {
+        "identifier": "6APO",
+        "score": 1.0
+      },
+      {
+        "identifier": "8HLO",
+        "score": 1.0
+      },
+      {
+        "identifier": "2XLW",
+        "score": 1.0
+      },
+      {
+        "identifier": "4CDV",
+        "score": 1.0
+      },
+      {
+        "identifier": "5R4K",
+        "score": 1.0
+      },
+      {
+        "identifier": "6ETR",
+        "score": 1.0
+      }
+    ]
+  },
+  "records": [
+    {
+      "id": "5D8V_A_1_83",
+      "pdb_id": "5D8V",
+      "chain": "A",
+      "start": 1,
+      "end": 83,
+      "resolution": 0.48,
+      "sequence": "AAPANAVTADDPTAIALKYNQDATKSERVAAARPGLPPEEQHCANCQFMQANVGEGDWKGCQLFPGKLINVNGWCASWTLKAG",
+      "length": 83,
+      "source_url": "https://files.rcsb.org/download/5D8V.pdb",
+      "cluster_id": "cl_0004",
+      "split": "train"
+    },
+    {
+      "id": "1UCS_A_1_64",
+      "pdb_id": "1UCS",
+      "chain": "A",
+      "start": 1,
+      "end": 64,
+      "resolution": 0.62,
+      "sequence": "NKASVVANQLIPINTALTLIMMKAEVVTPMGIPAEEIPKLVGMQVNRAVPLGTTLMPDMVKNYE",
+      "length": 64,
+      "source_url": "https://files.rcsb.org/download/1UCS.pdb",
+      "cluster_id": "cl_0008",
+      "split": "train"
+    },
+    {
+      "id": "3A38_A_1_83",
+      "pdb_id": "3A38",
+      "chain": "A",
+      "start": 1,
+      "end": 83,
+      "resolution": 0.7,
+      "sequence": "AAPANAVTADDPTAIALKYNQDATKSERVAAARPGLPPEEQHCANCQFMQANVGEGDWKGCQLFPGKLINVNGWCASWTLKAG",
+      "length": 83,
+      "source_url": "https://files.rcsb.org/download/3A38.pdb",
+      "cluster_id": "cl_0004",
+      "split": "train"
+    },
+    {
+      "id": "3A39_A_1_83",
+      "pdb_id": "3A39",
+      "chain": "A",
+      "start": 1,
+      "end": 83,
+      "resolution": 0.72,
+      "sequence": "AAPANAVTADDPTAIALKYNQDATKSERVAAARPGLPPEEQHCANCQFMQANVGEGDWKGCQLFPGKLINVNGWCASWTLKAG",
+      "length": 83,
+      "source_url": "https://files.rcsb.org/download/3A39.pdb",
+      "cluster_id": "cl_0004",
+      "split": "train"
+    },
+    {
+      "id": "1R6J_A_192_273",
+      "pdb_id": "1R6J",
+      "chain": "A",
+      "start": 192,
+      "end": 273,
+      "resolution": 0.73,
+      "sequence": "GAMDPRTITMHKDSTGHVGFIFKNGKITSIVKDSSAARNGLLTEHNICEINGQNVIGLKDSQIADILSTSGTVVTITIMPAF",
+      "length": 82,
+      "source_url": "https://files.rcsb.org/download/1R6J.pdb",
+      "cluster_id": "cl_0047",
+      "split": "train"
+    },
+    {
+      "id": "2OV0_A_1_105",
+      "pdb_id": "2OV0",
+      "chain": "A",
+      "start": 1,
+      "end": 105,
+      "resolution": 0.75,
+      "sequence": "DKATIPSESPFAAAEVADGAIVVDIAKMKYETPELHVKVGDTVTWINREAMPHNVHFVAGVLGEAALKGPMMKKEQAYSLTFTEAGTYDYHCTPHPFMRGKVVVE",
+      "length": 105,
+      "source_url": "https://files.rcsb.org/download/2OV0.pdb",
+      "cluster_id": "cl_0006",
+      "split": "smoke"
+    },
+    {
+      "id": "3X34_A_8_94",
+      "pdb_id": "3X34",
+      "chain": "A",
+      "start": 8,
+      "end": 94,
+      "resolution": 0.76,
+      "sequence": "AVKYYTLEEIQKHNNSKSTWLILHHKVYDLTKFLEEHPGGEEVLREQAGGDATENFEDVGHSTDARELSKTFIIGELHPDDRSKIAK",
+      "length": 87,
+      "source_url": "https://files.rcsb.org/download/3X34.pdb",
+      "cluster_id": "cl_0009",
+      "split": "train"
+    },
+    {
+      "id": "1X6Z_A_26_144",
+      "pdb_id": "1X6Z",
+      "chain": "A",
+      "start": 26,
+      "end": 144,
+      "resolution": 0.78,
+      "sequence": "TEFARSEGASALASVNPLKTTVEEALSRGWSVKSGTGTEDATKKEVPLGVAADANKLGTIALKPDPADGTADITLTFTMGGAGPKNKGKIITLTRTAADGLWKCTSDQDEQFIPKGCSR",
+      "length": 119,
+      "source_url": "https://files.rcsb.org/download/1X6Z.pdb",
+      "cluster_id": "cl_0021",
+      "split": "smoke"
+    },
+    {
+      "id": "7A5M_A_0_111",
+      "pdb_id": "7A5M",
+      "chain": "A",
+      "start": 0,
+      "end": 111,
+      "resolution": 0.78,
+      "sequence": "SMSEQSICQARAAVMVYDDANKKWVPAGGSTGFSRVHIYHHTGNNTFRVVGRKIQDHQVVINCAIPKGLKYNQATQTFHQWRDARQVYGLNFGSKEDANVFASAMMHALEVL",
+      "length": 112,
+      "source_url": "https://files.rcsb.org/download/7A5M.pdb",
+      "cluster_id": "cl_0097",
+      "split": "train"
+    },
+    {
+      "id": "5TDA_A_97_167",
+      "pdb_id": "5TDA",
+      "chain": "A",
+      "start": 97,
+      "end": 167,
+      "resolution": 0.79,
+      "sequence": "SLCGRVFKVGEPTYSCRDCAVDPTCVLCMECFLGSIHRDHRYRMTTSGGGGFCDCGDTEAWKEGPYCQKHE",
+      "length": 71,
+      "source_url": "https://files.rcsb.org/download/5TDA.pdb",
+      "cluster_id": "cl_0035",
+      "split": "train"
+    },
+    {
+      "id": "1IUA_A_1_83",
+      "pdb_id": "1IUA",
+      "chain": "A",
+      "start": 1,
+      "end": 83,
+      "resolution": 0.8,
+      "sequence": "AAPANAVTADDPTAIALKYNQDATKSERVAAARPGLPPEEQHCANCQFMQANVGEGDWKGCQLFPGKLINVNGWCASWTLKAG",
+      "length": 83,
+      "source_url": "https://files.rcsb.org/download/1IUA.pdb",
+      "cluster_id": "cl_0004",
+      "split": "train"
+    },
+    {
+      "id": "3UI4_A_36_131",
+      "pdb_id": "3UI4",
+      "chain": "A",
+      "start": 36,
+      "end": 131,
+      "resolution": 0.8,
+      "sequence": "NAVKVRHILCEKHGKIMEAMEKLKSGMRFNEVAAQYSEDKARQGGDLGWMTRGSMVGPFQEAAFALPVSGMDKPVFTDPPVKTKFGYHIIMVEGRK",
+      "length": 96,
+      "source_url": "https://files.rcsb.org/download/3UI4.pdb",
+      "cluster_id": "cl_0027",
+      "split": "train"
+    },
+    {
+      "id": "5NFM_A_3_77",
+      "pdb_id": "5NFM",
+      "chain": "A",
+      "start": 3,
+      "end": 77,
+      "resolution": 0.8,
+      "sequence": "MAPGDIEDMIKAGIPGARVTIRDLAGDGDHYAAEVVAEAFRGKTRVQQHQMVYNALKGNMGGILHALALQTSAPE",
+      "length": 75,
+      "source_url": "https://files.rcsb.org/download/5NFM.pdb",
+      "cluster_id": "cl_0034",
+      "split": "train"
+    },
+    {
+      "id": "5WQQ_A_1_83",
+      "pdb_id": "5WQQ",
+      "chain": "A",
+      "start": 1,
+      "end": 83,
+      "resolution": 0.8,
+      "sequence": "AAPANAVTADDPTAIALKYNQDATKSERVAAARPGLPPEEQHCANCQFMQANVGEGDWKGCQLFPGKLINVNGWCASWTLKAG",
+      "length": 83,
+      "source_url": "https://files.rcsb.org/download/5WQQ.pdb",
+      "cluster_id": "cl_0004",
+      "split": "train"
+    },
+    {
+      "id": "5WQR_A_1_83",
+      "pdb_id": "5WQR",
+      "chain": "A",
+      "start": 1,
+      "end": 83,
+      "resolution": 0.8,
+      "sequence": "AAPANAVTADDPTAIALKYNQDATKSERVAAARPGLPPEEQHCANCQFMQANVGEGDWKGCQLFPGKLINVNGWCASWTLKAG",
+      "length": 83,
+      "source_url": "https://files.rcsb.org/download/5WQR.pdb",
+      "cluster_id": "cl_0004",
+      "split": "train"
+    },
+    {
+      "id": "1NWZ_A_1_125",
+      "pdb_id": "1NWZ",
+      "chain": "A",
+      "start": 1,
+      "end": 125,
+      "resolution": 0.82,
+      "sequence": "MEHVAFGSEDIENTLAKMDDGQLDGLAFGAIQLDGDGNILQYNAAEGDITGRDPKQVIGKNFFKDVAPCTDSPEFYGKFKEGVASGNLNTMFEYTFDYQMTPTKVKVHMKKALSGDSYWVFVKRV",
+      "length": 125,
+      "source_url": "https://files.rcsb.org/download/1NWZ.pdb",
+      "cluster_id": "cl_0002",
+      "split": "train"
+    },
+    {
+      "id": "5HB7_A_133_253",
+      "pdb_id": "5HB7",
+      "chain": "A",
+      "start": 133,
+      "end": 253,
+      "resolution": 0.82,
+      "sequence": "PTEVILRGYRNAQHQYAAINHYEQIAGRICEDYPREPPVESRRYKSELRDPAFTHRRALTPEERAKVNRAMSGEHWVKVTFESAEAADKAVYSSPQLIQGHLVYAEYYKGVPPAQDEAIPD",
+      "length": 121,
+      "source_url": "https://files.rcsb.org/download/5HB7.pdb",
+      "cluster_id": "cl_0082",
+      "split": "train"
+    },
+    {
+      "id": "2O9S_A_818_884",
+      "pdb_id": "2O9S",
+      "chain": "A",
+      "start": 818,
+      "end": 884,
+      "resolution": 0.83,
+      "sequence": "GIDPFTGEAIAKFNFNGDTQVEMSFRKGERITLLRQVDENWYEGRIPGTSRQGIFPITYVDVIKRPL",
+      "length": 67,
+      "source_url": "https://files.rcsb.org/download/2O9S.pdb",
+      "cluster_id": "cl_0023",
+      "split": "train"
+    },
+    {
+      "id": "3X32_A_8_94",
+      "pdb_id": "3X32",
+      "chain": "A",
+      "start": 8,
+      "end": 94,
+      "resolution": 0.83,
+      "sequence": "AVKYYTLEEIQKHNNSKSTWLILHHKVYDLTKFLEEHPGGEEVLREQAGGDATENFEDVGHSTDARELSKTFIIGELHPDDRSKIAK",
+      "length": 87,
+      "source_url": "https://files.rcsb.org/download/3X32.pdb",
+      "cluster_id": "cl_0009",
+      "split": "train"
+    },
+    {
+      "id": "2O7A_A_60_162",
+      "pdb_id": "2O7A",
+      "chain": "A",
+      "start": 60,
+      "end": 162,
+      "resolution": 0.84,
+      "sequence": "KDEAEKLFNQDVDAAVRGILRNAKLKPVYDSLDAVRRAALINMVFQMGETGVAGFTNSLRMLQQKRWDEAAVNLAKSRWYNQTPNRAKRVITTFRTGTWDAYK",
+      "length": 103,
+      "source_url": "https://files.rcsb.org/download/2O7A.pdb",
+      "cluster_id": "cl_0057",
+      "split": "train"
+    },
+    {
+      "id": "2YKZ_A_2_126",
+      "pdb_id": "2YKZ",
+      "chain": "A",
+      "start": 2,
+      "end": 126,
+      "resolution": 0.84,
+      "sequence": "FAKPEDAVKYRQSALTLMASHFGRMTPVVKGQAPYDAVQIKANVEVLKTLSALPWAAFGPGTEGGDARPEIWSDAASFKQKQQAFQDNIVKLSAAADAGDLDKLRAAFGDVGASCKACHDAYRKK",
+      "length": 125,
+      "source_url": "https://files.rcsb.org/download/2YKZ.pdb",
+      "cluster_id": "cl_0003",
+      "split": "smoke"
+    },
+    {
+      "id": "3ZQV_A_2_126",
+      "pdb_id": "3ZQV",
+      "chain": "A",
+      "start": 2,
+      "end": 126,
+      "resolution": 0.84,
+      "sequence": "FAKPEDAVKYRQSALTLMASHFGRMTPVVKGQAPYDAVQIKANVEVLKTLSALPWAAFGPGTEGGDARPEIWSDAASFKQKQQAFQDNIVKLSAAADAGDLDKLRAAFGDVGASCKACHDAYRKK",
+      "length": 125,
+      "source_url": "https://files.rcsb.org/download/3ZQV.pdb",
+      "cluster_id": "cl_0003",
+      "split": "smoke"
+    },
+    {
+      "id": "4EIC_A_1_93",
+      "pdb_id": "4EIC",
+      "chain": "A",
+      "start": 1,
+      "end": 93,
+      "resolution": 0.84,
+      "sequence": "ADAAAGAQVFAANCAACHAGGNNAVMPTKTLKADALKTYLAGYKDGSKSLEEAVAYQVTNGQGAMPAFGGRLSDADIANVAAYIADQAENNKW",
+      "length": 93,
+      "source_url": "https://files.rcsb.org/download/4EIC.pdb",
+      "cluster_id": "cl_0010",
+      "split": "train"
+    },
+    {
+      "id": "3PYP_A_1_125",
+      "pdb_id": "3PYP",
+      "chain": "A",
+      "start": 1,
+      "end": 125,
+      "resolution": 0.85,
+      "sequence": "MEHVAFGSEDIENTLAKMDDGQLDGLAFGAIQLDGDGNILQYNAAEGDITGRDPKQVIGKNFFKDVAPCTDSPEFYGKFKEGVASGNLNTMFEYTFDYQMTPTKVKVHMKKALSGDSYWVFVKRV",
+      "length": 125,
+      "source_url": "https://files.rcsb.org/download/3PYP.pdb",
+      "cluster_id": "cl_0002",
+      "split": "train"
+    },
+    {
+      "id": "5EMB_A_38_133",
+      "pdb_id": "5EMB",
+      "chain": "A",
+      "start": 38,
+      "end": 133,
+      "resolution": 0.85,
+      "sequence": "SPRVVRIVKSESGYGFNVRGQVSEGGQLRSINGELYAPLQHVSAVLPGGAADRAGVRKGDRILEVNGVNVEGATHKQVVDLIRAGEKELILTVLSV",
+      "length": 96,
+      "source_url": "https://files.rcsb.org/download/5EMB.pdb",
+      "cluster_id": "cl_0011",
+      "split": "smoke"
+    },
+    {
+      "id": "6AIQ_A_1_83",
+      "pdb_id": "6AIQ",
+      "chain": "A",
+      "start": 1,
+      "end": 83,
+      "resolution": 0.85,
+      "sequence": "AAPANAVTADDPTAIALKYNQDATKSERVAAARPGLPPEEQHCANCQFMQANVGEGDWKGCQLFPGKLINVNGWCASWTLKAG",
+      "length": 83,
+      "source_url": "https://files.rcsb.org/download/6AIQ.pdb",
+      "cluster_id": "cl_0004",
+      "split": "train"
+    },
+    {
+      "id": "6AIR_A_1_83",
+      "pdb_id": "6AIR",
+      "chain": "A",
+      "start": 1,
+      "end": 83,
+      "resolution": 0.85,
+      "sequence": "AAPANAVTADDPTAIALKYNQDATKSERVAAARPGLPPEEQHCANCQFMQANVGEGDWKGCQLFPGKLINVNGWCASWTLKAG",
+      "length": 83,
+      "source_url": "https://files.rcsb.org/download/6AIR.pdb",
+      "cluster_id": "cl_0004",
+      "split": "train"
+    },
+    {
+      "id": "6ETK_A_1_124",
+      "pdb_id": "6ETK",
+      "chain": "A",
+      "start": 1,
+      "end": 124,
+      "resolution": 0.85,
+      "sequence": "KETAAAKFERQHMDSSTSAASSSNYCNQMMKSRNLTKDRCKPVNTFVHESLADVQAVCSQKNVACKNGQTNCYQSYSTMSITDCRETGSSKYPNCAYKTTQANKHIIVACEGNPYVPVHFDASV",
+      "length": 124,
+      "source_url": "https://files.rcsb.org/download/6ETK.pdb",
+      "cluster_id": "cl_0005",
+      "split": "validation"
+    },
+    {
+      "id": "6ETL_A_1_124",
+      "pdb_id": "6ETL",
+      "chain": "A",
+      "start": 1,
+      "end": 124,
+      "resolution": 0.85,
+      "sequence": "KETAAAKFERQHMDSSTSAASSSNYCNQMMKSRNLTKDRCKPVNTFVHESLADVQAVCSQKNVACKNGQTNCYQSYSTMSITDCRETGSSKYPNCAYKTTQANKHIIVACEGNPYVPVHFDASV",
+      "length": 124,
+      "source_url": "https://files.rcsb.org/download/6ETL.pdb",
+      "cluster_id": "cl_0005",
+      "split": "validation"
+    },
+    {
+      "id": "6Q00_A_1_76",
+      "pdb_id": "6Q00",
+      "chain": "A",
+      "start": 1,
+      "end": 76,
+      "resolution": 0.85,
+      "sequence": "MQIFVKTLTGKTITLEVEPSDTIENVKAKIQDKEGIPPDQQRLIFAGKQLEDGRTLSDYNIQKESTLHLVLRLRGG",
+      "length": 76,
+      "source_url": "https://files.rcsb.org/download/6Q00.pdb",
+      "cluster_id": "cl_0036",
+      "split": "smoke"
+    },
+    {
+      "id": "6UN0_A_0_95",
+      "pdb_id": "6UN0",
+      "chain": "A",
+      "start": 0,
+      "end": 95,
+      "resolution": 0.85,
+      "sequence": "HMEHVAFGSEDIENTLAKMDDGQLDGLAFGAIQLDGDGNILQYNAAEGDITGRDPKQVIGKNFFKDVAPCTDSPEFYGKFKEGVASGNLNTMFEYT",
+      "length": 96,
+      "source_url": "https://files.rcsb.org/download/6UN0.pdb",
+      "cluster_id": "cl_0002",
+      "split": "train"
+    },
+    {
+      "id": "7AOT_A_13_139",
+      "pdb_id": "7AOT",
+      "chain": "A",
+      "start": 13,
+      "end": 139,
+      "resolution": 0.85,
+      "sequence": "GAPATVTEQGEDITSKKDRGVLKIVKRVGNGEETPMIGDKVYVHYKGKLSNGKKFDSSHDRNEPFVFSLGKGQVIKAWDIGVATMKKGEICHLLCKPEYAYGSAGSLPKIPSNATLFFEIELLDFKG",
+      "length": 127,
+      "source_url": "https://files.rcsb.org/download/7AOT.pdb",
+      "cluster_id": "cl_0000",
+      "split": "train"
+    },
+    {
+      "id": "3WDN_A_1_125",
+      "pdb_id": "3WDN",
+      "chain": "A",
+      "start": 1,
+      "end": 125,
+      "resolution": 0.86,
+      "sequence": "SVRKFTEKHEWVTTENGVGTVGISNFAQEALGDVVYCSLPEVGTKLNKQEEFGALESVKAASELYSPLSGEVTEINKALAENPGLVNKSCYEDGWLIKMTFSNPSELDELMSEEAYEKYIKSIEE",
+      "length": 125,
+      "source_url": "https://files.rcsb.org/download/3WDN.pdb",
+      "cluster_id": "cl_0028",
+      "split": "train"
+    },
+    {
+      "id": "8K9N_A_-1_123",
+      "pdb_id": "8K9N",
+      "chain": "A",
+      "start": -1,
+      "end": 123,
+      "resolution": 0.86,
+      "sequence": "ASENIEVHMLNKGAEGAMVFEPAYIKANPGDTVTFIPVDKGHNVESIKDMIPEGAEKFKSKINENYVLTVTQPGAYLVKCTPHYAMGMIALIAVGDSPANLDQIVSAKKPKIVQERLEKVIASAK",
+      "length": 125,
+      "source_url": "https://files.rcsb.org/download/8K9N.pdb",
+      "cluster_id": "cl_0103",
+      "split": "train"
+    },
+    {
+      "id": "4HS1_A_2_85",
+      "pdb_id": "4HS1",
+      "chain": "A",
+      "start": 2,
+      "end": 85,
+      "resolution": 0.87,
+      "sequence": "TVTVYTKPACVQCSATSKALDKQGIAYQKVDISLDSEARDYVMALGYLQAPVVVAGNDHWSGFRPDRIKALAGAALTAHHHHHH",
+      "length": 84,
+      "source_url": "https://files.rcsb.org/download/4HS1.pdb",
+      "cluster_id": "cl_0029",
+      "split": "train"
+    },
+    {
+      "id": "4K8M_A_1002_1085",
+      "pdb_id": "4K8M",
+      "chain": "A",
+      "start": 1002,
+      "end": 1085,
+      "resolution": 0.87,
+      "sequence": "TVTVYTKPACVQCSATSKALDKQGIAYQKVDISLDSEARDYVMALGYLQAPVVVAGNDHWSGFRPDRIKALAGAALTAHHHHHH",
+      "length": 84,
+      "source_url": "https://files.rcsb.org/download/4K8M.pdb",
+      "cluster_id": "cl_0029",
+      "split": "train"
+    },
+    {
+      "id": "8ERE_A_1_127",
+      "pdb_id": "8ERE",
+      "chain": "A",
+      "start": 1,
+      "end": 127,
+      "resolution": 0.87,
+      "sequence": "PVMHPHGVPPSHRPWQMKDLQAIKQEVSQAAPGSPQFMQTIRLAVQQFDPTAKDLQDLLQYLCSSLVASLHHQQLDSLISEAETRGITGYNPLAGPLRVQANNPQQQGLRREYQQLWLTAFAALPGS",
+      "length": 127,
+      "source_url": "https://files.rcsb.org/download/8ERE.pdb",
+      "cluster_id": "cl_0102",
+      "split": "train"
+    },
+    {
+      "id": "3KLR_A_1_125",
+      "pdb_id": "3KLR",
+      "chain": "A",
+      "start": 1,
+      "end": 125,
+      "resolution": 0.88,
+      "sequence": "SVRKFTEKHEWVTTENGVGTVGISNFAQEALGDVVYCSLPEVGTKLNKQEEFGALESVKAASELYSPLSGEVTEINKALAENPGLVNKSCYEDGWLIKMTFSNPSELDELMSEEAYEKYIKSIEE",
+      "length": 125,
+      "source_url": "https://files.rcsb.org/download/3KLR.pdb",
+      "cluster_id": "cl_0028",
+      "split": "train"
+    },
+    {
+      "id": "2QDV_A_28_105",
+      "pdb_id": "2QDV",
+      "chain": "A",
+      "start": 28,
+      "end": 105,
+      "resolution": 0.89,
+      "sequence": "MKYETPELHVKVGDTVTWINREAAPHNVHFVAGVLGEAALKGPMMKKEQAYSLTFTEAGTYDYHCTPHPFMRGKVVVE",
+      "length": 78,
+      "source_url": "https://files.rcsb.org/download/2QDV.pdb",
+      "cluster_id": "cl_0006",
+      "split": "smoke"
+    },
+    {
+      "id": "3UI6_A_36_131",
+      "pdb_id": "3UI6",
+      "chain": "A",
+      "start": 36,
+      "end": 131,
+      "resolution": 0.89,
+      "sequence": "NAVKVRHILCEKHGKIMEAMEKLKSGMRFNEVAAQYSEDKARQGGDLGWMTRGSMVGPFQEAAFALPVSGMDKPVFTDPPVKTKFGYHIIMVEGRK",
+      "length": 96,
+      "source_url": "https://files.rcsb.org/download/3UI6.pdb",
+      "cluster_id": "cl_0027",
+      "split": "train"
+    },
+    {
+      "id": "7APW_A_13_140",
+      "pdb_id": "7APW",
+      "chain": "A",
+      "start": 13,
+      "end": 140,
+      "resolution": 0.89,
+      "sequence": "GAPATVTEQGEDITSKKDRGVLKIVKRVGNGEETPMIGDKVYVHYKGKLSNGKKFDSSHDRNEPFVFSLGKGQVIKAWDIGVATMKKGEICHLLCKPEYAYGSAGSLPKIPSNATLFFEIELLDFKGE",
+      "length": 128,
+      "source_url": "https://files.rcsb.org/download/7APW.pdb",
+      "cluster_id": "cl_0000",
+      "split": "train"
+    },
+    {
+      "id": "8R5K_A_13_140",
+      "pdb_id": "8R5K",
+      "chain": "A",
+      "start": 13,
+      "end": 140,
+      "resolution": 0.89,
+      "sequence": "GAPATVTEQGEDITSKKDRGVLKIVKRVGNGEETPMIGDKVYVHYKGKLSNGKKFDSSHDRNEPFVFSLGKGQVIKAWDIGVATMKKGEICHLLCKPEYAYGSAGSLPKIPSNATLFFEIELLDFKGE",
+      "length": 128,
+      "source_url": "https://files.rcsb.org/download/8R5K.pdb",
+      "cluster_id": "cl_0000",
+      "split": "train"
+    },
+    {
+      "id": "2IDQ_A_1_105",
+      "pdb_id": "2IDQ",
+      "chain": "A",
+      "start": 1,
+      "end": 105,
+      "resolution": 0.9,
+      "sequence": "DKATIPSESPFAAAEVADGAIVVDIAKMKYETPELHVKVGDTVTWINREAMPHNVHFVAGVLGEAALKGPMMKKEQAYSLTFTEAGTYDYHCTPHPFARGKVVVE",
+      "length": 105,
+      "source_url": "https://files.rcsb.org/download/2IDQ.pdb",
+      "cluster_id": "cl_0006",
+      "split": "smoke"
+    },
+    {
+      "id": "2YL7_A_2_126",
+      "pdb_id": "2YL7",
+      "chain": "A",
+      "start": 2,
+      "end": 126,
+      "resolution": 0.9,
+      "sequence": "FAKPEDAVKYRQSAGTLMASHFGRMTPVVKGQAPYDAAQIKANVEVLKTLSALPWAAFGPGTEGGDARPEIWSDAASFKQKQQAFQDNIVKLSAAADAGDLDKLRAAFGDVGASCKACHDAYRKK",
+      "length": 125,
+      "source_url": "https://files.rcsb.org/download/2YL7.pdb",
+      "cluster_id": "cl_0003",
+      "split": "smoke"
+    },
+    {
+      "id": "3G21_A_150_226",
+      "pdb_id": "3G21",
+      "chain": "A",
+      "start": 150,
+      "end": 226,
+      "resolution": 0.9,
+      "sequence": "AGPWADIMQGPSESFVDFANRLIKAVEGSDLPPSARAPVIIDCFRQKSQPDIQQLIRTAPSTLTTPGEIIKYVLDRQ",
+      "length": 77,
+      "source_url": "https://files.rcsb.org/download/3G21.pdb",
+      "cluster_id": "cl_0065",
+      "split": "validation"
+    },
+    {
+      "id": "3ZR8_X_68_132",
+      "pdb_id": "3ZR8",
+      "chain": "X",
+      "start": 68,
+      "end": 132,
+      "resolution": 0.9,
+      "sequence": "GPTEKAAVKKMAKAIMADPSKADDVYQKWADKGYTLTQLSDFLKSKTRGKYDRVYNGYMTYRDYV",
+      "length": 65,
+      "source_url": "https://files.rcsb.org/download/3ZR8.pdb",
+      "cluster_id": "cl_0070",
+      "split": "smoke"
+    },
+    {
+      "id": "3ZTM_A_2_126",
+      "pdb_id": "3ZTM",
+      "chain": "A",
+      "start": 2,
+      "end": 126,
+      "resolution": 0.9,
+      "sequence": "FAKPEDAVKYRQSAGTLMASHFGRMTPVVKGQAPYDAAQIKANVEVLKTLSALPWAAFGPGTEGGDARPEIWSDAASFKQKQQAFQDNIVKLSAAADAGDLDKLRAAFGDVGASCKACHDAYRKK",
+      "length": 125,
+      "source_url": "https://files.rcsb.org/download/3ZTM.pdb",
+      "cluster_id": "cl_0003",
+      "split": "smoke"
+    },
+    {
+      "id": "5GJI_A_324_430",
+      "pdb_id": "5GJI",
+      "chain": "A",
+      "start": 324,
+      "end": 430,
+      "resolution": 0.9,
+      "sequence": "SNMSLQNAEWYWGDISREEVNEKLRDTADGTFLVRDASTKMHGDYTLTLRKGGNNKLIKIFHRDGKYGFSDPLTFSSVVELINHYRNESLAQYNPKLDVKLLYPVSK",
+      "length": 107,
+      "source_url": "https://files.rcsb.org/download/5GJI.pdb",
+      "cluster_id": "cl_0081",
+      "split": "train"
+    },
+    {
+      "id": "6UMZ_A_-1_125",
+      "pdb_id": "6UMZ",
+      "chain": "A",
+      "start": -1,
+      "end": 125,
+      "resolution": 0.9,
+      "sequence": "SHMEHVAFGSEDIENTLAKMDDGQLDGLAFGAIQLDGDGNILQYNAAEGDITGRDPKQVIGKNFFKDVAPCTDSPEFYGKFKEGVASGNLNTMFEYTFDYQMTPTKVKVHMKKALSGDSYWVFVKRV",
+      "length": 127,
+      "source_url": "https://files.rcsb.org/download/6UMZ.pdb",
+      "cluster_id": "cl_0002",
+      "split": "train"
+    },
+    {
+      "id": "1J0P_A_0_107",
+      "pdb_id": "1J0P",
+      "chain": "A",
+      "start": 0,
+      "end": 107,
+      "resolution": 0.91,
+      "sequence": "AAPKAPADGLKMDKTKQPVVFNHSTHKAVKCGDCHHPVNGKEDLQKCATAGCHDNMDKKDKSAKGYYHAMHDKGTKFKSCVGCHLETAGADAAKKKELTGCKGSKCHS",
+      "length": 108,
+      "source_url": "https://files.rcsb.org/download/1J0P.pdb",
+      "cluster_id": "cl_0007",
+      "split": "train"
+    },
+    {
+      "id": "2PVB_A_6_108",
+      "pdb_id": "2PVB",
+      "chain": "A",
+      "start": 6,
+      "end": 108,
+      "resolution": 0.91,
+      "sequence": "LKDADVAAALAACSAADSFKHKEFFAKVGLASKSLDDVKKAFYVIDQDKSGFIEEDELKLFLQNFSPSARALTDAETKAFLADGDKDGDGMIGVDEFAAMIKA",
+      "length": 103,
+      "source_url": "https://files.rcsb.org/download/2PVB.pdb",
+      "cluster_id": "cl_0060",
+      "split": "smoke"
+    },
+    {
+      "id": "5IG6_A_341_455",
+      "pdb_id": "5IG6",
+      "chain": "A",
+      "start": 341,
+      "end": 455,
+      "resolution": 0.91,
+      "sequence": "GSHMQDPEQLKHCNGILKELLSKKHAAYAWPFYKPVDASALGLHDYHDIIKHPMDLSTVKRKMENRDYRDAQEFAADVRLMFSNCYKYNPPDHDVVAMARKLQDVFEFRYAKMPA",
+      "length": 115,
+      "source_url": "https://files.rcsb.org/download/5IG6.pdb",
+      "cluster_id": "cl_0001",
+      "split": "train"
+    },
+    {
+      "id": "5NC0_A_2_125",
+      "pdb_id": "5NC0",
+      "chain": "A",
+      "start": 2,
+      "end": 125,
+      "resolution": 0.91,
+      "sequence": "FAKPEDAVKYRQSAGTLMASHFGRMTPVVKGQAPYDAAQIKANVEVLKTLSALPWAAFGPGTEGGDARPEIWSDAASFKQKQQAFQDNIVKLSAAADAGDLDKLRAAFGDVGASCKACHDAYRK",
+      "length": 124,
+      "source_url": "https://files.rcsb.org/download/5NC0.pdb",
+      "cluster_id": "cl_0003",
+      "split": "smoke"
+    },
+    {
+      "id": "9LH0_B_56_129",
+      "pdb_id": "9LH0",
+      "chain": "B",
+      "start": 56,
+      "end": 129,
+      "resolution": 0.91,
+      "sequence": "PEQRPPLLRLCCTQLHQQNPQCTCSTLRRAAMAVRTRQGISASSQVQRLFETARHLPKTCNFAGVGVCPFQAVP",
+      "length": 74,
+      "source_url": "https://files.rcsb.org/download/9LH0.pdb",
+      "cluster_id": "cl_0106",
+      "split": "smoke"
+    },
+    {
+      "id": "1IQZ_A_1_81",
+      "pdb_id": "1IQZ",
+      "chain": "A",
+      "start": 1,
+      "end": 81,
+      "resolution": 0.92,
+      "sequence": "PKYTIVDKETCIACGACGAAAPDIYDYDEDGIAYVTLDDNQGIVEVPDILIDDMMDAFEGCPTDSIKVADEPFDGDPNKFE",
+      "length": 81,
+      "source_url": "https://files.rcsb.org/download/1IQZ.pdb",
+      "cluster_id": "cl_0019",
+      "split": "train"
+    },
+    {
+      "id": "1L9L_A_1_74",
+      "pdb_id": "1L9L",
+      "chain": "A",
+      "start": 1,
+      "end": 74,
+      "resolution": 0.92,
+      "sequence": "GRDYRTCLTIVQKLKKMVDKPTQRSVSNAATRVCRTGRSRWRDVCRNFMRRYQSRVIQGLVAGETAQQICEDLR",
+      "length": 74,
+      "source_url": "https://files.rcsb.org/download/1L9L.pdb",
+      "cluster_id": "cl_0042",
+      "split": "train"
+    },
+    {
+      "id": "2GBA_A_1_105",
+      "pdb_id": "2GBA",
+      "chain": "A",
+      "start": 1,
+      "end": 105,
+      "resolution": 0.92,
+      "sequence": "DKATIPSESPFAAAEVADGAIVVDIAKMKYETPELHVKVGDTVTWINREAMGHNVHFVAGVLGEAALKGPMMKKEQAYSLTFTEAGTYDYHCTPHPFMRGKVVVE",
+      "length": 105,
+      "source_url": "https://files.rcsb.org/download/2GBA.pdb",
+      "cluster_id": "cl_0006",
+      "split": "smoke"
+    },
+    {
+      "id": "2PPN_A_1_107",
+      "pdb_id": "2PPN",
+      "chain": "A",
+      "start": 1,
+      "end": 107,
+      "resolution": 0.92,
+      "sequence": "GVQVETISPGDGRTFPKRGQTCVVHYTGMLEDGKKFDSSRDRNKPFKFMLGKQEVIRGWEEGVAQMSVGQRAKLTISPDYAYGATGHPGIIPPHATLVFDVELLKLE",
+      "length": 107,
+      "source_url": "https://files.rcsb.org/download/2PPN.pdb",
+      "cluster_id": "cl_0000",
+      "split": "train"
+    },
+    {
+      "id": "2QDW_A_28_105",
+      "pdb_id": "2QDW",
+      "chain": "A",
+      "start": 28,
+      "end": 105,
+      "resolution": 0.92,
+      "sequence": "MKYETPELHVKVGDTVTWINREAAPHNVHFVAGVLGEAALKGPMMKKEQAYSLTFTEAGTYDYHCTPHPFMRGKVVVE",
+      "length": 78,
+      "source_url": "https://files.rcsb.org/download/2QDW.pdb",
+      "cluster_id": "cl_0006",
+      "split": "smoke"
+    },
+    {
+      "id": "6CNW_A_1_116",
+      "pdb_id": "6CNW",
+      "chain": "A",
+      "start": 1,
+      "end": 116,
+      "resolution": 0.92,
+      "sequence": "EVQLVESGGGLVQPGGSLRLSCAASGFTFSTSWMYWLRQAPGKGLEWVSVINTDGGTYYADSVKGRFTISRDNSKNTLYLQMNSLRAEDTAVYYCAKDWGGPEPTRGQGTLVTVSS",
+      "length": 116,
+      "source_url": "https://files.rcsb.org/download/6CNW.pdb",
+      "cluster_id": "cl_0087",
+      "split": "train"
+    },
+    {
+      "id": "6ETM_A_1_124",
+      "pdb_id": "6ETM",
+      "chain": "A",
+      "start": 1,
+      "end": 124,
+      "resolution": 0.92,
+      "sequence": "KETAAAKFERQHMDSSTSAASSSNYCNQMMKSRNLTKDRCKPVNTFVHESLADVQAVCSQKNVACKNGQTNCYQSYSTMSITDCRETGSSKYPNCAYKTTQANKHIIVACEGNPYVPVHFDASV",
+      "length": 124,
+      "source_url": "https://files.rcsb.org/download/6ETM.pdb",
+      "cluster_id": "cl_0005",
+      "split": "validation"
+    },
+    {
+      "id": "6ETN_A_1_124",
+      "pdb_id": "6ETN",
+      "chain": "A",
+      "start": 1,
+      "end": 124,
+      "resolution": 0.92,
+      "sequence": "KETAAAKFERQHMDSSTSAASSSNYCNQMMKSRNLTKDRCKPVNTFVHESLADVQAVCSQKNVACKNGQTNCYQSYSTMSITDCRETGSSKYPNCAYKTTQANKHIIVACEGNPYVPVHFDASV",
+      "length": 124,
+      "source_url": "https://files.rcsb.org/download/6ETN.pdb",
+      "cluster_id": "cl_0005",
+      "split": "validation"
+    },
+    {
+      "id": "6UMY_A_1_95",
+      "pdb_id": "6UMY",
+      "chain": "A",
+      "start": 1,
+      "end": 95,
+      "resolution": 0.92,
+      "sequence": "MEHVAFGSEDIENTLAKMDDGQLDGLAFGAIQLDGDGNILQYNAAEGDITGRDPKQVIGKNFFKDVAPCTDSPEFYGKFKEGVASGNLNTMFEYT",
+      "length": 95,
+      "source_url": "https://files.rcsb.org/download/6UMY.pdb",
+      "cluster_id": "cl_0002",
+      "split": "train"
+    },
+    {
+      "id": "9GYD_A_-4_95",
+      "pdb_id": "9GYD",
+      "chain": "A",
+      "start": -4,
+      "end": 95,
+      "resolution": 0.92,
+      "sequence": "GSPEFAAYKVTLVTPTGNVEFQCPDDVYILDAAEEEGIDLPYSCRAGSCSSCAGKLKTGSLNQDDQSFLDDDQIDEGWVLTCAAYPVSDVTIETHKEEEL",
+      "length": 100,
+      "source_url": "https://files.rcsb.org/download/9GYD.pdb",
+      "cluster_id": "cl_0018",
+      "split": "train"
+    },
+    {
+      "id": "1B0Y_A_1_85",
+      "pdb_id": "1B0Y",
+      "chain": "A",
+      "start": 1,
+      "end": 85,
+      "resolution": 0.93,
+      "sequence": "SAPANAVAADNATAIALKYNQDATKSERVAAARPGLPPEEQQCANCQFMQADAAGATDEWKGCQLFPGKLINVNGWCASWTLKAG",
+      "length": 85,
+      "source_url": "https://files.rcsb.org/download/1B0Y.pdb",
+      "cluster_id": "cl_0004",
+      "split": "train"
+    },
+    {
+      "id": "1OK0_A_1_74",
+      "pdb_id": "1OK0",
+      "chain": "A",
+      "start": 1,
+      "end": 74,
+      "resolution": 0.93,
+      "sequence": "DTTVSEPAPSCVTLYQSWRYSQADNGCAETVTVKVVYEDDTEGLCYAVAPGQITTVGDGYIGSHGHARYLARCL",
+      "length": 74,
+      "source_url": "https://files.rcsb.org/download/1OK0.pdb",
+      "cluster_id": "cl_0046",
+      "split": "smoke"
+    },
+    {
+      "id": "1VBW_A_1_68",
+      "pdb_id": "1VBW",
+      "chain": "A",
+      "start": 1,
+      "end": 68,
+      "resolution": 0.93,
+      "sequence": "SRCQGKSSWPQLVGSTGAAAKAVIERENPRVRAVIIKVGSGATKDFRCDRVRVWVTERGIVARPPTIG",
+      "length": 68,
+      "source_url": "https://files.rcsb.org/download/1VBW.pdb",
+      "cluster_id": "cl_0020",
+      "split": "validation"
+    },
+    {
+      "id": "3X33_A_8_92",
+      "pdb_id": "3X33",
+      "chain": "A",
+      "start": 8,
+      "end": 92,
+      "resolution": 0.93,
+      "sequence": "AVKYYTLEEIQKHNNSKSTWLILHHKVYDLTKFLEEHPGGEEVLREQAGGDATENFEDVGHSTDARELSKTFIIGELHPDDRSKI",
+      "length": 85,
+      "source_url": "https://files.rcsb.org/download/3X33.pdb",
+      "cluster_id": "cl_0009",
+      "split": "train"
+    },
+    {
+      "id": "2PPP_A_1_107",
+      "pdb_id": "2PPP",
+      "chain": "A",
+      "start": 1,
+      "end": 107,
+      "resolution": 0.94,
+      "sequence": "GVQVETISPGDGRTFPKRGQTCVVHYTGMLEDGKKFDSSRDRNKPFKFMLGKQEVIRGWQEGVAQMSVGQRAKLTISPDYAYGATGHPGIIPPHATLVFDVELLKLE",
+      "length": 107,
+      "source_url": "https://files.rcsb.org/download/2PPP.pdb",
+      "cluster_id": "cl_0000",
+      "split": "train"
+    },
+    {
+      "id": "4QB3_A_42_168",
+      "pdb_id": "4QB3",
+      "chain": "A",
+      "start": 42,
+      "end": 168,
+      "resolution": 0.94,
+      "sequence": "SMNPPPPETSNPNKPKRQTNQLQYLLRVVLKTLWKHQFAWPFQQPVDAVKLNLPDYYKIIKTPMDMGTIKKRLENNYYWNAQECIQDFNTMFTNCYIYNKPGDDIVLMAEALEKLFLQKINELPTEE",
+      "length": 127,
+      "source_url": "https://files.rcsb.org/download/4QB3.pdb",
+      "cluster_id": "cl_0001",
+      "split": "train"
+    },
+    {
+      "id": "5IBN_A_345_455",
+      "pdb_id": "5IBN",
+      "chain": "A",
+      "start": 345,
+      "end": 455,
+      "resolution": 0.94,
+      "sequence": "ANPEQLKHCNGILKELLSKKHAAYAWPFYKPVDASALGLHDYHDIIKHPMDLSTVKRKMENRDYRDAQEFAADVRLMFSNCYKYNPPDHDVVAMARKLQDVFEFRYAKMPD",
+      "length": 111,
+      "source_url": "https://files.rcsb.org/download/5IBN.pdb",
+      "cluster_id": "cl_0001",
+      "split": "train"
+    },
+    {
+      "id": "6Q6T_A_1_110",
+      "pdb_id": "6Q6T",
+      "chain": "A",
+      "start": 1,
+      "end": 110,
+      "resolution": 0.94,
+      "sequence": "GGSVIVIDSKAAWDAQLAKGKEEHKPIVVDFTATWSGPCKMIAPLFETLSNDYAGKVIFLKVDVDAVAAVAEAAGITAMPTFHVYKDGVKADDLVGASQDKLKALVAKHA",
+      "length": 110,
+      "source_url": "https://files.rcsb.org/download/6Q6T.pdb",
+      "cluster_id": "cl_0016",
+      "split": "smoke"
+    },
+    {
+      "id": "1OT6_A_1_125",
+      "pdb_id": "1OT6",
+      "chain": "A",
+      "start": 1,
+      "end": 125,
+      "resolution": 0.95,
+      "sequence": "MEHVAFGSEDIENTLAKMDDGQLDGLAFGAIQLDGDGNILQYNAAQGDITGRDPKQVIGKNFFKDVAPCTDSPEFYGKFKEGVASGNLNTMFEYTFDYQMTPTKVKVHMKKALSGDSYWVFVKRV",
+      "length": 125,
+      "source_url": "https://files.rcsb.org/download/1OT6.pdb",
+      "cluster_id": "cl_0002",
+      "split": "train"
+    },
+    {
+      "id": "1ZZK_A_10_89",
+      "pdb_id": "1ZZK",
+      "chain": "A",
+      "start": 10,
+      "end": 89,
+      "resolution": 0.95,
+      "sequence": "MGPIITTQVTIPKDLAGSIIGKGGQRIKQIRHESGASIKIDEPLEGSEDRIITITGTQDQIQNAQYLLQNSVKQYSGKFF",
+      "length": 80,
+      "source_url": "https://files.rcsb.org/download/1ZZK.pdb",
+      "cluster_id": "cl_0055",
+      "split": "train"
+    },
+    {
+      "id": "2FLA_A_1_83",
+      "pdb_id": "2FLA",
+      "chain": "A",
+      "start": 1,
+      "end": 83,
+      "resolution": 0.95,
+      "sequence": "AAPANAVTADDPTAIALKYNQDATKSERVAAARPGLPPEEQHCANCQFMQANVGEGDWKGCQLFPGKLINVNGWCASWTLKAG",
+      "length": 83,
+      "source_url": "https://files.rcsb.org/download/2FLA.pdb",
+      "cluster_id": "cl_0004",
+      "split": "train"
+    },
+    {
+      "id": "2YL0_A_2_127",
+      "pdb_id": "2YL0",
+      "chain": "A",
+      "start": 2,
+      "end": 127,
+      "resolution": 0.95,
+      "sequence": "FAKPEDAVKYRQSAATLMASHFGRMTPVVKGQAPYDAAQIKANVEVLKTLSALPWAAFGPGTEGGDARPEIWSDAASFKQKQQAFQDNIVKLSAAADAGDLDKLRAAFGDVGASCKACHDAYRKKK",
+      "length": 126,
+      "source_url": "https://files.rcsb.org/download/2YL0.pdb",
+      "cluster_id": "cl_0003",
+      "split": "smoke"
+    },
+    {
+      "id": "3WGE_A_186_296",
+      "pdb_id": "3WGE",
+      "chain": "A",
+      "start": 186,
+      "end": 296,
+      "resolution": 0.95,
+      "sequence": "GSHMGLYELSASNFELHVAQGDHFIKFFAPWCGHCKALAPTWEQLALGLEHSETVKIGKVDCTQHYELCSGNQVRGYPTLLWFRDGKKVDQYKGKRDLESLREYVESQLQR",
+      "length": 111,
+      "source_url": "https://files.rcsb.org/download/3WGE.pdb",
+      "cluster_id": "cl_0016",
+      "split": "smoke"
+    },
+    {
+      "id": "3X35_A_8_92",
+      "pdb_id": "3X35",
+      "chain": "A",
+      "start": 8,
+      "end": 92,
+      "resolution": 0.95,
+      "sequence": "AVKYYTLEEIQKHNNSKSTWLILHHKVYDLTKFLEEHPGGEEVLREQAGGDATENFEDVGHSTDARELSKTFIIGELHPDDRSKI",
+      "length": 85,
+      "source_url": "https://files.rcsb.org/download/3X35.pdb",
+      "cluster_id": "cl_0009",
+      "split": "train"
+    },
+    {
+      "id": "4MZC_A_6_111",
+      "pdb_id": "4MZC",
+      "chain": "A",
+      "start": 6,
+      "end": 111,
+      "resolution": 0.95,
+      "sequence": "EAVKKWVNKIIEENIIAVFAKTECPYCIKAISILKGYNLNSHMHVENIEKNPDMANIQAYLKELTGKSSVPRIFINKDVVGGCDDLVKENDEGKLKERLQKLGLVN",
+      "length": 106,
+      "source_url": "https://files.rcsb.org/download/4MZC.pdb",
+      "cluster_id": "cl_0030",
+      "split": "train"
+    },
+    {
+      "id": "4XDX_A_3_72",
+      "pdb_id": "4XDX",
+      "chain": "A",
+      "start": 3,
+      "end": 72,
+      "resolution": 0.95,
+      "sequence": "KELRCQCIKTYSKPFHPKFIKELRVIESGPHCANTEIIVKLSDGRELCLDPKENWVQRVVEKFLKRAENS",
+      "length": 70,
+      "source_url": "https://files.rcsb.org/download/4XDX.pdb",
+      "cluster_id": "cl_0031",
+      "split": "validation"
+    },
+    {
+      "id": "4Z8J_A_38_133",
+      "pdb_id": "4Z8J",
+      "chain": "A",
+      "start": 38,
+      "end": 133,
+      "resolution": 0.95,
+      "sequence": "SPRVVRIVKSESGYGFNVRGQVSEGGQLRSINGELYAPLQHVSAVLPGGAADRAGVRKGDRILEVNGVNVEGATHKQVVDLIRAGEKELILTVLSV",
+      "length": 96,
+      "source_url": "https://files.rcsb.org/download/4Z8J.pdb",
+      "cluster_id": "cl_0011",
+      "split": "smoke"
+    },
+    {
+      "id": "5II6_A_42_117",
+      "pdb_id": "5II6",
+      "chain": "A",
+      "start": 42,
+      "end": 117,
+      "resolution": 0.95,
+      "sequence": "NPAFPGTLICDKDEVRIEFSSRFDMEKWNPSVVDTLGSEILSCTYALDLERFVLKFPYETCTIKVVGGYQVNIRVG",
+      "length": 76,
+      "source_url": "https://files.rcsb.org/download/5II6.pdb",
+      "cluster_id": "cl_0083",
+      "split": "train"
+    },
+    {
+      "id": "6FO5_A_42_168",
+      "pdb_id": "6FO5",
+      "chain": "A",
+      "start": 42,
+      "end": 168,
+      "resolution": 0.95,
+      "sequence": "SMNPPPPETSNPNKPKRQTNQLQYLLRVVLKTLWKHQFAWPFQQPVDAVKLNLPDYYKIIKTPMDMGTIKKRLENNYYWNAQECIQDFNTMFTNCYIYNKPGDDIVLMAEALEKLFLQKINELPTEE",
+      "length": 127,
+      "source_url": "https://files.rcsb.org/download/6FO5.pdb",
+      "cluster_id": "cl_0001",
+      "split": "train"
+    },
+    {
+      "id": "7SJJ_A_1_95",
+      "pdb_id": "7SJJ",
+      "chain": "A",
+      "start": 1,
+      "end": 95,
+      "resolution": 0.95,
+      "sequence": "MEHVAFGSEDIENTLAKMDDGQLDGLAFGAIQLDGDGNILQYNAAEGDITGRDPKQVIGKNFFKDVAPCTDSPEFYGKFKEGVASGNLNTMFEYT",
+      "length": 95,
+      "source_url": "https://files.rcsb.org/download/7SJJ.pdb",
+      "cluster_id": "cl_0002",
+      "split": "train"
+    },
+    {
+      "id": "8PMF_A_228_293",
+      "pdb_id": "8PMF",
+      "chain": "A",
+      "start": 228,
+      "end": 293,
+      "resolution": 0.95,
+      "sequence": "RAKKPRKARTAFSDHQLNQLERSFERQKYLSVQDRMDLAAALNLTDTQVKTWYQNRRTKWKRQTAV",
+      "length": 66,
+      "source_url": "https://files.rcsb.org/download/8PMF.pdb",
+      "cluster_id": "cl_0105",
+      "split": "validation"
+    },
+    {
+      "id": "9TNG_A_301_403",
+      "pdb_id": "9TNG",
+      "chain": "A",
+      "start": 301,
+      "end": 403,
+      "resolution": 0.95,
+      "sequence": "GLGEEDIPREPRRIVIHRGSTGLGFNIVGGEDGEGIFISFILAGGPADLSGELRKGDQILSVNGVDLRNASHEQAAIALKNAGQTVTIIAQYKPEEYSRFRAK",
+      "length": 103,
+      "source_url": "https://files.rcsb.org/download/9TNG.pdb",
+      "cluster_id": "cl_0038",
+      "split": "train"
+    },
+    {
+      "id": "9TXE_A_-4_95",
+      "pdb_id": "9TXE",
+      "chain": "A",
+      "start": -4,
+      "end": 95,
+      "resolution": 0.95,
+      "sequence": "GSPEFAAYKVTLVTPTGNVEFQCPDDVYILDAAEEEGIDLPYSCRAGSCSSCAGKLKTGSLNQDDQSFLDDDQIDEGWVLTCAAYPVSDVTIETHKEEEL",
+      "length": 100,
+      "source_url": "https://files.rcsb.org/download/9TXE.pdb",
+      "cluster_id": "cl_0018",
+      "split": "train"
+    },
+    {
+      "id": "1AHO_A_1_64",
+      "pdb_id": "1AHO",
+      "chain": "A",
+      "start": 1,
+      "end": 64,
+      "resolution": 0.96,
+      "sequence": "VKDGYIVDDVNCTYFCGRNAYCNEECTKLKGESGYCQWASPYGNACYCYKLPDHVRTKGPGRCH",
+      "length": 64,
+      "source_url": "https://files.rcsb.org/download/1AHO.pdb",
+      "cluster_id": "cl_0039",
+      "split": "validation"
+    },
+    {
+      "id": "1U2H_A_17_112",
+      "pdb_id": "1U2H",
+      "chain": "A",
+      "start": 17,
+      "end": 112,
+      "resolution": 0.96,
+      "sequence": "KAPPTFKVSLMDQSVREGQDVIMSIRVQGEPKPVVSWLRNRQPVRPDQRRFAEEAEGGLCRLRILAAERGDAGFYTCKAVNEYGARQCEARLEVRG",
+      "length": 96,
+      "source_url": "https://files.rcsb.org/download/1U2H.pdb",
+      "cluster_id": "cl_0051",
+      "split": "train"
+    },
+    {
+      "id": "1UFY_A_1_121",
+      "pdb_id": "1UFY",
+      "chain": "A",
+      "start": 1,
+      "end": 121,
+      "resolution": 0.96,
+      "sequence": "MVRGIRGAITVEEDTPEAIHQATRELLLKMLEANGIQSYEELAAVIFTVTEDLTSAFPAEAARQIGMHRVPLLSAREVPVPGSLPRVIRVLALWNTDTPQDRVRHVYLREAVRLRPDLESA",
+      "length": 121,
+      "source_url": "https://files.rcsb.org/download/1UFY.pdb",
+      "cluster_id": "cl_0052",
+      "split": "train"
+    },
+    {
+      "id": "1X6X_X_26_144",
+      "pdb_id": "1X6X",
+      "chain": "X",
+      "start": 26,
+      "end": 144,
+      "resolution": 0.96,
+      "sequence": "TEFARSEGASALASVNPLKTTVEEALSRGWSVKSGTGTEDATKKEVPLGVAADANKLGTIALKPDPADGTADITLTFTMGGAGPKNKGKIITLTRTAADGLWKCTSDQDEQFIPKGCSR",
+      "length": 119,
+      "source_url": "https://files.rcsb.org/download/1X6X.pdb",
+      "cluster_id": "cl_0021",
+      "split": "smoke"
+    },
+    {
+      "id": "2XOD_A_1_118",
+      "pdb_id": "2XOD",
+      "chain": "A",
+      "start": 1,
+      "end": 118,
+      "resolution": 0.96,
+      "sequence": "MLVAYDSMTGNVKRFIHKLNMPAVQIGEDLVIDEDFILITYTTGFGNVPERVLEFLERNNEKLKGVSASGNRNWGDMFGASADKISAKYEVPIVSKFELSGTNNDVEYFKERVREIAT",
+      "length": 118,
+      "source_url": "https://files.rcsb.org/download/2XOD.pdb",
+      "cluster_id": "cl_0062",
+      "split": "train"
+    },
+    {
+      "id": "3AGN_A_1_114",
+      "pdb_id": "3AGN",
+      "chain": "A",
+      "start": 1,
+      "end": 114,
+      "resolution": 0.96,
+      "sequence": "CDIPQSTNCGGNVYSNDDINTAIQGALDDVANGDRPDNYPHQYYDEASEDITLCCGSGPWSEFPLVYNGPYYSSRDNYVSPGPDRVIYQTNTGEFCATVTHTGAASYDGFTQCS",
+      "length": 114,
+      "source_url": "https://files.rcsb.org/download/3AGN.pdb",
+      "cluster_id": "cl_0014",
+      "split": "train"
+    },
+    {
+      "id": "3O5Q_A_13_140",
+      "pdb_id": "3O5Q",
+      "chain": "A",
+      "start": 13,
+      "end": 140,
+      "resolution": 0.96,
+      "sequence": "GAPATVTEQGEDITSKKDRGVLKIVKRVGNGEETPMIGDKVYVHYKGKLSNGKKFDSSHDRNEPFVFSLGKGQVIKAWDIGVATMKKGEICHLLCKPEYAYGSAGSLPKIPSNATLFFEIELLDFKGE",
+      "length": 128,
+      "source_url": "https://files.rcsb.org/download/3O5Q.pdb",
+      "cluster_id": "cl_0000",
+      "split": "train"
+    },
+    {
+      "id": "3PUC_A_1_98",
+      "pdb_id": "3PUC",
+      "chain": "A",
+      "start": 1,
+      "end": 98,
+      "resolution": 0.96,
+      "sequence": "GPISSKPVIVTGLQDTTVSSDSVAKFAVKATGEPRPTAIWTKDGKAITQGGKYKLSEDKGGFFLEIHKTDTSDSGLYTCTVKNSAGSVSSSCKLTIKA",
+      "length": 98,
+      "source_url": "https://files.rcsb.org/download/3PUC.pdb",
+      "cluster_id": "cl_0068",
+      "split": "train"
+    },
+    {
+      "id": "3ZZP_A_4_77",
+      "pdb_id": "3ZZP",
+      "chain": "A",
+      "start": 4,
+      "end": 77,
+      "resolution": 0.96,
+      "sequence": "QGYTTWYQVEMPEDRVNDLARELRIRDNVRRVMVVASTTPGRYEVNIVLNPNLDQSQLQNEKEIIQRALENYGA",
+      "length": 74,
+      "source_url": "https://files.rcsb.org/download/3ZZP.pdb",
+      "cluster_id": "cl_0071",
+      "split": "train"
+    },
+    {
+      "id": "6JPT_A_2_122",
+      "pdb_id": "6JPT",
+      "chain": "A",
+      "start": 2,
+      "end": 122,
+      "resolution": 0.96,
+      "sequence": "EDTPLVISKQKTEVVCGVPTQVVCTAFSSHILVVVTQFGKMGTLVSLEPSSVASDVSKPVLTTKVLLGQDEPLIHVFAKNLVAFVSQEAGNRAVLLAVAVKDKSMEGLKALREVIRVCQVW",
+      "length": 121,
+      "source_url": "https://files.rcsb.org/download/6JPT.pdb",
+      "cluster_id": "cl_0090",
+      "split": "smoke"
+    },
+    {
+      "id": "1C75_A_22_92",
+      "pdb_id": "1C75",
+      "chain": "A",
+      "start": 22,
+      "end": 92,
+      "resolution": 0.97,
+      "sequence": "VDAEAVVQQKCISCHGGDLTGASAPAIDKAGANYSEEEILDIILNGQGGMPGGIAKGAEAEAVAAWLAEKK",
+      "length": 71,
+      "source_url": "https://files.rcsb.org/download/1C75.pdb",
+      "cluster_id": "cl_0010",
+      "split": "train"
+    },
+    {
+      "id": "1G4I_A_1_123",
+      "pdb_id": "1G4I",
+      "chain": "A",
+      "start": 1,
+      "end": 123,
+      "resolution": 0.97,
+      "sequence": "ALWQFNGMIKCKIPSSEPLLDFNNYGCYCGLGGSGTPVDDLDRCCQTHDNCYKQAKKLDSCKVLVDNPYTNNYSYSCSNNEITCSSENNACEAFICNCDRNAAICFSKVPYNKEHKNLDKKNC",
+      "length": 123,
+      "source_url": "https://files.rcsb.org/download/1G4I.pdb",
+      "cluster_id": "cl_0012",
+      "split": "train"
+    },
+    {
+      "id": "1M1Q_A_2_91",
+      "pdb_id": "1M1Q",
+      "chain": "A",
+      "start": 2,
+      "end": 91,
+      "resolution": 0.97,
+      "sequence": "DQKLSDFHAESGGCESCHKDGTPSADGAFEFAQCQSCHGKLSEMDAVHKPHDGNLVCADCHAVHDMNVGQKPTCESCHDDGRTSASVLKK",
+      "length": 90,
+      "source_url": "https://files.rcsb.org/download/1M1Q.pdb",
+      "cluster_id": "cl_0013",
+      "split": "validation"
+    },
+    {
+      "id": "1TG0_A_1_66",
+      "pdb_id": "1TG0",
+      "chain": "A",
+      "start": 1,
+      "end": 66,
+      "resolution": 0.97,
+      "sequence": "EPEVPFKVVAQFPYKSDYEDDLNFEKDQEIIVTSVEDAEWYFGEYQDSNGDVIEGIFPKSFVAVQG",
+      "length": 66,
+      "source_url": "https://files.rcsb.org/download/1TG0.pdb",
+      "cluster_id": "cl_0049",
+      "split": "train"
+    },
+    {
+      "id": "1VL9_A_1_123",
+      "pdb_id": "1VL9",
+      "chain": "A",
+      "start": 1,
+      "end": 123,
+      "resolution": 0.97,
+      "sequence": "ALWQFNGMIKCKIPSSEPLLDFNNYGCYCGLGGSGTPVDDLDRCCQTHDNCYMQAMKLDSCKVLVDNPYTNNYSYSCSNNEITCSSENNACEAFICNCDRNAAICFSKVPYNKEHKNLDKMNC",
+      "length": 123,
+      "source_url": "https://files.rcsb.org/download/1VL9.pdb",
+      "cluster_id": "cl_0012",
+      "split": "train"
+    },
+    {
+      "id": "1XMK_A_288_366",
+      "pdb_id": "1XMK",
+      "chain": "A",
+      "start": 288,
+      "end": 366,
+      "resolution": 0.97,
+      "sequence": "GSHMASLDMAEIKEKICDYLFNVSDSSALNLAKNIGLTKARDINAVLIDMERQGDVYRQGTTPPIWHLTDKKRERMQIK",
+      "length": 79,
+      "source_url": "https://files.rcsb.org/download/1XMK.pdb",
+      "cluster_id": "cl_0054",
+      "split": "validation"
+    },
+    {
+      "id": "1ZLB_A_1_122",
+      "pdb_id": "1ZLB",
+      "chain": "A",
+      "start": 1,
+      "end": 122,
+      "resolution": 0.97,
+      "sequence": "SLWQFGKMINYVMGESGVLQYLSYGCYCGLGGQGQPTDATDRCCFVHDCCYGKVTGCNPKIDSYTYSKKNGDVVCGGDNPCKKQICECDRVATTCFRDNKDTYDIKYWFYGAKNCQEKSEPC",
+      "length": 122,
+      "source_url": "https://files.rcsb.org/download/1ZLB.pdb",
+      "cluster_id": "cl_0012",
+      "split": "train"
+    },
+    {
+      "id": "3GOE_A_1_80",
+      "pdb_id": "3GOE",
+      "chain": "A",
+      "start": 1,
+      "end": 80,
+      "resolution": 0.97,
+      "sequence": "HHHHHHKLITLLLRSSKSEDLRLSIPVDFTVKDLIKRYCTEVKISFHERIRLEFEGEWLDPNDQVQSTELEDEDQVSVVL",
+      "length": 80,
+      "source_url": "https://files.rcsb.org/download/3GOE.pdb",
+      "cluster_id": "cl_0066",
+      "split": "smoke"
+    },
+    {
+      "id": "3LL1_A_17_120",
+      "pdb_id": "3LL1",
+      "chain": "A",
+      "start": 17,
+      "end": 120,
+      "resolution": 0.97,
+      "sequence": "GLSSIAVRSGSYLDAIIIDGVHHGGSGGNLSPTFTFGSGEYISNMTIRSGDYIDNISFETNMGRRFGPYGGSGGSANTLSNVKVIQINGSAGDYLDSLDIYYDN",
+      "length": 104,
+      "source_url": "https://files.rcsb.org/download/3LL1.pdb",
+      "cluster_id": "cl_0026",
+      "split": "smoke"
+    },
+    {
+      "id": "3LL2_A_17_121",
+      "pdb_id": "3LL2",
+      "chain": "A",
+      "start": 17,
+      "end": 121,
+      "resolution": 0.97,
+      "sequence": "GLSSIAVRSGSYLDAIIIDGVHHGGSGGNLSPTFTFGSGEYISNMTIRSGDYIDNISFETNMGRRFGPYGGSGGSANTLSNVKVIQINGSAGDYLDSLDIYYEQY",
+      "length": 105,
+      "source_url": "https://files.rcsb.org/download/3LL2.pdb",
+      "cluster_id": "cl_0026",
+      "split": "smoke"
+    },
+    {
+      "id": "3WCQ_A_1_97",
+      "pdb_id": "3WCQ",
+      "chain": "A",
+      "start": 1,
+      "end": 97,
+      "resolution": 0.97,
+      "sequence": "MYKIQLVNQKEGIDVTIQCAGDQYILDAAEEQGVDLPYSCRAGACSTCAGKLVKGSVNQSDQSFLDEDQISKGFILTCVAYPTSDCVIQTHQEEALY",
+      "length": 97,
+      "source_url": "https://files.rcsb.org/download/3WCQ.pdb",
+      "cluster_id": "cl_0018",
+      "split": "train"
+    },
+    {
+      "id": "5XQV_A_2_67",
+      "pdb_id": "5XQV",
+      "chain": "A",
+      "start": 2,
+      "end": 67,
+      "resolution": 0.97,
+      "sequence": "GESVVATQLIPINTALTPLMMEGKVTNPSGIPFAEMSQIVGKQVNTPVAKGQTLMPGMVKTYVPAK",
+      "length": 66,
+      "source_url": "https://files.rcsb.org/download/5XQV.pdb",
+      "cluster_id": "cl_0008",
+      "split": "train"
+    },
+    {
+      "id": "6RYG_A_230_317",
+      "pdb_id": "6RYG",
+      "chain": "A",
+      "start": 230,
+      "end": 317,
+      "resolution": 0.97,
+      "sequence": "DGQAVGEKIFKTAGAVKSYSDAEQLCREAKGQLASPRSSAENEAVTQMVRAQEKNAYLSMNDISTEGRFTYPTGEILVYSNWADGEPN",
+      "length": 88,
+      "source_url": "https://files.rcsb.org/download/6RYG.pdb",
+      "cluster_id": "cl_0037",
+      "split": "train"
+    },
+    {
+      "id": "6UN2_A_1_68",
+      "pdb_id": "6UN2",
+      "chain": "A",
+      "start": 1,
+      "end": 68,
+      "resolution": 0.97,
+      "sequence": "MEHVAFGSEDIENTLAKMDDGQLDGLAFGAIQLDGDGNILQYNAAEGDITGRDPKQVIGKNFFKDVAP",
+      "length": 68,
+      "source_url": "https://files.rcsb.org/download/6UN2.pdb",
+      "cluster_id": "cl_0002",
+      "split": "train"
+    },
+    {
+      "id": "7L71_A_340_403",
+      "pdb_id": "7L71",
+      "chain": "A",
+      "start": 340,
+      "end": 403,
+      "resolution": 0.97,
+      "sequence": "PAQGKLKKYDVITKVDDKEVASPSDLQSLLYGHQVGDSITVTFYRGENKQTITIKLTKTSKDLA",
+      "length": 64,
+      "source_url": "https://files.rcsb.org/download/7L71.pdb",
+      "cluster_id": "cl_0017",
+      "split": "train"
+    },
+    {
+      "id": "7SPX_A_29_125",
+      "pdb_id": "7SPX",
+      "chain": "A",
+      "start": 29,
+      "end": 125,
+      "resolution": 0.97,
+      "sequence": "GAIQLDGDGNILQYNAAEGDITGRDPKQVIGKNFFKDVAPCTDSPEFYGKFKEGVASGNLNTMFEYTFDYQMTPTKVKVHMKKALSGDSYWVFVKRV",
+      "length": 97,
+      "source_url": "https://files.rcsb.org/download/7SPX.pdb",
+      "cluster_id": "cl_0002",
+      "split": "train"
+    },
+    {
+      "id": "1TQG_A_0_104",
+      "pdb_id": "1TQG",
+      "chain": "A",
+      "start": 0,
+      "end": 104,
+      "resolution": 0.98,
+      "sequence": "GSHMEYLGVFVDETKEYLQNLNDTLLELEKNPEDMELINEAFRALHTLKGMAGTMGFSSMAKLCHTLENILDKARNSEIKITSDLLDKIFAGVDMITRMVDKIVS",
+      "length": 105,
+      "source_url": "https://files.rcsb.org/download/1TQG.pdb",
+      "cluster_id": "cl_0050",
+      "split": "smoke"
+    },
+    {
+      "id": "1UNQ_A_0_116",
+      "pdb_id": "1UNQ",
+      "chain": "A",
+      "start": 0,
+      "end": 116,
+      "resolution": 0.98,
+      "sequence": "SMSDVAIVKEGWLHKRGEYIKTWRPRYFLLKNDGTFIGYKERPQDVDQREAPLNNFSVAQCQLMKTERPRPNTFIIRCLQWTTVIERTFHVETPEEREEWTTAIQTVADGLKKQEEE",
+      "length": 117,
+      "source_url": "https://files.rcsb.org/download/1UNQ.pdb",
+      "cluster_id": "cl_0053",
+      "split": "train"
+    },
+    {
+      "id": "2PNE_A_1_81",
+      "pdb_id": "2PNE",
+      "chain": "A",
+      "start": 1,
+      "end": 81,
+      "resolution": 0.98,
+      "sequence": "CKGADGAHGVNGCPGTAGAAGSVGGPGCDGGHGGNGGNGNPGCAGGVGGAGGASGGTGVGGRGGKGGSGTPKGADGAPGAP",
+      "length": 81,
+      "source_url": "https://files.rcsb.org/download/2PNE.pdb",
+      "cluster_id": "cl_0059",
+      "split": "train"
+    },
+    {
+      "id": "3FSA_A_1_102",
+      "pdb_id": "3FSA",
+      "chain": "A",
+      "start": 1,
+      "end": 102,
+      "resolution": 0.98,
+      "sequence": "AECSVDIQGNDQMQFNTNAITVDKSCKQFTVNLSHPGNLPKNVMGHNWVLSTAADMQGVVTDGMASGLDKDYLKPDDSRVIAHTKLIGSGEKDSVTFDVSKL",
+      "length": 102,
+      "source_url": "https://files.rcsb.org/download/3FSA.pdb",
+      "cluster_id": "cl_0025",
+      "split": "train"
+    },
+    {
+      "id": "5HMV_A_1_128",
+      "pdb_id": "5HMV",
+      "chain": "A",
+      "start": 1,
+      "end": 128,
+      "resolution": 0.98,
+      "sequence": "KVFGRCELAAAMKRHGLDNYRGYSLGNWVCAAKFESNFNTQATNRNTDGSTDYGILQINSRWWCNDGRTPGSRNLCNIPCSALLSSDITASVNCAKKIVSDGNGMNAWVAWRNRCKGTDVQAWIRGCR",
+      "length": 128,
+      "source_url": "https://files.rcsb.org/download/5HMV.pdb",
+      "cluster_id": "cl_0033",
+      "split": "train"
+    },
+    {
+      "id": "5NFK_A_4_77",
+      "pdb_id": "5NFK",
+      "chain": "A",
+      "start": 4,
+      "end": 77,
+      "resolution": 0.98,
+      "sequence": "APGDIEDMIKAGIPGARVTIRDLAGDGDHYAAEVVAEAFRGKTRVQQHQMVYNALKGNMGGILHALALQTSAPE",
+      "length": 74,
+      "source_url": "https://files.rcsb.org/download/5NFK.pdb",
+      "cluster_id": "cl_0034",
+      "split": "train"
+    },
+    {
+      "id": "5XR0_A_2_67",
+      "pdb_id": "5XR0",
+      "chain": "A",
+      "start": 2,
+      "end": 67,
+      "resolution": 0.98,
+      "sequence": "GESVVATQLIPINTALTPTMMEGKVTNPSGIPFAEMSQIVGKQVNTPVAKGQTLMPGMVKTYVPAK",
+      "length": 66,
+      "source_url": "https://files.rcsb.org/download/5XR0.pdb",
+      "cluster_id": "cl_0008",
+      "split": "train"
+    },
+    {
+      "id": "6K9J_A_1_104",
+      "pdb_id": "6K9J",
+      "chain": "A",
+      "start": 1,
+      "end": 104,
+      "resolution": 0.98,
+      "sequence": "GDVEKGKKIFVQKCAQCHTVEKGGKHKTGPNLHGLFGRKTGQAPGFTYTDANKNKGITWKEETLMEYLENPKKYIPGTKMIFAGIKKKTEREDLIAYLKKATNE",
+      "length": 104,
+      "source_url": "https://files.rcsb.org/download/6K9J.pdb",
+      "cluster_id": "cl_0091",
+      "split": "train"
+    },
+    {
+      "id": "6TX6_A_13_140",
+      "pdb_id": "6TX6",
+      "chain": "A",
+      "start": 13,
+      "end": 140,
+      "resolution": 0.98,
+      "sequence": "GAPATVTEQGEDITSKKDRGVLKIVKRVGNGEETPMIGDKVYVHYKGKLSNGKKFDSSHDRNEPFVFSLGKGQVIKAWDIGVATMKKGEICHLLCKPEYAYGSAGSLPKIPSNATLFFEIELLDFKGE",
+      "length": 128,
+      "source_url": "https://files.rcsb.org/download/6TX6.pdb",
+      "cluster_id": "cl_0000",
+      "split": "train"
+    },
+    {
+      "id": "7QYO_A_1794_1899",
+      "pdb_id": "7QYO",
+      "chain": "A",
+      "start": 1794,
+      "end": 1899,
+      "resolution": 0.98,
+      "sequence": "SMHSDLTFCEIILMEMESHDAAWPFLEPVNPRLVSGYRRIIKNPMDFSTMRHRLSRGGYTSSEEFAADALLVFDNCQTFNEDDSEVGKAGHIMRRFFESRWEEFYQ",
+      "length": 106,
+      "source_url": "https://files.rcsb.org/download/7QYO.pdb",
+      "cluster_id": "cl_0001",
+      "split": "train"
+    },
+    {
+      "id": "3AGO_A_1_114",
+      "pdb_id": "3AGO",
+      "chain": "A",
+      "start": 1,
+      "end": 114,
+      "resolution": 0.99,
+      "sequence": "CDIPQSTNCGGNVYSNDDINTAIQGALDDVANGDRPDNYPHQYYDEASEDITLCCGSGPWSEFPLVYNGPYYSSRDNYVSPGPDRVIYQTNTGEFCATVTHTGAASYDGFTQCS",
+      "length": 114,
+      "source_url": "https://files.rcsb.org/download/3AGO.pdb",
+      "cluster_id": "cl_0014",
+      "split": "train"
+    },
+    {
+      "id": "4AQO_A_795_880",
+      "pdb_id": "4AQO",
+      "chain": "A",
+      "start": 795,
+      "end": 880,
+      "resolution": 0.99,
+      "sequence": "NKAPIAKVTGPSTGAVGRNIEFSGKDSKDEDGKIVSYDWDFGDGATSRGKNSVHAYKKAGTYNVTLKVTDDKGATATESFTIEIKN",
+      "length": 86,
+      "source_url": "https://files.rcsb.org/download/4AQO.pdb",
+      "cluster_id": "cl_0074",
+      "split": "smoke"
+    },
+    {
+      "id": "4ZC9_A_42_168",
+      "pdb_id": "4ZC9",
+      "chain": "A",
+      "start": 42,
+      "end": 168,
+      "resolution": 0.99,
+      "sequence": "SMNPPPPETSNPNKPKRQTNQLQYLLRVVLKTLWKHQFAWPFQQPVDAVKLNLPDYYKIIKTPMDMGTIKKRLENNYYWNAQECIQDFNTMFTNCYIYNKPGDDIVLMAEALEKLFLQKINELPTEE",
+      "length": 127,
+      "source_url": "https://files.rcsb.org/download/4ZC9.pdb",
+      "cluster_id": "cl_0001",
+      "split": "train"
+    },
+    {
+      "id": "8A55_A_9_126",
+      "pdb_id": "8A55",
+      "chain": "A",
+      "start": 9,
+      "end": 126,
+      "resolution": 0.99,
+      "sequence": "MEKTHVQLSLPVLQVRDVLVRGFGDSVEEVLSEARQHLKDGTCGLVEVEKGVLPQLEQPYVFIKRSDARTAPHGHVMVELVAELEGIQYGRSGETLGVLVPHVGEIPVAYRKVLLRKN",
+      "length": 118,
+      "source_url": "https://files.rcsb.org/download/8A55.pdb",
+      "cluster_id": "cl_0101",
+      "split": "train"
+    },
+    {
+      "id": "8CHN_A_3_130",
+      "pdb_id": "8CHN",
+      "chain": "A",
+      "start": 3,
+      "end": 130,
+      "resolution": 0.99,
+      "sequence": "GAPATVTEQGEDITSKKDRGVLKIVKRVGNGEETPMIGDKVYVHYKGKLSNGKKFDSSHDRNEPFVFSLGKGQVIKAWDIGVATMKKGEIAHLLIKPEYAYGSAGSLPKIPSNATLFFEIELLDFKGE",
+      "length": 128,
+      "source_url": "https://files.rcsb.org/download/8CHN.pdb",
+      "cluster_id": "cl_0000",
+      "split": "train"
+    },
+    {
+      "id": "1IR0_A_1_81",
+      "pdb_id": "1IR0",
+      "chain": "A",
+      "start": 1,
+      "end": 81,
+      "resolution": 1.0,
+      "sequence": "PKYTIVDKETCIACGACGAAAPDIYDYDEDGIAYVTLDDNQGIVEVPDILIDDMMDAFEGCPTDSIKVADEPFDGDPNKFE",
+      "length": 81,
+      "source_url": "https://files.rcsb.org/download/1IR0.pdb",
+      "cluster_id": "cl_0019",
+      "split": "train"
+    },
+    {
+      "id": "1LKK_A_122_226",
+      "pdb_id": "1LKK",
+      "chain": "A",
+      "start": 122,
+      "end": 226,
+      "resolution": 1.0,
+      "sequence": "LEPEPWFFKNLSRKDAERQLLAPGNTHGSFLIRESESTAGSFSLSVRDFDQNQGEVVKHYKIRNLDNGGFYISPRITFPGLHELVRHYTNASDGLCTRLSRPCQT",
+      "length": 105,
+      "source_url": "https://files.rcsb.org/download/1LKK.pdb",
+      "cluster_id": "cl_0043",
+      "split": "train"
+    },
+    {
+      "id": "1OT9_A_1_125",
+      "pdb_id": "1OT9",
+      "chain": "A",
+      "start": 1,
+      "end": 125,
+      "resolution": 1.0,
+      "sequence": "MEHVAFGSEDIENTLAKMDDGQLDGLAFGAIQLDGDGNILQYNAAEGDITGRDPKQVIGKNFFKDVAPCTDSPEFYGKFKEGVASGNLNTMFEYTFDYQMTPTKVKVHMKKALSGDSYWVFVKRV",
+      "length": 125,
+      "source_url": "https://files.rcsb.org/download/1OT9.pdb",
+      "cluster_id": "cl_0002",
+      "split": "train"
+    },
+    {
+      "id": "2CHH_A_1_113",
+      "pdb_id": "2CHH",
+      "chain": "A",
+      "start": 1,
+      "end": 113,
+      "resolution": 1.0,
+      "sequence": "AQQGVFTLPANTSFGVTAFANAANTQTIQVLVDNVVKATFTGSGTSDKLLGSQVLNSGSGAIKIQVSVNGKPSDLVSNQTILANKLNFAMVGSEDGTDNDYNDGIAVLNWPLG",
+      "length": 113,
+      "source_url": "https://files.rcsb.org/download/2CHH.pdb",
+      "cluster_id": "cl_0056",
+      "split": "smoke"
+    },
+    {
+      "id": "2EWI_A_1_107",
+      "pdb_id": "2EWI",
+      "chain": "A",
+      "start": 1,
+      "end": 107,
+      "resolution": 1.0,
+      "sequence": "APKAPADGLKMDKTKQPVVYNHSTHKAVKCGDCHHPVNGKEDYQKCATAGCHDNMDKKDKSAKGYYHAMHDKGTKFKSCVGCHLETAGADAAKKKELTGCKGSKCHS",
+      "length": 107,
+      "source_url": "https://files.rcsb.org/download/2EWI.pdb",
+      "cluster_id": "cl_0007",
+      "split": "train"
+    },
+    {
+      "id": "2EWK_A_1_107",
+      "pdb_id": "2EWK",
+      "chain": "A",
+      "start": 1,
+      "end": 107,
+      "resolution": 1.0,
+      "sequence": "APKAPADGLKMDKTKQPVVFNHSVHKAVKCGDCHHPVNGKEDYQKCATAGCHDNMDKKDKSAKGYYHAMHDKGTKFKSCVGCHLETAGADAAKKKELTGCKGSKCHS",
+      "length": 107,
+      "source_url": "https://files.rcsb.org/download/2EWK.pdb",
+      "cluster_id": "cl_0007",
+      "split": "train"
+    },
+    {
+      "id": "2GKG_A_3_124",
+      "pdb_id": "2GKG",
+      "chain": "A",
+      "start": 3,
+      "end": 124,
+      "resolution": 1.0,
+      "sequence": "KKILIVESDTALSATLRSALEGRGFTVDETTDGKGSVEQIRRDRPDLVVLAVDLSAGQNGYLICGKLKKDDDLKNVPIVIIGNPDGFAQHRKLKAHADEYVAKPVDADQLVERAGALIGFPE",
+      "length": 122,
+      "source_url": "https://files.rcsb.org/download/2GKG.pdb",
+      "cluster_id": "cl_0022",
+      "split": "train"
+    },
+    {
+      "id": "2I4A_A_1_107",
+      "pdb_id": "2I4A",
+      "chain": "A",
+      "start": 1,
+      "end": 107,
+      "resolution": 1.0,
+      "sequence": "SEHTLAVSDSSFDQDVLKASGLVLVDFWAEWCGPCKMIGPALGEIGKEFAGKVTVAKVNIDDNPETPNAYQVRSIPTLMLVRDGKVIDKKVGALPKSQLKAWVESAQ",
+      "length": 107,
+      "source_url": "https://files.rcsb.org/download/2I4A.pdb",
+      "cluster_id": "cl_0016",
+      "split": "smoke"
+    },
+    {
+      "id": "2IDS_A_1_105",
+      "pdb_id": "2IDS",
+      "chain": "A",
+      "start": 1,
+      "end": 105,
+      "resolution": 1.0,
+      "sequence": "DKATIPSESPFAAAEVADGAIVVDIAKMKYETPELHVKVGDTVTWINREAMPHNVHFVAGVLGEAALKGPMMKKEQAYSLTFTEAGTYDYHCTPHPFARGKVVVE",
+      "length": 105,
+      "source_url": "https://files.rcsb.org/download/2IDS.pdb",
+      "cluster_id": "cl_0006",
+      "split": "smoke"
+    },
+    {
+      "id": "2PND_A_0_118",
+      "pdb_id": "2PND",
+      "chain": "A",
+      "start": 0,
+      "end": 118,
+      "resolution": 1.0,
+      "sequence": "GHPTLKTPESVTGTWKGDVKIQCIYDPLRGYRQVLVKWLVRHGSDSVTIFLRDSTGDHIQQAKYRGRLKVSHKVPGDVSLQINTLQMDDRNHYTCEVTWQTPDGNQVIRDKIIELRVRK",
+      "length": 119,
+      "source_url": "https://files.rcsb.org/download/2PND.pdb",
+      "cluster_id": "cl_0058",
+      "split": "train"
+    },
+    {
+      "id": "2QCP_X_9_88",
+      "pdb_id": "2QCP",
+      "chain": "X",
+      "start": 9,
+      "end": 88,
+      "resolution": 1.0,
+      "sequence": "MEAQPQVISATGVVKGIDLESKKITIHHDPIAAVNWPEMTMRFTITPQTKMSEIKTGDKVAFNFVQQGNLSLLQDIKVSQ",
+      "length": 80,
+      "source_url": "https://files.rcsb.org/download/2QCP.pdb",
+      "cluster_id": "cl_0024",
+      "split": "train"
+    },
+    {
+      "id": "2QSK_A_1_95",
+      "pdb_id": "2QSK",
+      "chain": "A",
+      "start": 1,
+      "end": 95,
+      "resolution": 1.0,
+      "sequence": "GSGPTYCWNEANNPGGPNRCSNNKQCDGARTCSSSGFCQGTSRKPDPGPKGPTYCWDEAKNPGGPNRCSNSKQCDGARTCSSSGFCQGTAGHAAA",
+      "length": 95,
+      "source_url": "https://files.rcsb.org/download/2QSK.pdb",
+      "cluster_id": "cl_0061",
+      "split": "train"
+    },
+    {
+      "id": "2YYX_A_1_107",
+      "pdb_id": "2YYX",
+      "chain": "A",
+      "start": 1,
+      "end": 107,
+      "resolution": 1.0,
+      "sequence": "APKAPADGLKMDKTKQPVVFNHSTHKAVKCGDCHHPVNGKEDYQKCATAGCHDNMDKKDKSAKGAYHAMHDKGTKFKSCVGCHLETAGADAAKKKELTGCKGSKCHS",
+      "length": 107,
+      "source_url": "https://files.rcsb.org/download/2YYX.pdb",
+      "cluster_id": "cl_0007",
+      "split": "train"
+    },
+    {
+      "id": "3E6Z_X_9_88",
+      "pdb_id": "3E6Z",
+      "chain": "X",
+      "start": 9,
+      "end": 88,
+      "resolution": 1.0,
+      "sequence": "MEAQPQVISATGVVKGIDLESKKITIHHDPIAAVNAPEMTMRFTITPQTKMSEIKTGDKVAFNFVQQGNLSLLQDIKVSQ",
+      "length": 80,
+      "source_url": "https://files.rcsb.org/download/3E6Z.pdb",
+      "cluster_id": "cl_0024",
+      "split": "train"
+    },
+    {
+      "id": "3H31_A_1_74",
+      "pdb_id": "3H31",
+      "chain": "A",
+      "start": 1,
+      "end": 74,
+      "resolution": 1.0,
+      "sequence": "AELTCTDVSGLTAEEIQMRESLQYTDHSPYPDKTCANCQLYVPAESPDQCGGCQLIKGPIHPNGYCTSWVQKAT",
+      "length": 74,
+      "source_url": "https://files.rcsb.org/download/3H31.pdb",
+      "cluster_id": "cl_0004",
+      "split": "train"
+    },
+    {
+      "id": "3O5P_A_13_140",
+      "pdb_id": "3O5P",
+      "chain": "A",
+      "start": 13,
+      "end": 140,
+      "resolution": 1.0,
+      "sequence": "GAPATVTEQGEDITSKKDRGVLKIVKRVGNGEETPMIGDKVYVHYKGKLSNGKKFDSSHDRNEPFVFSLGKGQVIKAWDIGVATMKKGEICHLLCKPEYAYGSAGSLPKIPSNATLFFEIELLDFKGE",
+      "length": 128,
+      "source_url": "https://files.rcsb.org/download/3O5P.pdb",
+      "cluster_id": "cl_0000",
+      "split": "train"
+    },
+    {
+      "id": "3TEU_A_1_98",
+      "pdb_id": "3TEU",
+      "chain": "A",
+      "start": 1,
+      "end": 98,
+      "resolution": 1.0,
+      "sequence": "MLDAPTDLQVTNVTDTSITVSWTPPSATITGYRITYTPSNGPGEPKELTVPPSSTSVTITGLTPGVEYVVSVYALKDNQESPPLVGTQTTGGHHHHHH",
+      "length": 98,
+      "source_url": "https://files.rcsb.org/download/3TEU.pdb",
+      "cluster_id": "cl_0069",
+      "split": "train"
+    },
+    {
+      "id": "4DP9_X_1_99",
+      "pdb_id": "4DP9",
+      "chain": "X",
+      "start": 1,
+      "end": 99,
+      "resolution": 1.0,
+      "sequence": "IDVLLGADDGSLAFVPSEFSISPGEKIVFKNNAGFPHNIVFDEDSIPSGVDASKISMSEEDLLNAKGETFEVALSNKGEYSFYCSPHQGAGMVGKVTVN",
+      "length": 99,
+      "source_url": "https://files.rcsb.org/download/4DP9.pdb",
+      "cluster_id": "cl_0015",
+      "split": "train"
+    },
+    {
+      "id": "4DPB_X_1_99",
+      "pdb_id": "4DPB",
+      "chain": "X",
+      "start": 1,
+      "end": 99,
+      "resolution": 1.0,
+      "sequence": "IDVLLGADDGSLAFVPSEFSISPGEKIVFKNNAGFPHNIVFDEDSIPSGVDASKISMSEEDLLNAKGETFEVALSNKGEYSFYCSPHQGAGMVGKVTVN",
+      "length": 99,
+      "source_url": "https://files.rcsb.org/download/4DPB.pdb",
+      "cluster_id": "cl_0015",
+      "split": "train"
+    },
+    {
+      "id": "4DRQ_A_13_140",
+      "pdb_id": "4DRQ",
+      "chain": "A",
+      "start": 13,
+      "end": 140,
+      "resolution": 1.0,
+      "sequence": "GAPATVTEQGEDITSKKDRGVLKIVKRVGNGEETPMIGDKVYVHYKGKLSNGKKFDSSHDRNEPFVFSLGKGQVIKAWDIGVATMKKGEICHLLCKPEYAYGSAGSLPKIPSNATLFFEIELLDFKGE",
+      "length": 128,
+      "source_url": "https://files.rcsb.org/download/4DRQ.pdb",
+      "cluster_id": "cl_0000",
+      "split": "train"
+    },
+    {
+      "id": "4JP6_A_2_122",
+      "pdb_id": "4JP6",
+      "chain": "A",
+      "start": 2,
+      "end": 122,
+      "resolution": 1.0,
+      "sequence": "SASNVRATYHFYNAQQNGWDLRKVSAYCATWDADKPYSWRSKYGWTAFCGPVGPHGRAACGKCLRVTNTKTRAETTVRIVDQCSNGGLDLDWSVFKKLDTDGSGYLRGHLIVNYQFVNCGN",
+      "length": 121,
+      "source_url": "https://files.rcsb.org/download/4JP6.pdb",
+      "cluster_id": "cl_0076",
+      "split": "train"
+    },
+    {
+      "id": "4LN2_A_865_930",
+      "pdb_id": "4LN2",
+      "chain": "A",
+      "start": 865,
+      "end": 930,
+      "resolution": 1.0,
+      "sequence": "MVLEYGEAIAKFNFNGDTQVEMSFRKGERITLLRQVDENWYEGRIPGTSRQGIFPITYVDVIKRPL",
+      "length": 66,
+      "source_url": "https://files.rcsb.org/download/4LN2.pdb",
+      "cluster_id": "cl_0023",
+      "split": "train"
+    },
+    {
+      "id": "5D14_A_1_70",
+      "pdb_id": "5D14",
+      "chain": "A",
+      "start": 1,
+      "end": 70,
+      "resolution": 1.0,
+      "sequence": "KELRCQCIKTYSKPFHPKFIKELRVIESGPHCANTEIIVKLSDGRELCLDPKENWVQRVVEKFLKRAENS",
+      "length": 70,
+      "source_url": "https://files.rcsb.org/download/5D14.pdb",
+      "cluster_id": "cl_0031",
+      "split": "validation"
+    },
+    {
+      "id": "5HQ1_A_1_127",
+      "pdb_id": "5HQ1",
+      "chain": "A",
+      "start": 1,
+      "end": 127,
+      "resolution": 1.0,
+      "sequence": "KVFGRCELAAAMKRHGLDNYRGYSLGNWVCAAKFESNFNTQATNRNTDGSTDYGILQINSRWWCNDGRTPGSRNLCNIPCSALLSSDITASVNCAKKIVSDGNGMNAWVAWRNRCKGTDVQAWIRGC",
+      "length": 127,
+      "source_url": "https://files.rcsb.org/download/5HQ1.pdb",
+      "cluster_id": "cl_0033",
+      "split": "train"
+    },
+    {
+      "id": "5JIG_A_62_127",
+      "pdb_id": "5JIG",
+      "chain": "A",
+      "start": 62,
+      "end": 127,
+      "resolution": 1.0,
+      "sequence": "TLGLNHNQGAHIELRLRTDRYDGFRDYKTVKSTLIHELTHNVHGEHDSSFWELFRQLTKEADAADL",
+      "length": 66,
+      "source_url": "https://files.rcsb.org/download/5JIG.pdb",
+      "cluster_id": "cl_0084",
+      "split": "smoke"
+    },
+    {
+      "id": "5OBK_A_13_140",
+      "pdb_id": "5OBK",
+      "chain": "A",
+      "start": 13,
+      "end": 140,
+      "resolution": 1.0,
+      "sequence": "GAPATVTEQGEDITSKKDRGVLKIVKRVGNGEETPMIGDKVYVHYKGKLSNGKKFDSSHDRNEPFVFSLGKGQVIKAWDIGVATMKKGEICHLLCKPEYAYGSAGSLPKIPSNATLFFEIELLDFKGE",
+      "length": 128,
+      "source_url": "https://files.rcsb.org/download/5OBK.pdb",
+      "cluster_id": "cl_0000",
+      "split": "train"
+    },
+    {
+      "id": "5XQU_A_2_66",
+      "pdb_id": "5XQU",
+      "chain": "A",
+      "start": 2,
+      "end": 66,
+      "resolution": 1.0,
+      "sequence": "GESVVATQLIPINTALTPIMMEGKVTNPSGIPFAEMSQIVGKQVNTPVAKGQTLMPGMVKTYVPA",
+      "length": 65,
+      "source_url": "https://files.rcsb.org/download/5XQU.pdb",
+      "cluster_id": "cl_0008",
+      "split": "train"
+    },
+    {
+      "id": "6I7Y_A_43_168",
+      "pdb_id": "6I7Y",
+      "chain": "A",
+      "start": 43,
+      "end": 168,
+      "resolution": 1.0,
+      "sequence": "MNPPPPETSNPNKPKRQTNQLQYLLRVVLKTLWKHQFAWPFQQPVDAVKLNLPDYYKIIKTPMDMGTIKKRLENNYYWNAQECIQDFNTMFTNCYIYNKPGDDIVLMAEALEKLFLQKINELPTEE",
+      "length": 126,
+      "source_url": "https://files.rcsb.org/download/6I7Y.pdb",
+      "cluster_id": "cl_0001",
+      "split": "train"
+    },
+    {
+      "id": "6L8G_B_2_88",
+      "pdb_id": "6L8G",
+      "chain": "B",
+      "start": 2,
+      "end": 88,
+      "resolution": 1.0,
+      "sequence": "ARLNITFSPQAFEDYKYFQQNDKKMVKKINELLKSIDRNGALEGIGKPEKLKSNLTGYYSRRINHEHRLVYTVDDNHIKIASCKYHY",
+      "length": 87,
+      "source_url": "https://files.rcsb.org/download/6L8G.pdb",
+      "cluster_id": "cl_0092",
+      "split": "train"
+    },
+    {
+      "id": "6NFR_A_25_121",
+      "pdb_id": "6NFR",
+      "chain": "A",
+      "start": 25,
+      "end": 121,
+      "resolution": 1.0,
+      "sequence": "HAHLKSATPAADSTVAAPADLRLTFSEGVEATFTKVSLSKDGTEVAIKGLETPDADKKTLVVTPAAPLAAGNYKVVWNAVSVDTFKSNGEYSFKVKK",
+      "length": 97,
+      "source_url": "https://files.rcsb.org/download/6NFR.pdb",
+      "cluster_id": "cl_0094",
+      "split": "train"
+    },
+    {
+      "id": "6RYN_A_230_317",
+      "pdb_id": "6RYN",
+      "chain": "A",
+      "start": 230,
+      "end": 317,
+      "resolution": 1.0,
+      "sequence": "DGQAVGEKIFKTAGAVKSYSDAEQLCREAKGQLASPRSSAENEAVTQMVRAQEKNAYLSMNDISTEGRFTYPTGEILVYSNWADGEPN",
+      "length": 88,
+      "source_url": "https://files.rcsb.org/download/6RYN.pdb",
+      "cluster_id": "cl_0037",
+      "split": "train"
+    },
+    {
+      "id": "6YF3_A_0_107",
+      "pdb_id": "6YF3",
+      "chain": "A",
+      "start": 0,
+      "end": 107,
+      "resolution": 1.0,
+      "sequence": "PGVQVETISPGDGRTFPKRGQTCVVHYTGMLEDGKKFDSSRDRNKPFKFMLGKQEVIRGWEEGVAQMSVGQRAKLTISPDYAYGATGHPGIIPPHATLVFDVELLKLE",
+      "length": 108,
+      "source_url": "https://files.rcsb.org/download/6YF3.pdb",
+      "cluster_id": "cl_0000",
+      "split": "train"
+    },
+    {
+      "id": "7B5W_A_117_213",
+      "pdb_id": "7B5W",
+      "chain": "A",
+      "start": 117,
+      "end": 213,
+      "resolution": 1.0,
+      "sequence": "AHHHHHHSAALEVLFQGPLAPYEIIVSEDSEHLGKSIGELNVWHQTGATIVAIEHEGKFIVSPGPFSVIEQGDHIFFVGDEDVYARMKTYFNLRMGL",
+      "length": 97,
+      "source_url": "https://files.rcsb.org/download/7B5W.pdb",
+      "cluster_id": "cl_0098",
+      "split": "train"
+    },
+    {
+      "id": "8CHP_A_3_130",
+      "pdb_id": "8CHP",
+      "chain": "A",
+      "start": 3,
+      "end": 130,
+      "resolution": 1.0,
+      "sequence": "GAPATVTEQGEDITSKKDRGVLKIVKRVGNGEETPMIGDKVYVHYKGKLSNGKKFDSSHDRNEPFVFSLGKGQVIKAWDIGVATMKKGEIAHLLIKPEYAYGSAGSLPKIPSNATLFFEIELLDFKGE",
+      "length": 128,
+      "source_url": "https://files.rcsb.org/download/8CHP.pdb",
+      "cluster_id": "cl_0000",
+      "split": "train"
+    },
+    {
+      "id": "9F6S_A_1_84",
+      "pdb_id": "9F6S",
+      "chain": "A",
+      "start": 1,
+      "end": 84,
+      "resolution": 1.0,
+      "sequence": "MSNYSVSLVGPAPWGFRLQGGKDFNMPLTISSLKDGGKAAQANVRIGDVVLSIDGINAQGMTHLEAQNKIKGCTGSLNMTLQRA",
+      "length": 84,
+      "source_url": "https://files.rcsb.org/download/9F6S.pdb",
+      "cluster_id": "cl_0011",
+      "split": "smoke"
+    },
+    {
+      "id": "4BPF_A_2_86",
+      "pdb_id": "4BPF",
+      "chain": "A",
+      "start": 2,
+      "end": 86,
+      "resolution": 1.01,
+      "sequence": "DFKQEVLDVLAEVCQDDIVKENPDIEIFEEGLLDAFGTVELLLAIENRFDILVPITEFDRDVWNTPNNIVNQLSELKRSHHHHHH",
+      "length": 85,
+      "source_url": "https://files.rcsb.org/download/4BPF.pdb",
+      "cluster_id": "cl_0075",
+      "split": "validation"
+    },
+    {
+      "id": "5E1Y_A_336_428",
+      "pdb_id": "5E1Y",
+      "chain": "A",
+      "start": 336,
+      "end": 428,
+      "resolution": 1.01,
+      "sequence": "EILQVALHKRDSGEQLGIKLVRRTDEPGVFILDLLEGGLAAQDGRLSSNDRVLAINGHDLKYGTPELAAQIIQASGERVNLTIARPGKPEIEL",
+      "length": 93,
+      "source_url": "https://files.rcsb.org/download/5E1Y.pdb",
+      "cluster_id": "cl_0032",
+      "split": "smoke"
+    },
+    {
+      "id": "5E21_A_334_428",
+      "pdb_id": "5E21",
+      "chain": "A",
+      "start": 334,
+      "end": 428,
+      "resolution": 1.01,
+      "sequence": "SMEILQVALHKRDSGEQLGIKLVRRTDEPGVFILDLLEGGLAAQDGRLSSNDRVLAINGHDLKYGTPELAAQIIQASGERVNLTIARPGKPEIEL",
+      "length": 95,
+      "source_url": "https://files.rcsb.org/download/5E21.pdb",
+      "cluster_id": "cl_0032",
+      "split": "smoke"
+    },
+    {
+      "id": "7A3M_A_1_64",
+      "pdb_id": "7A3M",
+      "chain": "A",
+      "start": 1,
+      "end": 64,
+      "resolution": 1.01,
+      "sequence": "MKTEWPELVGKSVEEAKKVILQDKPEAQIIVLPVGTIVTMEYRIDRVRLFVDKLDNVAQVPRVG",
+      "length": 64,
+      "source_url": "https://files.rcsb.org/download/7A3M.pdb",
+      "cluster_id": "cl_0020",
+      "split": "validation"
+    },
+    {
+      "id": "8CHQ_A_3_129",
+      "pdb_id": "8CHQ",
+      "chain": "A",
+      "start": 3,
+      "end": 129,
+      "resolution": 1.01,
+      "sequence": "GAPATVTEQGEDITSKKDRGVLKIVKRVGNGEETPMIGDKVYVHYKGKLSNGKKFDSSHDRNEPFVFSLGKGQVIKAWDIGVATMKKGEIAHLLIKPEYAYGSAGSLPKIPSNATLFFEIELLDFKG",
+      "length": 127,
+      "source_url": "https://files.rcsb.org/download/8CHQ.pdb",
+      "cluster_id": "cl_0000",
+      "split": "train"
+    },
+    {
+      "id": "8DZY_A_1_95",
+      "pdb_id": "8DZY",
+      "chain": "A",
+      "start": 1,
+      "end": 95,
+      "resolution": 1.01,
+      "sequence": "MEHVAFGSEDIENTLAKMDDGQLDGLAFGAIQLDGDGNILQYNAAEGDTTGRDPKQVIGKNFFKDVAPCTDSPEFYGKFKEGVASGNLNTMFEYT",
+      "length": 95,
+      "source_url": "https://files.rcsb.org/download/8DZY.pdb",
+      "cluster_id": "cl_0002",
+      "split": "train"
+    },
+    {
+      "id": "8E09_A_2_95",
+      "pdb_id": "8E09",
+      "chain": "A",
+      "start": 2,
+      "end": 95,
+      "resolution": 1.01,
+      "sequence": "EHVAFGSEDIENTLAKMDDGQLDGLAFGAIQLDGDGNILQYNAAEGDITGRDPKQVIGKNFFKDVAPCTDSPEFYGKFKEGVASGNLNTMFEYT",
+      "length": 94,
+      "source_url": "https://files.rcsb.org/download/8E09.pdb",
+      "cluster_id": "cl_0002",
+      "split": "train"
+    },
+    {
+      "id": "8FNS_A_29_133",
+      "pdb_id": "8FNS",
+      "chain": "A",
+      "start": 29,
+      "end": 133,
+      "resolution": 1.01,
+      "sequence": "VDIAAFDPDKDGTIDLKEALAAGSAAFDKLDPDKDGTLDAKELKGRVSEADLKKLDPDNDGTLDKKEYLAAVEAQFKAANPDNDGTIDARELASPAGSALVNLIR",
+      "length": 105,
+      "source_url": "https://files.rcsb.org/download/8FNS.pdb",
+      "cluster_id": "cl_0017",
+      "split": "train"
+    },
+    {
+      "id": "1CC8_A_2_73",
+      "pdb_id": "1CC8",
+      "chain": "A",
+      "start": 2,
+      "end": 73,
+      "resolution": 1.02,
+      "sequence": "AEIKHYQFNVVMTCSGCSGAVNKVLTKLEPDVSKIDISLEKQLVDVYTTLPYDFILEKIKKTGKEVRSGKQL",
+      "length": 72,
+      "source_url": "https://files.rcsb.org/download/1CC8.pdb",
+      "cluster_id": "cl_0040",
+      "split": "smoke"
+    },
+    {
+      "id": "1I27_A_445_517",
+      "pdb_id": "1I27",
+      "chain": "A",
+      "start": 445,
+      "end": 517,
+      "resolution": 1.02,
+      "sequence": "GPLGSGDVQVTEDAVRRYLTRKPMTTKDLLKKFQTKKTGLSSEQTVNVLAQILKRLNPERKMINDKMHFSLKE",
+      "length": 73,
+      "source_url": "https://files.rcsb.org/download/1I27.pdb",
+      "cluster_id": "cl_0041",
+      "split": "train"
+    },
+    {
+      "id": "1M1R_A_1_91",
+      "pdb_id": "1M1R",
+      "chain": "A",
+      "start": 1,
+      "end": 91,
+      "resolution": 1.02,
+      "sequence": "ADQKLSDFHAESGGCESCHKDGTPSADGAFEFAQCQSCHGKLSEMDAVHKPHDGNLVCADCHAVHDMNVGQKPTCESCHDDGRTSASVLKK",
+      "length": 91,
+      "source_url": "https://files.rcsb.org/download/1M1R.pdb",
+      "cluster_id": "cl_0013",
+      "split": "validation"
+    },
+    {
+      "id": "1RW1_A_15_82",
+      "pdb_id": "1RW1",
+      "chain": "A",
+      "start": 15,
+      "end": 82,
+      "resolution": 1.02,
+      "sequence": "KKARTWLDEHKVAYDFHDYKAVGIDREHLRRWCAEHGWQTVLNRAGTTFRKLDEAQKADLDEAKAIEL",
+      "length": 68,
+      "source_url": "https://files.rcsb.org/download/1RW1.pdb",
+      "cluster_id": "cl_0048",
+      "split": "train"
+    },
+    {
+      "id": "2NT4_A_-1_124",
+      "pdb_id": "2NT4",
+      "chain": "A",
+      "start": -1,
+      "end": 124,
+      "resolution": 1.02,
+      "sequence": "SHMSKKILIVESDTALSATLRSALEGRGFTVDETTDGKGSVEQIRRDRPDLVVLAVDLSAGQNGYLICGKLKKDDDLKNVPIVIIGNPDGFAQFRKLKAHADEYVAKPVDADQLVERAGALIGFPE",
+      "length": 126,
+      "source_url": "https://files.rcsb.org/download/2NT4.pdb",
+      "cluster_id": "cl_0022",
+      "split": "train"
+    },
+    {
+      "id": "4JFM_A_13_140",
+      "pdb_id": "4JFM",
+      "chain": "A",
+      "start": 13,
+      "end": 140,
+      "resolution": 1.02,
+      "sequence": "GAPATVTEQGEDITSKKDRGVLKIVKRVGNGEETPMIGDKVYVHYKGKLSNGKKFDSSHDRNEPFVFSLGKGQVIKAWDIGVATMKKGEICHLLCKPEYAYGSAGSLPKIPSNATLFFEIELLDFKGE",
+      "length": 128,
+      "source_url": "https://files.rcsb.org/download/4JFM.pdb",
+      "cluster_id": "cl_0000",
+      "split": "train"
+    },
+    {
+      "id": "4P5S_A_1_105",
+      "pdb_id": "4P5S",
+      "chain": "A",
+      "start": 1,
+      "end": 105,
+      "resolution": 1.02,
+      "sequence": "DKATIPSESPFAAAEVADGAIVVDIAKMKYETPELHVKVGDTVTYINREAMPHNVHFVAGVLGEAALKGPMMKKEQAYSLTFTEAGTYDYHCTPHPFMRGKVVVE",
+      "length": 105,
+      "source_url": "https://files.rcsb.org/download/4P5S.pdb",
+      "cluster_id": "cl_0006",
+      "split": "smoke"
+    },
+    {
+      "id": "5AOT_A_410_511",
+      "pdb_id": "5AOT",
+      "chain": "A",
+      "start": 410,
+      "end": 511,
+      "resolution": 1.02,
+      "sequence": "EEDTAILYPFTISGNDRNGNFTINFKGTPNSTNNGCIGYSYNGDWEKIEWEGSCDGNGNLVVEVPMSKIPAGVTSGEIQIWWHSGDLKMTDYKALEHHHHHH",
+      "length": 102,
+      "source_url": "https://files.rcsb.org/download/5AOT.pdb",
+      "cluster_id": "cl_0078",
+      "split": "train"
+    },
+    {
+      "id": "5YDE_A_1_111",
+      "pdb_id": "5YDE",
+      "chain": "A",
+      "start": 1,
+      "end": 111,
+      "resolution": 1.02,
+      "sequence": "MADVLSVLRQYNIQKKEIVVKGDEVIFGEFSWPKNVKTNYVVWGTGKEGQPREYYTLDSILFLLNNVHLSHPVYVRRAATENIPVVRRPDRKDLLGYLNGEASTSASIDRS",
+      "length": 111,
+      "source_url": "https://files.rcsb.org/download/5YDE.pdb",
+      "cluster_id": "cl_0086",
+      "split": "validation"
+    },
+    {
+      "id": "6ETO_A_1_124",
+      "pdb_id": "6ETO",
+      "chain": "A",
+      "start": 1,
+      "end": 124,
+      "resolution": 1.02,
+      "sequence": "KETAAAKFERQHMDSSTSAASSSNYCNQMMKSRNLTKDRCKPVNTFVHESLADVQAVCSQKNVACKNGQTNCYQSYSTMSITDCRETGSSKYPNCAYKTTQANKHIIVACEGNPYVPVHFDASV",
+      "length": 124,
+      "source_url": "https://files.rcsb.org/download/6ETO.pdb",
+      "cluster_id": "cl_0005",
+      "split": "validation"
+    },
+    {
+      "id": "6ETP_A_1_124",
+      "pdb_id": "6ETP",
+      "chain": "A",
+      "start": 1,
+      "end": 124,
+      "resolution": 1.02,
+      "sequence": "KETAAAKFERQHMDSSTSAASSSNYCNQMMKSRNLTKDRCKPVNTFVHESLADVQAVCSQKNVACKNGQTNCYQSYSTMSITDCRETGSSKYPNCAYKTTQANKHIIVACEGNPYVPVHFDASV",
+      "length": 124,
+      "source_url": "https://files.rcsb.org/download/6ETP.pdb",
+      "cluster_id": "cl_0005",
+      "split": "validation"
+    },
+    {
+      "id": "6QAZ_A_-2_125",
+      "pdb_id": "6QAZ",
+      "chain": "A",
+      "start": -2,
+      "end": 125,
+      "resolution": 1.02,
+      "sequence": "SGGALDLKTQVQTPQGMKEISNIQVGDLVLSNTGYNEVLNVFPKSKKKSYKITLEDGKEIICSEEHLFPTQTGEMNISGGLKEGMCLYVKEMMLKKILKIEELDERELIDIEVSGNHLFYANDILTHN",
+      "length": 128,
+      "source_url": "https://files.rcsb.org/download/6QAZ.pdb",
+      "cluster_id": "cl_0095",
+      "split": "validation"
+    },
+    {
+      "id": "7T5U_A_2_67",
+      "pdb_id": "7T5U",
+      "chain": "A",
+      "start": 2,
+      "end": 67,
+      "resolution": 1.02,
+      "sequence": "ATRLGEKLRDLRKQRGLTLEKLADMAGLSKSYLWELENRESQRPSAEKLTALADALGVGTSFFLED",
+      "length": 66,
+      "source_url": "https://files.rcsb.org/download/7T5U.pdb",
+      "cluster_id": "cl_0100",
+      "split": "smoke"
+    },
+    {
+      "id": "8E1K_A_2_95",
+      "pdb_id": "8E1K",
+      "chain": "A",
+      "start": 2,
+      "end": 95,
+      "resolution": 1.02,
+      "sequence": "EHVAFGSEDIENTLAKMDDGQLDGLAFGAIQLDGDGNILQYNAAEGDITGRDPKQVIGKNFFKDVAPCTDSPEFYGKFKEGVASGNLNTMFEYT",
+      "length": 94,
+      "source_url": "https://files.rcsb.org/download/8E1K.pdb",
+      "cluster_id": "cl_0002",
+      "split": "train"
+    },
+    {
+      "id": "2YL1_A_2_126",
+      "pdb_id": "2YL1",
+      "chain": "A",
+      "start": 2,
+      "end": 126,
+      "resolution": 1.03,
+      "sequence": "FAKPEDAVKYRQSAATLMASHFGRMTPVVKGQAPYDAAQIKANVEVLKTLSALPWAAFGPGTEGGDARPEIWSDAASFKQKQQAFQDNIVKLSAAADAGDLDKLRAAFGDVGASCKACHDAYRKK",
+      "length": 125,
+      "source_url": "https://files.rcsb.org/download/2YL1.pdb",
+      "cluster_id": "cl_0003",
+      "split": "smoke"
+    },
+    {
+      "id": "3AHW_A_1_114",
+      "pdb_id": "3AHW",
+      "chain": "A",
+      "start": 1,
+      "end": 114,
+      "resolution": 1.03,
+      "sequence": "CDIPQSTNCGGNVYSNDDINTAIQGALDDVANGDRPDNYPHQYYDEASEDITLCCGSGPWSEFPLVYNGPYYSSRDNYVSPGPDRVIYQTNTGEFCATVTHTGAASYDGFTQCS",
+      "length": 114,
+      "source_url": "https://files.rcsb.org/download/3AHW.pdb",
+      "cluster_id": "cl_0014",
+      "split": "train"
+    },
+    {
+      "id": "3B64_A_1_112",
+      "pdb_id": "3B64",
+      "chain": "A",
+      "start": 1,
+      "end": 112,
+      "resolution": 1.03,
+      "sequence": "PVIQTFVSTPLDHHKRENLAQVYRAVTRDVLGKPEDLVMMTFHDSTPMHFFGSTDPVACVRVEALGGYGPSEPEKVTSIVTAAITKECGIVADRIFVLYFSPLHCGWNGTNF",
+      "length": 112,
+      "source_url": "https://files.rcsb.org/download/3B64.pdb",
+      "cluster_id": "cl_0063",
+      "split": "train"
+    },
+    {
+      "id": "3ZQY_A_2_126",
+      "pdb_id": "3ZQY",
+      "chain": "A",
+      "start": 2,
+      "end": 126,
+      "resolution": 1.03,
+      "sequence": "FAKPEDAVKYRQSAATLMASHFGRMTPVVKGQAPYDAAQIKANVEVLKTLSALPWAAFGPGTEGGDARPEIWSDAASFKQKQQAFQDNIVKLSAAADAGDLDKLRAAFGDVGASCKACHDAYRKK",
+      "length": 125,
+      "source_url": "https://files.rcsb.org/download/3ZQY.pdb",
+      "cluster_id": "cl_0003",
+      "split": "smoke"
+    },
+    {
+      "id": "4EIE_A_4_85",
+      "pdb_id": "4EIE",
+      "chain": "A",
+      "start": 4,
+      "end": 85,
+      "resolution": 1.03,
+      "sequence": "DQGAQIFEAHCAGCHLNGGNIVRRGKNLKKRAMAKNGYTSVEAIANLVTQGKGNMSAYGDKLSSEEIQAVSQYVLQQSQTDW",
+      "length": 82,
+      "source_url": "https://files.rcsb.org/download/4EIE.pdb",
+      "cluster_id": "cl_0010",
+      "split": "train"
+    },
+    {
+      "id": "4NDT_A_1_94",
+      "pdb_id": "4NDT",
+      "chain": "A",
+      "start": 1,
+      "end": 94,
+      "resolution": 1.03,
+      "sequence": "ACWKANSCPGSAFESKDRLRSFALLYCRYNYKPPYGQGAFGYASAVSTHGWETEAQCINTFEQIITSCHGQSNGGTLELNSGRLSLAFGNCEEL",
+      "length": 94,
+      "source_url": "https://files.rcsb.org/download/4NDT.pdb",
+      "cluster_id": "cl_0077",
+      "split": "train"
+    },
+    {
+      "id": "4TX0_A_13_140",
+      "pdb_id": "4TX0",
+      "chain": "A",
+      "start": 13,
+      "end": 140,
+      "resolution": 1.03,
+      "sequence": "GAPATVTEQGEDITSKKDRGVLKIVKRVGNGEETPMIGDKVYVHYKGKLSNGKKFDSSHDRNEPFVFSLGKGQVIKAWDIGVATMKKGEICHLLCKPEYAYGSAGSLPKIPSNATLFFEIELLDFKGE",
+      "length": 128,
+      "source_url": "https://files.rcsb.org/download/4TX0.pdb",
+      "cluster_id": "cl_0000",
+      "split": "train"
+    },
+    {
+      "id": "6BQA_A_22_123",
+      "pdb_id": "6BQA",
+      "chain": "A",
+      "start": 22,
+      "end": 123,
+      "resolution": 1.03,
+      "sequence": "STPIQQLLEHFLRQLQRKDPHGFFAFPVTDAIAPGYSMIIKHPMDFGTMKDKIVANEYKSVTEFKADFKLMCDNAMTYNRPDTVYYKLAKKILHAGFKMMSK",
+      "length": 102,
+      "source_url": "https://files.rcsb.org/download/6BQA.pdb",
+      "cluster_id": "cl_0001",
+      "split": "train"
+    },
+    {
+      "id": "6DCM_A_-4_80",
+      "pdb_id": "6DCM",
+      "chain": "A",
+      "start": -4,
+      "end": 80,
+      "resolution": 1.03,
+      "sequence": "EFSEECMHGSGENYDGKISKTMSGLECQAWDSQSPHAHGYIPSKFPNKNLKKNYCRNPDNDPQGPWCFTTDPNKRWEYCDIPRCA",
+      "length": 85,
+      "source_url": "https://files.rcsb.org/download/6DCM.pdb",
+      "cluster_id": "cl_0088",
+      "split": "train"
+    },
+    {
+      "id": "6EF7_A_398_521",
+      "pdb_id": "6EF7",
+      "chain": "A",
+      "start": 398,
+      "end": 521,
+      "resolution": 1.03,
+      "sequence": "SDTERPVVNVPSEITVYRGESFEYFATVTDNSNAFDLAKTVVRWLYSNQPGRGTEWLQYSVTQVGNQLKVRIFGNVPIDTTIGDYTRYVVATDAAGNVNATQTEMGNAAVDKTSVNGQFKLIIR",
+      "length": 124,
+      "source_url": "https://files.rcsb.org/download/6EF7.pdb",
+      "cluster_id": "cl_0089",
+      "split": "train"
+    },
+    {
+      "id": "6YF2_A_0_107",
+      "pdb_id": "6YF2",
+      "chain": "A",
+      "start": 0,
+      "end": 107,
+      "resolution": 1.03,
+      "sequence": "PGVQVETISPGDGRTFPKRGQTCVVHYTGMLEDGKKFDSSRDRNKPFKFMLGKQEVIRGWEEGVAQMSVGQRAKLTISPDYAYGATGHPGIIPPHATLVFDVELLKLE",
+      "length": 108,
+      "source_url": "https://files.rcsb.org/download/6YF2.pdb",
+      "cluster_id": "cl_0000",
+      "split": "train"
+    },
+    {
+      "id": "8AG2_A_2791_2911",
+      "pdb_id": "8AG2",
+      "chain": "A",
+      "start": 2791,
+      "end": 2911,
+      "resolution": 1.03,
+      "sequence": "STEDAMTVLTPLTEKDYEGLKRVLRSLQAHKMAWPFLEPVDPNDAPDYYGVIKEPMDLATMEERVQRRYYEKLTEFVADMTKIFDNCRYYNPSDSPFYQCAEVLESFFVQKLKGFKASRSH",
+      "length": 121,
+      "source_url": "https://files.rcsb.org/download/8AG2.pdb",
+      "cluster_id": "cl_0001",
+      "split": "train"
+    },
+    {
+      "id": "2YL3_A_2_126",
+      "pdb_id": "2YL3",
+      "chain": "A",
+      "start": 2,
+      "end": 126,
+      "resolution": 1.04,
+      "sequence": "FAKPEDAVKYRQSAGTLMASHFGRMTPVVKGQAPYDAAQIKANVEVLKTLSALPWAAFGPGTEGGDARPEIWSDAASFKQKQQAFQDNIVKLSAAADAGDLDKLRAAFGDVGASCKACHDAYRKK",
+      "length": 125,
+      "source_url": "https://files.rcsb.org/download/2YL3.pdb",
+      "cluster_id": "cl_0003",
+      "split": "smoke"
+    },
+    {
+      "id": "3OV5_A_51_134",
+      "pdb_id": "3OV5",
+      "chain": "A",
+      "start": 51,
+      "end": 134,
+      "resolution": 1.04,
+      "sequence": "TSYTYQATPMDGTLKTMLERWAADSNMQLSYNLPSDYTLIGPVSAISTTSVQQAATELSAVYAAQGVSVSVSANKLLVQPVPVS",
+      "length": 84,
+      "source_url": "https://files.rcsb.org/download/3OV5.pdb",
+      "cluster_id": "cl_0067",
+      "split": "train"
+    },
+    {
+      "id": "4AOH_A_0_121",
+      "pdb_id": "4AOH",
+      "chain": "A",
+      "start": 0,
+      "end": 121,
+      "resolution": 1.04,
+      "sequence": "AQDNSRYTHFLTQHYDAKPQGRDDRYCESIMRRRGLTSPCKDINTFIHGNKRSIKAICENKNGNPHRENLRISKSSFQVTTCKLHGGSPWPPCQYRATAGFRNVVVACENGLPVHLDQSIFR",
+      "length": 122,
+      "source_url": "https://files.rcsb.org/download/4AOH.pdb",
+      "cluster_id": "cl_0073",
+      "split": "train"
+    },
+    {
+      "id": "4EIF_A_4_85",
+      "pdb_id": "4EIF",
+      "chain": "A",
+      "start": 4,
+      "end": 85,
+      "resolution": 1.04,
+      "sequence": "DQGAQIFEAHCAGCHLNGGNIVRRGKNLKKRAMAKNGYTSVEAIANQVTQGKGNMSAYGDKLSSEEIQAVSQYVLQQSQTDW",
+      "length": 82,
+      "source_url": "https://files.rcsb.org/download/4EIF.pdb",
+      "cluster_id": "cl_0010",
+      "split": "train"
+    },
+    {
+      "id": "4MZB_A_6_111",
+      "pdb_id": "4MZB",
+      "chain": "A",
+      "start": 6,
+      "end": 111,
+      "resolution": 1.04,
+      "sequence": "EAVKKWVNKIIEENIIAVFAKTECPYCIKAISILKGYNLNSHMHVENIEKNPDMANIQAYLKELTGKSSVPRIFINKDVVGGCDDLVKENDEGKLKERLQKLGLVN",
+      "length": 106,
+      "source_url": "https://files.rcsb.org/download/4MZB.pdb",
+      "cluster_id": "cl_0030",
+      "split": "train"
+    },
+    {
+      "id": "5I40_A_22_123",
+      "pdb_id": "5I40",
+      "chain": "A",
+      "start": 22,
+      "end": 123,
+      "resolution": 1.04,
+      "sequence": "STPIQQLLEHFLRQLQRKDPHGFFAFPVTDAIAPGYSMIIKHPMDFGTMKDKIVANEYKSVTEFKADFKLMCDNAMTYNRPDTVYYKLAKKILHAGFKMMSK",
+      "length": 102,
+      "source_url": "https://files.rcsb.org/download/5I40.pdb",
+      "cluster_id": "cl_0001",
+      "split": "train"
+    },
+    {
+      "id": "6ENP_A_0_127",
+      "pdb_id": "6ENP",
+      "chain": "A",
+      "start": 0,
+      "end": 127,
+      "resolution": 1.04,
+      "sequence": "MWPKRLTKAHWFEIQHIQPSPLQCNRAMSGINNYTQHCKHQNTFLHDSFQNVAAVCDLLSIVCKNRRHNCHQSSKPVNMTDCRLTSGKYPQCRYSAAAQYKFFIVACDPPQKSDPPYKLVPVHLDSIL",
+      "length": 128,
+      "source_url": "https://files.rcsb.org/download/6ENP.pdb",
+      "cluster_id": "cl_0005",
+      "split": "validation"
+    },
+    {
+      "id": "6HR0_A_1_90",
+      "pdb_id": "6HR0",
+      "chain": "A",
+      "start": 1,
+      "end": 90,
+      "resolution": 1.04,
+      "sequence": "EDQKLSDFHADMGGCESCHADGSPSADGAYEFEQCQSCHGSLAEMDAVHKPHDGALMCADCHAPHDMNVGQKPTCDSCHDDGRTSDSVLK",
+      "length": 90,
+      "source_url": "https://files.rcsb.org/download/6HR0.pdb",
+      "cluster_id": "cl_0013",
+      "split": "validation"
+    },
+    {
+      "id": "6KGI_B_109_194",
+      "pdb_id": "6KGI",
+      "chain": "B",
+      "start": 109,
+      "end": 194,
+      "resolution": 1.04,
+      "sequence": "RLGSGDVHKHTGRNCGRKFKIGEPLYRCHECGCDDTCVLCIHCFNPKDHVNHHVCTDICTEFTSGICDCGDEEAWNSPLHCKAEEQ",
+      "length": 86,
+      "source_url": "https://files.rcsb.org/download/6KGI.pdb",
+      "cluster_id": "cl_0035",
+      "split": "train"
+    },
+    {
+      "id": "6MM2_A_1_99",
+      "pdb_id": "6MM2",
+      "chain": "A",
+      "start": 1,
+      "end": 99,
+      "resolution": 1.04,
+      "sequence": "SSQQVWKLVIITEEILLKKVSKIIKEAGASGYTVLAAAGEGSRNVRSTGEPSVSHAYSNIKFEVLTASRELADQIQDKVVAKYFDDYSCITYISTVEAL",
+      "length": 99,
+      "source_url": "https://files.rcsb.org/download/6MM2.pdb",
+      "cluster_id": "cl_0093",
+      "split": "train"
+    },
+    {
+      "id": "6N9H_A_1_75",
+      "pdb_id": "6N9H",
+      "chain": "A",
+      "start": 1,
+      "end": 75,
+      "resolution": 1.04,
+      "sequence": "DAQDKLKYLVKQLERALRELKKSLDELERSLEELEKNPSEDALVENNRLNVENNKIIVEVLRIILELAKASAKLA",
+      "length": 75,
+      "source_url": "https://files.rcsb.org/download/6N9H.pdb",
+      "cluster_id": "cl_0017",
+      "split": "train"
+    },
+    {
+      "id": "8DZU_A_2_95",
+      "pdb_id": "8DZU",
+      "chain": "A",
+      "start": 2,
+      "end": 95,
+      "resolution": 1.04,
+      "sequence": "EHVAFGSEDIENTLAKMDDGQLDGLAFGAIQLDGDGNILQYNAAEGDITGRDPKQVIGKNFFKDVAPCTDSPEFYGKFKEGVASGNLNTMFEYT",
+      "length": 94,
+      "source_url": "https://files.rcsb.org/download/8DZU.pdb",
+      "cluster_id": "cl_0002",
+      "split": "train"
+    },
+    {
+      "id": "1KF3_A_1_124",
+      "pdb_id": "1KF3",
+      "chain": "A",
+      "start": 1,
+      "end": 124,
+      "resolution": 1.05,
+      "sequence": "KETAAAKFERQHMDSSTSAASSSNYCNQMMKSRNLTKDRCKPVNTFVHESLADVQAVCSQKNVACKNGQTNCYQSYSTMSITDCRETGSSKYPNCAYKTTQANKHIIVACEGNPYVPVHFDASV",
+      "length": 124,
+      "source_url": "https://files.rcsb.org/download/1KF3.pdb",
+      "cluster_id": "cl_0005",
+      "split": "validation"
+    },
+    {
+      "id": "1LWB_A_1_122",
+      "pdb_id": "1LWB",
+      "chain": "A",
+      "start": 1,
+      "end": 122,
+      "resolution": 1.05,
+      "sequence": "APADKPQVLASFTQTSASSQNAWLAANRNQSAWAAYEFDWSTDLCTQAPDNPFGFPFNTACARHDFGYRNYKAAGSFDANKSRIDSAFYEDMKRVCTGYTGEKNTACNSTAWTYYQAVKIFG",
+      "length": 122,
+      "source_url": "https://files.rcsb.org/download/1LWB.pdb",
+      "cluster_id": "cl_0044",
+      "split": "validation"
+    },
+    {
+      "id": "1M9Z_A_26_130",
+      "pdb_id": "1M9Z",
+      "chain": "A",
+      "start": 26,
+      "end": 130,
+      "resolution": 1.05,
+      "sequence": "ALCKFCDVRFSTCDNQKSCMSNCSITSICEKPQEVCVAVWRKNDENITLETVCHDPKLPYHDFILEDAASPTCIMKEKKKPGETFFMCSCSSDECNDNIIFSEEY",
+      "length": 105,
+      "source_url": "https://files.rcsb.org/download/1M9Z.pdb",
+      "cluster_id": "cl_0045",
+      "split": "train"
+    },
+    {
+      "id": "1SF3_A_1_105",
+      "pdb_id": "1SF3",
+      "chain": "A",
+      "start": 1,
+      "end": 105,
+      "resolution": 1.05,
+      "sequence": "DKATIPSESPFAAAEVADGAIVVDIAKMKYETPELHVKVGDTVTWINREAMPHNVHFVAGVLGEAALKGPMMKKEQAYSLTFTEAGTYDYHCTAHPFMRGKVVVE",
+      "length": 105,
+      "source_url": "https://files.rcsb.org/download/1SF3.pdb",
+      "cluster_id": "cl_0006",
+      "split": "smoke"
+    },
+    {
+      "id": "2E3W_A_1_124",
+      "pdb_id": "2E3W",
+      "chain": "A",
+      "start": 1,
+      "end": 124,
+      "resolution": 1.05,
+      "sequence": "KETAAAKFERQHMDSSTSAASSSNYCNQMMKSRNLTKDRCKPVNTFVHESLADVQAVCSQKNVACKNGQTNCYQSYSTMSITDCRETGSSKYPNCAYKTTQANKHIIVACEGNPYVPVHFDASV",
+      "length": 124,
+      "source_url": "https://files.rcsb.org/download/2E3W.pdb",
+      "cluster_id": "cl_0005",
+      "split": "validation"
+    },
+    {
+      "id": "2QJ7_A_3_125",
+      "pdb_id": "2QJ7",
+      "chain": "A",
+      "start": 3,
+      "end": 125,
+      "resolution": 1.05,
+      "sequence": "HVAFGSEDIENTLAKMDDGQLDGLAFGAIQLDGDGNILQYNAAEGDITGRDPKQVIGKNFFKDVAPCTDSPEFYGKFKEGVASGNLNTMFEYTFDYQMTPTKVKVHMKKALSGDSYWVFVKRV",
+      "length": 123,
+      "source_url": "https://files.rcsb.org/download/2QJ7.pdb",
+      "cluster_id": "cl_0002",
+      "split": "train"
+    },
+    {
+      "id": "2YLG_A_2_126",
+      "pdb_id": "2YLG",
+      "chain": "A",
+      "start": 2,
+      "end": 126,
+      "resolution": 1.05,
+      "sequence": "FAKPEDAVKYRQSAATLMASHFGRMTPVVKGQAPYDAAQIKANVEVLKTLSALPWAAFGPGTEGGDARPEIWSDAASFKQKQQAFQDNIVKLSAAADAGDLDKLRAAFGDVGASCKACHDAYRKK",
+      "length": 125,
+      "source_url": "https://files.rcsb.org/download/2YLG.pdb",
+      "cluster_id": "cl_0003",
+      "split": "smoke"
+    },
+    {
+      "id": "3EUN_A_1_81",
+      "pdb_id": "3EUN",
+      "chain": "A",
+      "start": 1,
+      "end": 81,
+      "resolution": 1.05,
+      "sequence": "ALMITDECINCDVCEPECPNGAISQGDETYVIEPSLCTECVGHYETSQCVEVCPVDAIIKDPSHEETEDELRAKYERITGE",
+      "length": 81,
+      "source_url": "https://files.rcsb.org/download/3EUN.pdb",
+      "cluster_id": "cl_0064",
+      "split": "train"
+    },
+    {
+      "id": "3EY6_A_33_150",
+      "pdb_id": "3EY6",
+      "chain": "A",
+      "start": 33,
+      "end": 150,
+      "resolution": 1.05,
+      "sequence": "MREWLDILGNGLLRKKTLVPGPPGSSRPVKGQVVTVHLQTSLENGTRVQEEPELVFTLGDCDVIQALDLSVPLMDVGETAMVTADSKYCYGPQGRSPYIPPHAALCLEVTLKTAVDGP",
+      "length": 118,
+      "source_url": "https://files.rcsb.org/download/3EY6.pdb",
+      "cluster_id": "cl_0000",
+      "split": "train"
+    },
+    {
+      "id": "3FS9_A_1_125",
+      "pdb_id": "3FS9",
+      "chain": "A",
+      "start": 1,
+      "end": 125,
+      "resolution": 1.05,
+      "sequence": "AECSVDIQGNDQMQFNTNAITVDKSCKQFTVNLSHPGNLPKNVMGHNWVLSTAADMQGVVTDGMASGLDKDYLKPDDSRVIAHTKLIGSGEKDSVTFDVSKLKEGEQYMFFCAAHAAMKGTLTLK",
+      "length": 125,
+      "source_url": "https://files.rcsb.org/download/3FS9.pdb",
+      "cluster_id": "cl_0025",
+      "split": "train"
+    },
+    {
+      "id": "3ZTZ_A_2_125",
+      "pdb_id": "3ZTZ",
+      "chain": "A",
+      "start": 2,
+      "end": 125,
+      "resolution": 1.05,
+      "sequence": "FAKPEDAVKYRQSAGTLMASHFGRMTPVVKGQAPYDAAQIKANVEVLKTLSALPWAAFGPGTEGGDARPEIWSDAASFKQKQQAFQDNIVKLSAAADAGDLDKLRAAFGDVGASCKACHDAYRK",
+      "length": 124,
+      "source_url": "https://files.rcsb.org/download/3ZTZ.pdb",
+      "cluster_id": "cl_0003",
+      "split": "smoke"
+    },
+    {
+      "id": "4AFF_A_47_116",
+      "pdb_id": "4AFF",
+      "chain": "A",
+      "start": 47,
+      "end": 116,
+      "resolution": 1.05,
+      "sequence": "RGSEYTVEFLQKLKLEIVVEDAQVDTVIDKIVAAARTGENGDGKIFVSPVDQTIRIRTGEKNADAISAWS",
+      "length": 70,
+      "source_url": "https://files.rcsb.org/download/4AFF.pdb",
+      "cluster_id": "cl_0072",
+      "split": "train"
+    },
+    {
+      "id": "4DPA_X_1_99",
+      "pdb_id": "4DPA",
+      "chain": "X",
+      "start": 1,
+      "end": 99,
+      "resolution": 1.05,
+      "sequence": "IDVLLGADDGSLAFVPSEFSISPGEKIVFKNNAGFPHNIVFDEDSIPSGVDASKISMSEEDLLNAKGETFEVALSNKGEYSFYCSPHQGAGMVGKVTVN",
+      "length": 99,
+      "source_url": "https://files.rcsb.org/download/4DPA.pdb",
+      "cluster_id": "cl_0015",
+      "split": "train"
+    },
+    {
+      "id": "4JFI_A_13_139",
+      "pdb_id": "4JFI",
+      "chain": "A",
+      "start": 13,
+      "end": 139,
+      "resolution": 1.05,
+      "sequence": "GAPATVTEQGEDITSKKDRGVLKIVKRVGNGEETPMIGDKVYVHYKGKLSNGKKFDSSHDRNEPFVFSLGKGQVIKAWDIGVATMKKGEICHLLCKPEYAYGSAGSLPKIPSNATLFFEIELLDFKG",
+      "length": 127,
+      "source_url": "https://files.rcsb.org/download/4JFI.pdb",
+      "cluster_id": "cl_0000",
+      "split": "train"
+    },
+    {
+      "id": "4N6X_A_9_99",
+      "pdb_id": "4N6X",
+      "chain": "A",
+      "start": 9,
+      "end": 99,
+      "resolution": 1.05,
+      "sequence": "GMLPRLCCLEKGPNGYGFHLHGEKGKLGQYIRLVEPGSPAEKAGLLAGDRLVEVNGENVEKETHQQVVSRIRAALNAVRLLVVDPETSTTL",
+      "length": 91,
+      "source_url": "https://files.rcsb.org/download/4N6X.pdb",
+      "cluster_id": "cl_0011",
+      "split": "smoke"
+    },
+    {
+      "id": "5B8D_A_1109_1207",
+      "pdb_id": "5B8D",
+      "chain": "A",
+      "start": 1109,
+      "end": 1207,
+      "resolution": 1.05,
+      "sequence": "PLPWCPHLVAVCPIPAAGLDVTQPCGDCGTIQENWVCLSCYQVYCGRYINGHMLQHHGNSGHPLVLSYIDLSAWCYYCQAYVHHQALLDVKNIAHQNKF",
+      "length": 99,
+      "source_url": "https://files.rcsb.org/download/5B8D.pdb",
+      "cluster_id": "cl_0079",
+      "split": "train"
+    },
+    {
+      "id": "5BT3_A_1048_1161",
+      "pdb_id": "5BT3",
+      "chain": "A",
+      "start": 1048,
+      "end": 1161,
+      "resolution": 1.05,
+      "sequence": "IFKPEELRQALMPTLEALYRQDPESLPFRQPVDPQLLGIPDYFDIVKSPMDLSTIKRKLDTGQYQEPWQYVDDIWLMFNNAWLYNRKTSRVYKYCSKLSEVFEQEIDPVMQSLG",
+      "length": 114,
+      "source_url": "https://files.rcsb.org/download/5BT3.pdb",
+      "cluster_id": "cl_0001",
+      "split": "train"
+    },
+    {
+      "id": "5EI4_A_42_168",
+      "pdb_id": "5EI4",
+      "chain": "A",
+      "start": 42,
+      "end": 168,
+      "resolution": 1.05,
+      "sequence": "SMNPPPPETSNPNKPKRQTNQLQYLLRVVLKTLWKHQFAWPFQQPVDAVKLNLPDYYKIIKTPMDMGTIKKRLENNYYWNAQECIQDFNTMFTNCYIYNKPGDDIVLMAEALEKLFLQKINELPTEE",
+      "length": 127,
+      "source_url": "https://files.rcsb.org/download/5EI4.pdb",
+      "cluster_id": "cl_0001",
+      "split": "train"
+    },
+    {
+      "id": "5FAF_A_148_260",
+      "pdb_id": "5FAF",
+      "chain": "A",
+      "start": 148,
+      "end": 260,
+      "resolution": 1.05,
+      "sequence": "GSHHVVPNEVVVQRLFQVKGRRVVRATEVPVSWESFKNGDCFILDLGNNIHQWCGSNSNRYERLKATQVSKGIRDNERSGRARVHVSEEGTEPEAMLQVLGPKPALPAGTEDT",
+      "length": 113,
+      "source_url": "https://files.rcsb.org/download/5FAF.pdb",
+      "cluster_id": "cl_0080",
+      "split": "smoke"
+    },
+    {
+      "id": "5J0D_A_1081_1197",
+      "pdb_id": "5J0D",
+      "chain": "A",
+      "start": 1081,
+      "end": 1197,
+      "resolution": 1.05,
+      "sequence": "RKKIFKPEELRQALMPTLEALYRQDPESLPFRQPVDPQLLGIPDYFDIVKNPMDLSTIKRKLDTGQYQEPWQYVDDVWLMFNNAWLYNRKTSRVYKFCSKLAEVFEQEIDPVMQSLG",
+      "length": 117,
+      "source_url": "https://files.rcsb.org/download/5J0D.pdb",
+      "cluster_id": "cl_0001",
+      "split": "train"
+    },
+    {
+      "id": "5NYK_A_5_122",
+      "pdb_id": "5NYK",
+      "chain": "A",
+      "start": 5,
+      "end": 122,
+      "resolution": 1.05,
+      "sequence": "PTSVEMEPIDDSHHLDKILLQARELSQPIIIDWMASWCRKCIYLKPKLEKLAAEYDTKIKFYCADVNKVPQALVKRGNISKMPTIQLWKDGEMKAEVIGGHKAWLVIEEVREMIQKFV",
+      "length": 118,
+      "source_url": "https://files.rcsb.org/download/5NYK.pdb",
+      "cluster_id": "cl_0085",
+      "split": "train"
+    },
+    {
+      "id": "5R4O_A_2793_2911",
+      "pdb_id": "5R4O",
+      "chain": "A",
+      "start": 2793,
+      "end": 2911,
+      "resolution": 1.05,
+      "sequence": "EDAMTVLTPLTEKDYEGLKRVLRSLQAHKMAWPFLEPVDPNDAPDYYGVIKEPMDLATMEERVQRRYYEKLTEFVADMTKIFDNCRYYNPSDSPFYQCAEVLESFFVQKLKGFKASRSH",
+      "length": 119,
+      "source_url": "https://files.rcsb.org/download/5R4O.pdb",
+      "cluster_id": "cl_0001",
+      "split": "train"
+    },
+    {
+      "id": "6DBC_A_341_455",
+      "pdb_id": "6DBC",
+      "chain": "A",
+      "start": 341,
+      "end": 455,
+      "resolution": 1.05,
+      "sequence": "GSHMQDPEQLKHCNGILKELLSKKHAAYAWPFYKPVDASALGLHDYHDIIKHPMDLSTVKRKMENRDYRDAQEFAADVRLMFSNCYKYNPPDHDVVAMARKLQDVFEFRYAKMPD",
+      "length": 115,
+      "source_url": "https://files.rcsb.org/download/6DBC.pdb",
+      "cluster_id": "cl_0001",
+      "split": "train"
+    },
+    {
+      "id": "6DDJ_A_341_455",
+      "pdb_id": "6DDJ",
+      "chain": "A",
+      "start": 341,
+      "end": 455,
+      "resolution": 1.05,
+      "sequence": "GSHMQDPEQLKHCNGILKELLSKKHAAYAWPFYKPVDASALGLHDYHDIIKHPMDLSTVKRKMENRDYRDAQEFAADVRLMFSNCYKYNPPDHDVVAMARKLQDVFEFRYAKMPD",
+      "length": 115,
+      "source_url": "https://files.rcsb.org/download/6DDJ.pdb",
+      "cluster_id": "cl_0001",
+      "split": "train"
+    },
+    {
+      "id": "6FJ7_A_-1_78",
+      "pdb_id": "6FJ7",
+      "chain": "A",
+      "start": -1,
+      "end": 78,
+      "resolution": 1.05,
+      "sequence": "GHMKIKIVPAVGGGSPLELEVAPNATVGAVRTKVCAMKKLPPDTTRLTYKGRALKDTETLESLGVADGDKFVLITRTVGG",
+      "length": 80,
+      "source_url": "https://files.rcsb.org/download/6FJ7.pdb",
+      "cluster_id": "cl_0036",
+      "split": "smoke"
+    },
+    {
+      "id": "6QJK_A_306_402",
+      "pdb_id": "6QJK",
+      "chain": "A",
+      "start": 306,
+      "end": 402,
+      "resolution": 1.05,
+      "sequence": "DIPREPRRIVIHRGSTGLGFNIVGGEGGEGIFISFILAGGPADLSGELRKGDQILSVNGVDLRNASHEQAAIALKNAGQTVTIIAQYKPEEYSRFEA",
+      "length": 97,
+      "source_url": "https://files.rcsb.org/download/6QJK.pdb",
+      "cluster_id": "cl_0038",
+      "split": "train"
+    },
+    {
+      "id": "6SID_A_4_86",
+      "pdb_id": "6SID",
+      "chain": "A",
+      "start": 4,
+      "end": 86,
+      "resolution": 1.05,
+      "sequence": "GKPAYQIYMEFFQNKQDDHDPIDTFVIQKRALLAQLPSGRHDEETELDLLFGLLNIKYRKHISRHSVHTFKDLLEQGRIIEHN",
+      "length": 83,
+      "source_url": "https://files.rcsb.org/download/6SID.pdb",
+      "cluster_id": "cl_0096",
+      "split": "smoke"
+    },
+    {
+      "id": "6YQN_A_42_166",
+      "pdb_id": "6YQN",
+      "chain": "A",
+      "start": 42,
+      "end": 166,
+      "resolution": 1.05,
+      "sequence": "SMNPPPPETSNPNKPKRQTNQLQYLLRVVLKTLWKHQFAWPFQQPVDAVKLNLPDYYKIIKTPMDMGTIKKRLENNYYWNAQECIQDFNTMFTNCYIYNKPGDDIVLMAEALEKLFLQKINELPT",
+      "length": 125,
+      "source_url": "https://files.rcsb.org/download/6YQN.pdb",
+      "cluster_id": "cl_0001",
+      "split": "train"
+    },
+    {
+      "id": "7ET5_A_69_167",
+      "pdb_id": "7ET5",
+      "chain": "A",
+      "start": 69,
+      "end": 167,
+      "resolution": 1.05,
+      "sequence": "SSKYKGVVPQPNGRWGAQIYEKHQRVWLGTFNEEEEAASSYDIAVRRFRGRDAVTNFKSQVDGNDAESAFLDAHSKAEIVDMLRKHTYADEFEQSRRKF",
+      "length": 99,
+      "source_url": "https://files.rcsb.org/download/7ET5.pdb",
+      "cluster_id": "cl_0099",
+      "split": "train"
+    },
+    {
+      "id": "7RN2_A_42_168",
+      "pdb_id": "7RN2",
+      "chain": "A",
+      "start": 42,
+      "end": 168,
+      "resolution": 1.05,
+      "sequence": "SMNPPPPETSNPNKPKRQTNQLQYLLRVVLKTLWKHQFAWPFQQPVDAVKLNLPDYYKIIKTPMDMGTIKKRLENNYYWNAQECIQDFNTMFTNCYIYNKPGDDIVLMAEALEKLFLQKINELPTEE",
+      "length": 127,
+      "source_url": "https://files.rcsb.org/download/7RN2.pdb",
+      "cluster_id": "cl_0001",
+      "split": "train"
+    },
+    {
+      "id": "8OMW_A_3_109",
+      "pdb_id": "8OMW",
+      "chain": "A",
+      "start": 3,
+      "end": 109,
+      "resolution": 1.05,
+      "sequence": "SLPGPPGKPKVLARTKGSMLVSWTPPLDNGGSPITGYWLEKREEGSPYWSRVSRAPITKVGLKGVEFNVPRLLEGVKYQFRAMAINAAGIGPPSEPSDPEVAGDPIF",
+      "length": 107,
+      "source_url": "https://files.rcsb.org/download/8OMW.pdb",
+      "cluster_id": "cl_0104",
+      "split": "train"
+    }
+  ]
+}

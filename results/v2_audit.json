@@ -1,0 +1,388 @@
+{
+  "status": "passed",
+  "check_count": 60,
+  "failure_count": 0,
+  "computed": {
+    "v2_dev_emissions_g": 0.324897076969837,
+    "cumulative_dev_emissions_g": 0.4622033359852486,
+    "primary_break_even_inferences": 3776.7779234837235,
+    "primary_carbon_roi_1m_percent": 26377.59598948285,
+    "fresh_break_even_inferences": 3237.642544258325,
+    "fresh_carbon_roi_1m_percent": 30786.670975256744
+  },
+  "checks": [
+    {
+      "name": "pre_holdout_carbon_sum",
+      "passed": true,
+      "details": {
+        "actual": 0.23583337021771877,
+        "expected": 0.23583337021771875
+      }
+    },
+    {
+      "name": "holdout_preparation_carbon_sum",
+      "passed": true,
+      "details": {
+        "actual": 0.05847479564841186,
+        "expected": 0.05847479564841186
+      }
+    },
+    {
+      "name": "final_evaluation_carbon_sum",
+      "passed": true,
+      "details": {
+        "actual": 0.028747098696216902,
+        "expected": 0.028747098696216902
+      }
+    },
+    {
+      "name": "example_carbon_sum",
+      "passed": true,
+      "details": {
+        "actual": 0.0011756417709156111,
+        "expected": 0.0011756417709156111
+      }
+    },
+    {
+      "name": "report_carbon_sum",
+      "passed": true,
+      "details": {
+        "actual": 0.0006661706365738622,
+        "expected": 0.0006661706365738622
+      }
+    },
+    {
+      "name": "v2_dev_carbon_sum",
+      "passed": true,
+      "details": {
+        "actual": 0.324897076969837,
+        "expected": 0.324897076969837
+      }
+    },
+    {
+      "name": "cumulative_dev_carbon_sum",
+      "passed": true,
+      "details": {
+        "actual": 0.4622033359852486,
+        "expected": 0.4622033359852486
+      }
+    },
+    {
+      "name": "final_selection_dev_carbon",
+      "passed": true,
+      "details": {
+        "actual": 0.4622033359852486,
+        "expected": 0.4622033359852486
+      }
+    },
+    {
+      "name": "frozen_v1_carbon_reference",
+      "passed": true,
+      "details": {
+        "actual": 0.1373062590154116,
+        "expected": 0.1373062590154116
+      }
+    },
+    {
+      "name": "carbon_nonnegative_finite_initialization",
+      "passed": true,
+      "details": 0.003799989362570047
+    },
+    {
+      "name": "carbon_nonnegative_finite_iterations",
+      "passed": true,
+      "details": 0.2320333808551487
+    },
+    {
+      "name": "carbon_nonnegative_finite_preparation",
+      "passed": true,
+      "details": 0.05847479564841186
+    },
+    {
+      "name": "carbon_nonnegative_finite_evaluation",
+      "passed": true,
+      "details": 0.028747098696216902
+    },
+    {
+      "name": "carbon_nonnegative_finite_example",
+      "passed": true,
+      "details": 0.0011756417709156111
+    },
+    {
+      "name": "carbon_nonnegative_finite_report",
+      "passed": true,
+      "details": 0.0006661706365738622
+    },
+    {
+      "name": "carbon_nonnegative_finite_V2 total",
+      "passed": true,
+      "details": 0.324897076969837
+    },
+    {
+      "name": "carbon_nonnegative_finite_cumulative total",
+      "passed": true,
+      "details": 0.4622033359852486
+    },
+    {
+      "name": "primary_delta_e_inf",
+      "passed": true,
+      "details": {
+        "actual": 0.12238033195208613,
+        "expected": 0.12238033195208613
+      }
+    },
+    {
+      "name": "primary_break_even",
+      "passed": true,
+      "details": {
+        "actual": 3776.7779234837235,
+        "expected": 3776.7779234837235
+      }
+    },
+    {
+      "name": "primary_carbon_roi_1m",
+      "passed": true,
+      "details": {
+        "actual": 26377.59598948285,
+        "expected": 26377.59598948285
+      }
+    },
+    {
+      "name": "fresh_delta_e_inf",
+      "passed": true,
+      "details": {
+        "actual": 0.1427592236224242,
+        "expected": 0.1427592236224242
+      }
+    },
+    {
+      "name": "fresh_break_even",
+      "passed": true,
+      "details": {
+        "actual": 3237.642544258325,
+        "expected": 3237.642544258325
+      }
+    },
+    {
+      "name": "fresh_carbon_roi_1m",
+      "passed": true,
+      "details": {
+        "actual": 30786.670975256744,
+        "expected": 30786.670975256744
+      }
+    },
+    {
+      "name": "primary_criterion_recomputed",
+      "passed": true,
+      "details": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "name": "extended_criterion_recomputed",
+      "passed": true,
+      "details": [
+        true,
+        true
+      ]
+    },
+    {
+      "name": "all_seven_metrics_exceed_fresh_650M",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "throughput_speedup",
+      "passed": true,
+      "details": {
+        "actual": 6.157319262705006,
+        "expected": 6.157319262705006
+      }
+    },
+    {
+      "name": "lock_hash_eval_v2.py",
+      "passed": true,
+      "details": {
+        "actual": "dd3d98e2c775b381da2bcbba45cdc11fc55ffdfa93af954199cd2ded54a4a00f",
+        "expected": "dd3d98e2c775b381da2bcbba45cdc11fc55ffdfa93af954199cd2ded54a4a00f"
+      }
+    },
+    {
+      "name": "lock_hash_model_v2.py",
+      "passed": true,
+      "details": {
+        "actual": "9ce135f270e20e507173d4419aee8144d489bb0f1f9ed1235999ac72388a9341",
+        "expected": "9ce135f270e20e507173d4419aee8144d489bb0f1f9ed1235999ac72388a9341"
+      }
+    },
+    {
+      "name": "lock_hash_train_v2.py",
+      "passed": true,
+      "details": {
+        "actual": "cca592b59104534eb1e7b9112c5fb63d8afbafc2ee9bc0fb40980662ece5bdfb",
+        "expected": "cca592b59104534eb1e7b9112c5fb63d8afbafc2ee9bc0fb40980662ece5bdfb"
+      }
+    },
+    {
+      "name": "lock_hash_eval.py",
+      "passed": true,
+      "details": {
+        "actual": "e746f222574dd0ac371a11820120408f44ce7deeee65c9704d6362736e5bd77c",
+        "expected": "e746f222574dd0ac371a11820120408f44ce7deeee65c9704d6362736e5bd77c"
+      }
+    },
+    {
+      "name": "lock_hash_esm_utils.py",
+      "passed": true,
+      "details": {
+        "actual": "1692d5fb623555952cbeced240a6b10b2961e0ff943704620bbdd14895151829",
+        "expected": "1692d5fb623555952cbeced240a6b10b2961e0ff943704620bbdd14895151829"
+      }
+    },
+    {
+      "name": "lock_hash_data/dataset.py",
+      "passed": true,
+      "details": {
+        "actual": "dcdcdfec5eeee0ff027ee0fb2cdf7207adb66d18b106aa570c4a8a2ae303073b",
+        "expected": "dcdcdfec5eeee0ff027ee0fb2cdf7207adb66d18b106aa570c4a8a2ae303073b"
+      }
+    },
+    {
+      "name": "eval_py_separate_lock",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "model_hash_v1_heavy_650M",
+      "passed": true,
+      "details": "aa651d95cd026cc1865cb607ee6339b68b4a3d5356c11c8bd9d08421aa81ba37"
+    },
+    {
+      "name": "model_hash_v1_best_8M",
+      "passed": true,
+      "details": "76913dee15c292706e1fbc37950ecb9049dca30054986cdd0d9cac1458a10022"
+    },
+    {
+      "name": "model_hash_v2_pairCNN_150M",
+      "passed": true,
+      "details": "e5d47d02c40cae220ee9b5596fa11e274dd9052b64083cbdcfc3533153b6bb3f"
+    },
+    {
+      "name": "selected_model_hash",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "selected_model_byte_identical_to_iter0",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "no_post_holdout_model_changes_flag",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_proteins_npz_hash",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_proteins_json_hash",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_splits_hash",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_96_unique_proteins",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_split_ids_match",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "holdout_identities_strictly_below_threshold",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "evaluation_dataset_v1_heavy_650M",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "evaluation_benchmark_12x3_v1_heavy_650M",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "evaluation_dataset_v1_best_8M",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "evaluation_benchmark_12x3_v1_best_8M",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "evaluation_dataset_v2_pairCNN_150M",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "evaluation_benchmark_12x3_v2_pairCNN_150M",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "report_script_hash",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "example_hash",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "performance_png_hash",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "performance_svg_hash",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "performance_deterministic",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "contact_map_png_hash",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "contact_map_svg_hash",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "contact_map_deterministic",
+      "passed": true,
+      "details": null
+    }
+  ]
+}

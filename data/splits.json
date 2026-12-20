@@ -1,0 +1,1388 @@
+{
+  "method": "edlib global alignment identity >= 0.30, connected components kept in one split",
+  "identity_threshold": 0.3,
+  "cross_split_max_identity": 0.2989690721649485,
+  "targets": {
+    "train": 168,
+    "validation": 24,
+    "smoke": 48
+  },
+  "counts": {
+    "train": 168,
+    "validation": 24,
+    "smoke": 48
+  },
+  "clusters": [
+    {
+      "cluster_id": "cl_0000",
+      "split": "train",
+      "size": 19,
+      "members": [
+        "2PPN_A_1_107",
+        "2PPP_A_1_107",
+        "3EY6_A_33_150",
+        "3O5P_A_13_140",
+        "3O5Q_A_13_140",
+        "4DRQ_A_13_140",
+        "4JFI_A_13_139",
+        "4JFM_A_13_140",
+        "4TX0_A_13_140",
+        "5OBK_A_13_140",
+        "6TX6_A_13_140",
+        "6YF2_A_0_107",
+        "6YF3_A_0_107",
+        "7AOT_A_13_139",
+        "7APW_A_13_140",
+        "8CHN_A_3_130",
+        "8CHP_A_3_130",
+        "8CHQ_A_3_129",
+        "8R5K_A_13_140"
+      ],
+      "mean_length": 123.0
+    },
+    {
+      "cluster_id": "cl_0001",
+      "split": "train",
+      "size": 18,
+      "members": [
+        "4QB3_A_42_168",
+        "4ZC9_A_42_168",
+        "5BT3_A_1048_1161",
+        "5EI4_A_42_168",
+        "5I40_A_22_123",
+        "5IBN_A_345_455",
+        "5IG6_A_341_455",
+        "5J0D_A_1081_1197",
+        "5R4O_A_2793_2911",
+        "6BQA_A_22_123",
+        "6DBC_A_341_455",
+        "6DDJ_A_341_455",
+        "6FO5_A_42_168",
+        "6I7Y_A_43_168",
+        "6YQN_A_42_166",
+        "7QYO_A_1794_1899",
+        "7RN2_A_42_168",
+        "8AG2_A_2791_2911"
+      ],
+      "mean_length": 117.94444444444444
+    },
+    {
+      "cluster_id": "cl_0002",
+      "split": "train",
+      "size": 15,
+      "members": [
+        "1NWZ_A_1_125",
+        "1OT6_A_1_125",
+        "1OT9_A_1_125",
+        "2QJ7_A_3_125",
+        "3PYP_A_1_125",
+        "6UMY_A_1_95",
+        "6UMZ_A_-1_125",
+        "6UN0_A_0_95",
+        "6UN2_A_1_68",
+        "7SJJ_A_1_95",
+        "7SPX_A_29_125",
+        "8DZU_A_2_95",
+        "8DZY_A_1_95",
+        "8E09_A_2_95",
+        "8E1K_A_2_95"
+      ],
+      "mean_length": 105.2
+    },
+    {
+      "cluster_id": "cl_0003",
+      "split": "smoke",
+      "size": 11,
+      "members": [
+        "2YKZ_A_2_126",
+        "2YL0_A_2_127",
+        "2YL1_A_2_126",
+        "2YL3_A_2_126",
+        "2YL7_A_2_126",
+        "2YLG_A_2_126",
+        "3ZQV_A_2_126",
+        "3ZQY_A_2_126",
+        "3ZTM_A_2_126",
+        "3ZTZ_A_2_125",
+        "5NC0_A_2_125"
+      ],
+      "mean_length": 124.9090909090909
+    },
+    {
+      "cluster_id": "cl_0004",
+      "split": "train",
+      "size": 11,
+      "members": [
+        "1B0Y_A_1_85",
+        "1IUA_A_1_83",
+        "2FLA_A_1_83",
+        "3A38_A_1_83",
+        "3A39_A_1_83",
+        "3H31_A_1_74",
+        "5D8V_A_1_83",
+        "5WQQ_A_1_83",
+        "5WQR_A_1_83",
+        "6AIQ_A_1_83",
+        "6AIR_A_1_83"
+      ],
+      "mean_length": 82.36363636363636
+    },
+    {
+      "cluster_id": "cl_0005",
+      "split": "validation",
+      "size": 9,
+      "members": [
+        "1KF3_A_1_124",
+        "2E3W_A_1_124",
+        "6ENP_A_0_127",
+        "6ETK_A_1_124",
+        "6ETL_A_1_124",
+        "6ETM_A_1_124",
+        "6ETN_A_1_124",
+        "6ETO_A_1_124",
+        "6ETP_A_1_124"
+      ],
+      "mean_length": 124.44444444444444
+    },
+    {
+      "cluster_id": "cl_0006",
+      "split": "smoke",
+      "size": 8,
+      "members": [
+        "1SF3_A_1_105",
+        "2GBA_A_1_105",
+        "2IDQ_A_1_105",
+        "2IDS_A_1_105",
+        "2OV0_A_1_105",
+        "2QDV_A_28_105",
+        "2QDW_A_28_105",
+        "4P5S_A_1_105"
+      ],
+      "mean_length": 98.25
+    },
+    {
+      "cluster_id": "cl_0007",
+      "split": "train",
+      "size": 4,
+      "members": [
+        "1J0P_A_0_107",
+        "2EWI_A_1_107",
+        "2EWK_A_1_107",
+        "2YYX_A_1_107"
+      ],
+      "mean_length": 107.25
+    },
+    {
+      "cluster_id": "cl_0008",
+      "split": "train",
+      "size": 4,
+      "members": [
+        "1UCS_A_1_64",
+        "5XQU_A_2_66",
+        "5XQV_A_2_67",
+        "5XR0_A_2_67"
+      ],
+      "mean_length": 65.25
+    },
+    {
+      "cluster_id": "cl_0009",
+      "split": "train",
+      "size": 4,
+      "members": [
+        "3X32_A_8_94",
+        "3X33_A_8_92",
+        "3X34_A_8_94",
+        "3X35_A_8_92"
+      ],
+      "mean_length": 86.0
+    },
+    {
+      "cluster_id": "cl_0010",
+      "split": "train",
+      "size": 4,
+      "members": [
+        "1C75_A_22_92",
+        "4EIC_A_1_93",
+        "4EIE_A_4_85",
+        "4EIF_A_4_85"
+      ],
+      "mean_length": 82.0
+    },
+    {
+      "cluster_id": "cl_0011",
+      "split": "smoke",
+      "size": 4,
+      "members": [
+        "4N6X_A_9_99",
+        "4Z8J_A_38_133",
+        "5EMB_A_38_133",
+        "9F6S_A_1_84"
+      ],
+      "mean_length": 91.75
+    },
+    {
+      "cluster_id": "cl_0012",
+      "split": "train",
+      "size": 3,
+      "members": [
+        "1G4I_A_1_123",
+        "1VL9_A_1_123",
+        "1ZLB_A_1_122"
+      ],
+      "mean_length": 122.66666666666667
+    },
+    {
+      "cluster_id": "cl_0013",
+      "split": "validation",
+      "size": 3,
+      "members": [
+        "1M1Q_A_2_91",
+        "1M1R_A_1_91",
+        "6HR0_A_1_90"
+      ],
+      "mean_length": 90.33333333333333
+    },
+    {
+      "cluster_id": "cl_0014",
+      "split": "train",
+      "size": 3,
+      "members": [
+        "3AGN_A_1_114",
+        "3AGO_A_1_114",
+        "3AHW_A_1_114"
+      ],
+      "mean_length": 114.0
+    },
+    {
+      "cluster_id": "cl_0015",
+      "split": "train",
+      "size": 3,
+      "members": [
+        "4DP9_X_1_99",
+        "4DPA_X_1_99",
+        "4DPB_X_1_99"
+      ],
+      "mean_length": 99.0
+    },
+    {
+      "cluster_id": "cl_0016",
+      "split": "smoke",
+      "size": 3,
+      "members": [
+        "2I4A_A_1_107",
+        "3WGE_A_186_296",
+        "6Q6T_A_1_110"
+      ],
+      "mean_length": 109.33333333333333
+    },
+    {
+      "cluster_id": "cl_0017",
+      "split": "train",
+      "size": 3,
+      "members": [
+        "6N9H_A_1_75",
+        "7L71_A_340_403",
+        "8FNS_A_29_133"
+      ],
+      "mean_length": 81.33333333333333
+    },
+    {
+      "cluster_id": "cl_0018",
+      "split": "train",
+      "size": 3,
+      "members": [
+        "3WCQ_A_1_97",
+        "9GYD_A_-4_95",
+        "9TXE_A_-4_95"
+      ],
+      "mean_length": 99.0
+    },
+    {
+      "cluster_id": "cl_0019",
+      "split": "train",
+      "size": 2,
+      "members": [
+        "1IQZ_A_1_81",
+        "1IR0_A_1_81"
+      ],
+      "mean_length": 81.0
+    },
+    {
+      "cluster_id": "cl_0020",
+      "split": "validation",
+      "size": 2,
+      "members": [
+        "1VBW_A_1_68",
+        "7A3M_A_1_64"
+      ],
+      "mean_length": 66.0
+    },
+    {
+      "cluster_id": "cl_0021",
+      "split": "smoke",
+      "size": 2,
+      "members": [
+        "1X6X_X_26_144",
+        "1X6Z_A_26_144"
+      ],
+      "mean_length": 119.0
+    },
+    {
+      "cluster_id": "cl_0022",
+      "split": "train",
+      "size": 2,
+      "members": [
+        "2GKG_A_3_124",
+        "2NT4_A_-1_124"
+      ],
+      "mean_length": 124.0
+    },
+    {
+      "cluster_id": "cl_0023",
+      "split": "train",
+      "size": 2,
+      "members": [
+        "2O9S_A_818_884",
+        "4LN2_A_865_930"
+      ],
+      "mean_length": 66.5
+    },
+    {
+      "cluster_id": "cl_0024",
+      "split": "train",
+      "size": 2,
+      "members": [
+        "2QCP_X_9_88",
+        "3E6Z_X_9_88"
+      ],
+      "mean_length": 80.0
+    },
+    {
+      "cluster_id": "cl_0025",
+      "split": "train",
+      "size": 2,
+      "members": [
+        "3FS9_A_1_125",
+        "3FSA_A_1_102"
+      ],
+      "mean_length": 113.5
+    },
+    {
+      "cluster_id": "cl_0026",
+      "split": "smoke",
+      "size": 2,
+      "members": [
+        "3LL1_A_17_120",
+        "3LL2_A_17_121"
+      ],
+      "mean_length": 104.5
+    },
+    {
+      "cluster_id": "cl_0027",
+      "split": "train",
+      "size": 2,
+      "members": [
+        "3UI4_A_36_131",
+        "3UI6_A_36_131"
+      ],
+      "mean_length": 96.0
+    },
+    {
+      "cluster_id": "cl_0028",
+      "split": "train",
+      "size": 2,
+      "members": [
+        "3KLR_A_1_125",
+        "3WDN_A_1_125"
+      ],
+      "mean_length": 125.0
+    },
+    {
+      "cluster_id": "cl_0029",
+      "split": "train",
+      "size": 2,
+      "members": [
+        "4HS1_A_2_85",
+        "4K8M_A_1002_1085"
+      ],
+      "mean_length": 84.0
+    },
+    {
+      "cluster_id": "cl_0030",
+      "split": "train",
+      "size": 2,
+      "members": [
+        "4MZB_A_6_111",
+        "4MZC_A_6_111"
+      ],
+      "mean_length": 106.0
+    },
+    {
+      "cluster_id": "cl_0031",
+      "split": "validation",
+      "size": 2,
+      "members": [
+        "4XDX_A_3_72",
+        "5D14_A_1_70"
+      ],
+      "mean_length": 70.0
+    },
+    {
+      "cluster_id": "cl_0032",
+      "split": "smoke",
+      "size": 2,
+      "members": [
+        "5E1Y_A_336_428",
+        "5E21_A_334_428"
+      ],
+      "mean_length": 94.0
+    },
+    {
+      "cluster_id": "cl_0033",
+      "split": "train",
+      "size": 2,
+      "members": [
+        "5HMV_A_1_128",
+        "5HQ1_A_1_127"
+      ],
+      "mean_length": 127.5
+    },
+    {
+      "cluster_id": "cl_0034",
+      "split": "train",
+      "size": 2,
+      "members": [
+        "5NFK_A_4_77",
+        "5NFM_A_3_77"
+      ],
+      "mean_length": 74.5
+    },
+    {
+      "cluster_id": "cl_0035",
+      "split": "train",
+      "size": 2,
+      "members": [
+        "5TDA_A_97_167",
+        "6KGI_B_109_194"
+      ],
+      "mean_length": 78.5
+    },
+    {
+      "cluster_id": "cl_0036",
+      "split": "smoke",
+      "size": 2,
+      "members": [
+        "6FJ7_A_-1_78",
+        "6Q00_A_1_76"
+      ],
+      "mean_length": 78.0
+    },
+    {
+      "cluster_id": "cl_0037",
+      "split": "train",
+      "size": 2,
+      "members": [
+        "6RYG_A_230_317",
+        "6RYN_A_230_317"
+      ],
+      "mean_length": 88.0
+    },
+    {
+      "cluster_id": "cl_0038",
+      "split": "train",
+      "size": 2,
+      "members": [
+        "6QJK_A_306_402",
+        "9TNG_A_301_403"
+      ],
+      "mean_length": 100.0
+    },
+    {
+      "cluster_id": "cl_0039",
+      "split": "validation",
+      "size": 1,
+      "members": [
+        "1AHO_A_1_64"
+      ],
+      "mean_length": 64.0
+    },
+    {
+      "cluster_id": "cl_0040",
+      "split": "smoke",
+      "size": 1,
+      "members": [
+        "1CC8_A_2_73"
+      ],
+      "mean_length": 72.0
+    },
+    {
+      "cluster_id": "cl_0041",
+      "split": "train",
+      "size": 1,
+      "members": [
+        "1I27_A_445_517"
+      ],
+      "mean_length": 73.0
+    },
+    {
+      "cluster_id": "cl_0042",
+      "split": "train",
+      "size": 1,
+      "members": [
+        "1L9L_A_1_74"
+      ],
+      "mean_length": 74.0
+    },
+    {
+      "cluster_id": "cl_0043",
+      "split": "train",
+      "size": 1,
+      "members": [
+        "1LKK_A_122_226"
+      ],
+      "mean_length": 105.0
+    },
+    {
+      "cluster_id": "cl_0044",
+      "split": "validation",
+      "size": 1,
+      "members": [
+        "1LWB_A_1_122"
+      ],
+      "mean_length": 122.0
+    },
+    {
+      "cluster_id": "cl_0045",
+      "split": "train",
+      "size": 1,
+      "members": [
+        "1M9Z_A_26_130"
+      ],
+      "mean_length": 105.0
+    },
+    {
+      "cluster_id": "cl_0046",
+      "split": "smoke",
+      "size": 1,
+      "members": [
+        "1OK0_A_1_74"
+      ],
+      "mean_length": 74.0
+    },
+    {
+      "cluster_id": "cl_0047",
+      "split": "train",
+      "size": 1,
+      "members": [
+        "1R6J_A_192_273"
+      ],
+      "mean_length": 82.0
+    },
+    {
+      "cluster_id": "cl_0048",
+      "split": "train",
+      "size": 1,
+      "members": [
+        "1RW1_A_15_82"
+      ],
+      "mean_length": 68.0
+    },
+    {
+      "cluster_id": "cl_0049",
+      "split": "train",
+      "size": 1,
+      "members": [
+        "1TG0_A_1_66"
+      ],
+      "mean_length": 66.0
+    },
+    {
+      "cluster_id": "cl_0050",
+      "split": "smoke",
+      "size": 1,
+      "members": [
+        "1TQG_A_0_104"
+      ],
+      "mean_length": 105.0
+    },
+    {
+      "cluster_id": "cl_0051",
+      "split": "train",
+      "size": 1,
+      "members": [
+        "1U2H_A_17_112"
+      ],
+      "mean_length": 96.0
+    },
+    {
+      "cluster_id": "cl_0052",
+      "split": "train",
+      "size": 1,
+      "members": [
+        "1UFY_A_1_121"
+      ],
+      "mean_length": 121.0
+    },
+    {
+      "cluster_id": "cl_0053",
+      "split": "train",
+      "size": 1,
+      "members": [
+        "1UNQ_A_0_116"
+      ],
+      "mean_length": 117.0
+    },
+    {
+      "cluster_id": "cl_0054",
+      "split": "validation",
+      "size": 1,
+      "members": [
+        "1XMK_A_288_366"
+      ],
+      "mean_length": 79.0
+    },
+    {
+      "cluster_id": "cl_0055",
+      "split": "train",
+      "size": 1,
+      "members": [
+        "1ZZK_A_10_89"
+      ],
+      "mean_length": 80.0
+    },
+    {
+      "cluster_id": "cl_0056",
+      "split": "smoke",
+      "size": 1,
+      "members": [
+        "2CHH_A_1_113"
+      ],
+      "mean_length": 113.0
+    },
+    {
+      "cluster_id": "cl_0057",
+      "split": "train",
+      "size": 1,
+      "members": [
+        "2O7A_A_60_162"
+      ],
+      "mean_length": 103.0
+    },
+    {
+      "cluster_id": "cl_0058",
+      "split": "train",
+      "size": 1,
+      "members": [
+        "2PND_A_0_118"
+      ],
+      "mean_length": 119.0
+    },
+    {
+      "cluster_id": "cl_0059",
+      "split": "train",
+      "size": 1,
+      "members": [
+        "2PNE_A_1_81"
+      ],
+      "mean_length": 81.0
+    },
+    {
+      "cluster_id": "cl_0060",
+      "split": "smoke",
+      "size": 1,
+      "members": [
+        "2PVB_A_6_108"
+      ],
+      "mean_length": 103.0
+    },
+    {
+      "cluster_id": "cl_0061",
+      "split": "train",
+      "size": 1,
+      "members": [
+        "2QSK_A_1_95"
+      ],
+      "mean_length": 95.0
+    },
+    {
+      "cluster_id": "cl_0062",
+      "split": "train",
+      "size": 1,
+      "members": [
+        "2XOD_A_1_118"
+      ],
+      "mean_length": 118.0
+    },
+    {
+      "cluster_id": "cl_0063",
+      "split": "train",
+      "size": 1,
+      "members": [
+        "3B64_A_1_112"
+      ],
+      "mean_length": 112.0
+    },
+    {
+      "cluster_id": "cl_0064",
+      "split": "train",
+      "size": 1,
+      "members": [
+        "3EUN_A_1_81"
+      ],
+      "mean_length": 81.0
+    },
+    {
+      "cluster_id": "cl_0065",
+      "split": "validation",
+      "size": 1,
+      "members": [
+        "3G21_A_150_226"
+      ],
+      "mean_length": 77.0
+    },
+    {
+      "cluster_id": "cl_0066",
+      "split": "smoke",
+      "size": 1,
+      "members": [
+        "3GOE_A_1_80"
+      ],
+      "mean_length": 80.0
+    },
+    {
+      "cluster_id": "cl_0067",
+      "split": "train",
+      "size": 1,
+      "members": [
+        "3OV5_A_51_134"
+      ],
+      "mean_length": 84.0
+    },
+    {
+      "cluster_id": "cl_0068",
+      "split": "train",
+      "size": 1,
+      "members": [
+        "3PUC_A_1_98"
+      ],
+      "mean_length": 98.0
+    },
+    {
+      "cluster_id": "cl_0069",
+      "split": "train",
+      "size": 1,
+      "members": [
+        "3TEU_A_1_98"
+      ],
+      "mean_length": 98.0
+    },
+    {
+      "cluster_id": "cl_0070",
+      "split": "smoke",
+      "size": 1,
+      "members": [
+        "3ZR8_X_68_132"
+      ],
+      "mean_length": 65.0
+    },
+    {
+      "cluster_id": "cl_0071",
+      "split": "train",
+      "size": 1,
+      "members": [
+        "3ZZP_A_4_77"
+      ],
+      "mean_length": 74.0
+    },
+    {
+      "cluster_id": "cl_0072",
+      "split": "train",
+      "size": 1,
+      "members": [
+        "4AFF_A_47_116"
+      ],
+      "mean_length": 70.0
+    },
+    {
+      "cluster_id": "cl_0073",
+      "split": "train",
+      "size": 1,
+      "members": [
+        "4AOH_A_0_121"
+      ],
+      "mean_length": 122.0
+    },
+    {
+      "cluster_id": "cl_0074",
+      "split": "smoke",
+      "size": 1,
+      "members": [
+        "4AQO_A_795_880"
+      ],
+      "mean_length": 86.0
+    },
+    {
+      "cluster_id": "cl_0075",
+      "split": "validation",
+      "size": 1,
+      "members": [
+        "4BPF_A_2_86"
+      ],
+      "mean_length": 85.0
+    },
+    {
+      "cluster_id": "cl_0076",
+      "split": "train",
+      "size": 1,
+      "members": [
+        "4JP6_A_2_122"
+      ],
+      "mean_length": 121.0
+    },
+    {
+      "cluster_id": "cl_0077",
+      "split": "train",
+      "size": 1,
+      "members": [
+        "4NDT_A_1_94"
+      ],
+      "mean_length": 94.0
+    },
+    {
+      "cluster_id": "cl_0078",
+      "split": "train",
+      "size": 1,
+      "members": [
+        "5AOT_A_410_511"
+      ],
+      "mean_length": 102.0
+    },
+    {
+      "cluster_id": "cl_0079",
+      "split": "train",
+      "size": 1,
+      "members": [
+        "5B8D_A_1109_1207"
+      ],
+      "mean_length": 99.0
+    },
+    {
+      "cluster_id": "cl_0080",
+      "split": "smoke",
+      "size": 1,
+      "members": [
+        "5FAF_A_148_260"
+      ],
+      "mean_length": 113.0
+    },
+    {
+      "cluster_id": "cl_0081",
+      "split": "train",
+      "size": 1,
+      "members": [
+        "5GJI_A_324_430"
+      ],
+      "mean_length": 107.0
+    },
+    {
+      "cluster_id": "cl_0082",
+      "split": "train",
+      "size": 1,
+      "members": [
+        "5HB7_A_133_253"
+      ],
+      "mean_length": 121.0
+    },
+    {
+      "cluster_id": "cl_0083",
+      "split": "train",
+      "size": 1,
+      "members": [
+        "5II6_A_42_117"
+      ],
+      "mean_length": 76.0
+    },
+    {
+      "cluster_id": "cl_0084",
+      "split": "smoke",
+      "size": 1,
+      "members": [
+        "5JIG_A_62_127"
+      ],
+      "mean_length": 66.0
+    },
+    {
+      "cluster_id": "cl_0085",
+      "split": "train",
+      "size": 1,
+      "members": [
+        "5NYK_A_5_122"
+      ],
+      "mean_length": 118.0
+    },
+    {
+      "cluster_id": "cl_0086",
+      "split": "validation",
+      "size": 1,
+      "members": [
+        "5YDE_A_1_111"
+      ],
+      "mean_length": 111.0
+    },
+    {
+      "cluster_id": "cl_0087",
+      "split": "train",
+      "size": 1,
+      "members": [
+        "6CNW_A_1_116"
+      ],
+      "mean_length": 116.0
+    },
+    {
+      "cluster_id": "cl_0088",
+      "split": "train",
+      "size": 1,
+      "members": [
+        "6DCM_A_-4_80"
+      ],
+      "mean_length": 85.0
+    },
+    {
+      "cluster_id": "cl_0089",
+      "split": "train",
+      "size": 1,
+      "members": [
+        "6EF7_A_398_521"
+      ],
+      "mean_length": 124.0
+    },
+    {
+      "cluster_id": "cl_0090",
+      "split": "smoke",
+      "size": 1,
+      "members": [
+        "6JPT_A_2_122"
+      ],
+      "mean_length": 121.0
+    },
+    {
+      "cluster_id": "cl_0091",
+      "split": "train",
+      "size": 1,
+      "members": [
+        "6K9J_A_1_104"
+      ],
+      "mean_length": 104.0
+    },
+    {
+      "cluster_id": "cl_0092",
+      "split": "train",
+      "size": 1,
+      "members": [
+        "6L8G_B_2_88"
+      ],
+      "mean_length": 87.0
+    },
+    {
+      "cluster_id": "cl_0093",
+      "split": "train",
+      "size": 1,
+      "members": [
+        "6MM2_A_1_99"
+      ],
+      "mean_length": 99.0
+    },
+    {
+      "cluster_id": "cl_0094",
+      "split": "train",
+      "size": 1,
+      "members": [
+        "6NFR_A_25_121"
+      ],
+      "mean_length": 97.0
+    },
+    {
+      "cluster_id": "cl_0095",
+      "split": "validation",
+      "size": 1,
+      "members": [
+        "6QAZ_A_-2_125"
+      ],
+      "mean_length": 128.0
+    },
+    {
+      "cluster_id": "cl_0096",
+      "split": "smoke",
+      "size": 1,
+      "members": [
+        "6SID_A_4_86"
+      ],
+      "mean_length": 83.0
+    },
+    {
+      "cluster_id": "cl_0097",
+      "split": "train",
+      "size": 1,
+      "members": [
+        "7A5M_A_0_111"
+      ],
+      "mean_length": 112.0
+    },
+    {
+      "cluster_id": "cl_0098",
+      "split": "train",
+      "size": 1,
+      "members": [
+        "7B5W_A_117_213"
+      ],
+      "mean_length": 97.0
+    },
+    {
+      "cluster_id": "cl_0099",
+      "split": "train",
+      "size": 1,
+      "members": [
+        "7ET5_A_69_167"
+      ],
+      "mean_length": 99.0
+    },
+    {
+      "cluster_id": "cl_0100",
+      "split": "smoke",
+      "size": 1,
+      "members": [
+        "7T5U_A_2_67"
+      ],
+      "mean_length": 66.0
+    },
+    {
+      "cluster_id": "cl_0101",
+      "split": "train",
+      "size": 1,
+      "members": [
+        "8A55_A_9_126"
+      ],
+      "mean_length": 118.0
+    },
+    {
+      "cluster_id": "cl_0102",
+      "split": "train",
+      "size": 1,
+      "members": [
+        "8ERE_A_1_127"
+      ],
+      "mean_length": 127.0
+    },
+    {
+      "cluster_id": "cl_0103",
+      "split": "train",
+      "size": 1,
+      "members": [
+        "8K9N_A_-1_123"
+      ],
+      "mean_length": 125.0
+    },
+    {
+      "cluster_id": "cl_0104",
+      "split": "train",
+      "size": 1,
+      "members": [
+        "8OMW_A_3_109"
+      ],
+      "mean_length": 107.0
+    },
+    {
+      "cluster_id": "cl_0105",
+      "split": "validation",
+      "size": 1,
+      "members": [
+        "8PMF_A_228_293"
+      ],
+      "mean_length": 66.0
+    },
+    {
+      "cluster_id": "cl_0106",
+      "split": "smoke",
+      "size": 1,
+      "members": [
+        "9LH0_B_56_129"
+      ],
+      "mean_length": 74.0
+    }
+  ],
+  "splits": {
+    "train": {
+      "ids": [
+        "5D8V_A_1_83",
+        "1UCS_A_1_64",
+        "3A38_A_1_83",
+        "3A39_A_1_83",
+        "1R6J_A_192_273",
+        "3X34_A_8_94",
+        "7A5M_A_0_111",
+        "5TDA_A_97_167",
+        "1IUA_A_1_83",
+        "3UI4_A_36_131",
+        "5NFM_A_3_77",
+        "5WQQ_A_1_83",
+        "5WQR_A_1_83",
+        "1NWZ_A_1_125",
+        "5HB7_A_133_253",
+        "2O9S_A_818_884",
+        "3X32_A_8_94",
+        "2O7A_A_60_162",
+        "4EIC_A_1_93",
+        "3PYP_A_1_125",
+        "6AIQ_A_1_83",
+        "6AIR_A_1_83",
+        "6UN0_A_0_95",
+        "7AOT_A_13_139",
+        "3WDN_A_1_125",
+        "8K9N_A_-1_123",
+        "4HS1_A_2_85",
+        "4K8M_A_1002_1085",
+        "8ERE_A_1_127",
+        "3KLR_A_1_125",
+        "3UI6_A_36_131",
+        "7APW_A_13_140",
+        "8R5K_A_13_140",
+        "5GJI_A_324_430",
+        "6UMZ_A_-1_125",
+        "1J0P_A_0_107",
+        "5IG6_A_341_455",
+        "1IQZ_A_1_81",
+        "1L9L_A_1_74",
+        "2PPN_A_1_107",
+        "6CNW_A_1_116",
+        "6UMY_A_1_95",
+        "9GYD_A_-4_95",
+        "1B0Y_A_1_85",
+        "3X33_A_8_92",
+        "2PPP_A_1_107",
+        "4QB3_A_42_168",
+        "5IBN_A_345_455",
+        "1OT6_A_1_125",
+        "1ZZK_A_10_89",
+        "2FLA_A_1_83",
+        "3X35_A_8_92",
+        "4MZC_A_6_111",
+        "5II6_A_42_117",
+        "6FO5_A_42_168",
+        "7SJJ_A_1_95",
+        "9TNG_A_301_403",
+        "9TXE_A_-4_95",
+        "1U2H_A_17_112",
+        "1UFY_A_1_121",
+        "2XOD_A_1_118",
+        "3AGN_A_1_114",
+        "3O5Q_A_13_140",
+        "3PUC_A_1_98",
+        "3ZZP_A_4_77",
+        "1C75_A_22_92",
+        "1G4I_A_1_123",
+        "1TG0_A_1_66",
+        "1VL9_A_1_123",
+        "1ZLB_A_1_122",
+        "3WCQ_A_1_97",
+        "5XQV_A_2_67",
+        "6RYG_A_230_317",
+        "6UN2_A_1_68",
+        "7L71_A_340_403",
+        "7SPX_A_29_125",
+        "1UNQ_A_0_116",
+        "2PNE_A_1_81",
+        "3FSA_A_1_102",
+        "5HMV_A_1_128",
+        "5NFK_A_4_77",
+        "5XR0_A_2_67",
+        "6K9J_A_1_104",
+        "6TX6_A_13_140",
+        "7QYO_A_1794_1899",
+        "3AGO_A_1_114",
+        "4ZC9_A_42_168",
+        "8A55_A_9_126",
+        "8CHN_A_3_130",
+        "1IR0_A_1_81",
+        "1LKK_A_122_226",
+        "1OT9_A_1_125",
+        "2EWI_A_1_107",
+        "2EWK_A_1_107",
+        "2GKG_A_3_124",
+        "2PND_A_0_118",
+        "2QCP_X_9_88",
+        "2QSK_A_1_95",
+        "2YYX_A_1_107",
+        "3E6Z_X_9_88",
+        "3H31_A_1_74",
+        "3O5P_A_13_140",
+        "3TEU_A_1_98",
+        "4DP9_X_1_99",
+        "4DPB_X_1_99",
+        "4DRQ_A_13_140",
+        "4JP6_A_2_122",
+        "4LN2_A_865_930",
+        "5HQ1_A_1_127",
+        "5OBK_A_13_140",
+        "5XQU_A_2_66",
+        "6I7Y_A_43_168",
+        "6L8G_B_2_88",
+        "6NFR_A_25_121",
+        "6RYN_A_230_317",
+        "6YF3_A_0_107",
+        "7B5W_A_117_213",
+        "8CHP_A_3_130",
+        "8CHQ_A_3_129",
+        "8DZY_A_1_95",
+        "8E09_A_2_95",
+        "8FNS_A_29_133",
+        "1I27_A_445_517",
+        "1RW1_A_15_82",
+        "2NT4_A_-1_124",
+        "4JFM_A_13_140",
+        "5AOT_A_410_511",
+        "8E1K_A_2_95",
+        "3AHW_A_1_114",
+        "3B64_A_1_112",
+        "4EIE_A_4_85",
+        "4NDT_A_1_94",
+        "4TX0_A_13_140",
+        "6BQA_A_22_123",
+        "6DCM_A_-4_80",
+        "6EF7_A_398_521",
+        "6YF2_A_0_107",
+        "8AG2_A_2791_2911",
+        "3OV5_A_51_134",
+        "4AOH_A_0_121",
+        "4EIF_A_4_85",
+        "4MZB_A_6_111",
+        "5I40_A_22_123",
+        "6KGI_B_109_194",
+        "6MM2_A_1_99",
+        "6N9H_A_1_75",
+        "8DZU_A_2_95",
+        "1M9Z_A_26_130",
+        "2QJ7_A_3_125",
+        "3EUN_A_1_81",
+        "3EY6_A_33_150",
+        "3FS9_A_1_125",
+        "4AFF_A_47_116",
+        "4DPA_X_1_99",
+        "4JFI_A_13_139",
+        "5B8D_A_1109_1207",
+        "5BT3_A_1048_1161",
+        "5EI4_A_42_168",
+        "5J0D_A_1081_1197",
+        "5NYK_A_5_122",
+        "5R4O_A_2793_2911",
+        "6DBC_A_341_455",
+        "6DDJ_A_341_455",
+        "6QJK_A_306_402",
+        "6YQN_A_42_166",
+        "7ET5_A_69_167",
+        "7RN2_A_42_168",
+        "8OMW_A_3_109"
+      ],
+      "length_stats": {
+        "count": 168,
+        "mean": 101.9047619047619,
+        "std": 19.422078163301833,
+        "min": 64,
+        "max": 128
+      }
+    },
+    "validation": {
+      "ids": [
+        "6ETK_A_1_124",
+        "6ETL_A_1_124",
+        "3G21_A_150_226",
+        "6ETM_A_1_124",
+        "6ETN_A_1_124",
+        "1VBW_A_1_68",
+        "4XDX_A_3_72",
+        "8PMF_A_228_293",
+        "1AHO_A_1_64",
+        "1M1Q_A_2_91",
+        "1XMK_A_288_366",
+        "5D14_A_1_70",
+        "4BPF_A_2_86",
+        "7A3M_A_1_64",
+        "1M1R_A_1_91",
+        "5YDE_A_1_111",
+        "6ETO_A_1_124",
+        "6ETP_A_1_124",
+        "6QAZ_A_-2_125",
+        "6ENP_A_0_127",
+        "6HR0_A_1_90",
+        "1KF3_A_1_124",
+        "1LWB_A_1_122",
+        "2E3W_A_1_124"
+      ],
+      "length_stats": {
+        "count": 24,
+        "mean": 99.79166666666667,
+        "std": 24.856218481945763,
+        "min": 64,
+        "max": 128
+      }
+    },
+    "smoke": {
+      "ids": [
+        "2OV0_A_1_105",
+        "1X6Z_A_26_144",
+        "2YKZ_A_2_126",
+        "3ZQV_A_2_126",
+        "5EMB_A_38_133",
+        "6Q00_A_1_76",
+        "2QDV_A_28_105",
+        "2IDQ_A_1_105",
+        "2YL7_A_2_126",
+        "3ZR8_X_68_132",
+        "3ZTM_A_2_126",
+        "2PVB_A_6_108",
+        "5NC0_A_2_125",
+        "9LH0_B_56_129",
+        "2GBA_A_1_105",
+        "2QDW_A_28_105",
+        "1OK0_A_1_74",
+        "6Q6T_A_1_110",
+        "2YL0_A_2_127",
+        "3WGE_A_186_296",
+        "4Z8J_A_38_133",
+        "1X6X_X_26_144",
+        "6JPT_A_2_122",
+        "3GOE_A_1_80",
+        "3LL1_A_17_120",
+        "3LL2_A_17_121",
+        "1TQG_A_0_104",
+        "4AQO_A_795_880",
+        "2CHH_A_1_113",
+        "2I4A_A_1_107",
+        "2IDS_A_1_105",
+        "5JIG_A_62_127",
+        "9F6S_A_1_84",
+        "5E1Y_A_336_428",
+        "5E21_A_334_428",
+        "1CC8_A_2_73",
+        "4P5S_A_1_105",
+        "7T5U_A_2_67",
+        "2YL1_A_2_126",
+        "3ZQY_A_2_126",
+        "2YL3_A_2_126",
+        "1SF3_A_1_105",
+        "2YLG_A_2_126",
+        "3ZTZ_A_2_125",
+        "4N6X_A_9_99",
+        "5FAF_A_148_260",
+        "6FJ7_A_-1_78",
+        "6SID_A_4_86"
+      ],
+      "length_stats": {
+        "count": 48,
+        "mean": 101.39583333333333,
+        "std": 19.18955834055478,
+        "min": 65,
+        "max": 126
+      }
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "carbon": {
+    "project_name": "v2_report_figures",
+    "emissions_g": 0.00031961344918084015,
+    "energy_kwh": 7.712679758224908e-06,
+    "duration_s": 3.935493270000734,
+    "tracker_duration_s": 2.4147935479995795,
+    "cpu_energy_kwh": 1.3645730332152774e-06,
+    "ram_energy_kwh": 6.348106725009631e-06,
+    "gpu_energy_kwh": 0.0,
+    "cpu_power_w": 2.106584174680279,
+    "ram_power_w": 10.0,
+    "cpu_utilization_percent": 10.15,
+    "tracking_mode": "machine",
+    "power_source": "codecarbon_cpu_load_tdp_estimate",
+    "cpu_model": "INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.30GHz",
+    "cpu_count": 5,
+    "country_iso_code": "FRA",
+    "codecarbon_version": "3.3.3",
+    "carbon_intensity_g_per_kwh": 41.44
+  },
+  "figures": {
+    "performance": {
+      "png_sha256": "21dd373d1d945b4426d7139cd8d9ac8bff7601ee9d3e5e1b478d13838a2f6068",
+      "svg_sha256": "dda6447e584dfb888177d8da2f24d113aabc9ce9463b9e367c85f3a75704c655",
+      "deterministic_duplicate_check": true
+    },
+    "contact_map": {
+      "png_sha256": "1d792d69bca564be6f61ac4d73e35c633a809ad3fc8fe12f0fd03b44c78a8f89",
+      "svg_sha256": "e558c24aa9149f07d22b88b9f15625a3ca1d436b9316c88c1cd51564451b08ef",
+      "deterministic_duplicate_check": true
+    }
+  },
+  "example_sha256": "41c266b1356b4694cf6ea01c5b01d98bb40aa5976c72be7854a7c1c3adb69a02",
+  "report_script_sha256": "7a08a118343552e76d2a446a4ab8b747a223976d4cf13acf69ae2202f0727485",
+  "accounting_note": "The log is updated with this measured cost after figure generation; final tabular ROI therefore includes the figure cost while the plotted snapshot predates it."
+}

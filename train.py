@@ -1,138 +1,195 @@
-import os
-
-os.environ["OPENBLAS_NUM_THREADS"] = "1"
-os.environ["OMP_NUM_THREADS"] = "1"
-
 import argparse
 import json
-from pathlib import Path
+import time
 
 import numpy as np
+import torch
+import torch.nn.functional as F
 
 from carbon_utils import CarbonMeasurement, save_json
-from eval import N_FREQ, features_from_spectrum, ideal_ratio_mask, load_split, spectrum_from_audio
-from model import SpectralDenoiser
+from data import load_records, pair_indices, pair_labels
+from esm_utils import MODELS, load_cached_embeddings
+from eval import evaluate_head_on_records
+from model import DistogramHead, load_head, save_head
 
 
-def training_arrays(split):
-    spectrum = spectrum_from_audio(split["noisy"])
-    features = features_from_spectrum(spectrum)
-    targets = ideal_ratio_mask(split["clean"], split["noisy"])
-    return features, targets
+def sample_pair_indices(labels, rng, max_pairs):
+    per_class = int(np.ceil(max_pairs / 8))
+    selected = []
+    for class_index in range(8):
+        candidates = np.where(labels == class_index)[0]
+        if len(candidates) == 0:
+            continue
+        shuffled = rng.permutation(candidates)
+        selected.extend(shuffled[:per_class].tolist())
+    selected = np.asarray(selected, dtype=np.int64)
+    if len(selected) > max_pairs:
+        selected = rng.permutation(selected)[:max_pairs]
+    if len(selected) < max_pairs:
+        remaining = np.setdiff1d(np.arange(len(labels)), selected)
+        extra = rng.permutation(remaining)[:max_pairs - len(selected)]
+        selected = np.concatenate([selected, extra])
+    return rng.permutation(selected)
 
 
-def mask_loss(model, features, targets):
-    prediction = model.predict_mask(features)
-    return float(np.mean((prediction - targets) ** 2))
+def distillation_loss(student_logits, teacher_logits, temperature):
+    student_log_probabilities = F.log_softmax(student_logits / temperature, dim=1)
+    teacher_probabilities = F.softmax(teacher_logits / temperature, dim=1)
+    return F.kl_div(student_log_probabilities, teacher_probabilities, reduction="batchmean") * temperature**2
 
 
-def train_model(model, train_data, validation_data, epochs, batch_size, learning_rate, weight_decay, seed):
-    train_features, train_targets = train_data
-    validation_features, validation_targets = validation_data
-    rng = np.random.default_rng(seed)
-    first_moment_w = [np.zeros_like(weight) for weight in model.weights]
-    second_moment_w = [np.zeros_like(weight) for weight in model.weights]
-    first_moment_b = [np.zeros_like(bias) for bias in model.biases]
-    second_moment_b = [np.zeros_like(bias) for bias in model.biases]
-    beta1 = 0.9
-    beta2 = 0.999
-    adam_epsilon = 1e-8
-    step = 0
-    best_loss = float("inf")
-    best_weights = [weight.copy() for weight in model.weights]
-    best_biases = [bias.copy() for bias in model.biases]
-    history = []
-    sample_count = len(train_features)
-    for epoch in range(epochs):
-        order = rng.permutation(sample_count)
-        batch_losses = []
-        for start in range(0, sample_count, batch_size):
-            indices = order[start:start + batch_size]
-            features = train_features[indices]
-            targets = train_targets[indices]
-            prediction, activations = model.forward_with_cache(features)
-            batch_losses.append(float(np.mean((prediction - targets) ** 2)))
-            delta = (2.0 / prediction.size) * (prediction - targets) * prediction * (1.0 - prediction)
-            gradient_w = [None] * len(model.weights)
-            gradient_b = [None] * len(model.biases)
-            for layer in range(len(model.weights) - 1, -1, -1):
-                gradient_w[layer] = activations[layer].T @ delta + weight_decay * model.weights[layer]
-                gradient_b[layer] = np.sum(delta, axis=0)
-                if layer > 0:
-                    delta = (delta @ model.weights[layer].T) * (activations[layer] > 0.0)
-            gradient_norm = np.sqrt(sum(float(np.sum(gradient**2)) for gradient in gradient_w))
-            scale = min(1.0, 5.0 / (gradient_norm + 1e-12))
-            step += 1
-            for layer in range(len(model.weights)):
-                gradient_w[layer] *= scale
-                gradient_b[layer] *= scale
-                first_moment_w[layer] = beta1 * first_moment_w[layer] + (1.0 - beta1) * gradient_w[layer]
-                second_moment_w[layer] = beta2 * second_moment_w[layer] + (1.0 - beta2) * gradient_w[layer] ** 2
-                first_moment_b[layer] = beta1 * first_moment_b[layer] + (1.0 - beta1) * gradient_b[layer]
-                second_moment_b[layer] = beta2 * second_moment_b[layer] + (1.0 - beta2) * gradient_b[layer] ** 2
-                corrected_m_w = first_moment_w[layer] / (1.0 - beta1**step)
-                corrected_v_w = second_moment_w[layer] / (1.0 - beta2**step)
-                corrected_m_b = first_moment_b[layer] / (1.0 - beta1**step)
-                corrected_v_b = second_moment_b[layer] / (1.0 - beta2**step)
-                model.weights[layer] -= learning_rate * corrected_m_w / (np.sqrt(corrected_v_w) + adam_epsilon)
-                model.biases[layer] -= learning_rate * corrected_m_b / (np.sqrt(corrected_v_b) + adam_epsilon)
-        train_loss = float(np.mean(batch_losses))
-        validation_loss = mask_loss(model, validation_features, validation_targets)
-        history.append({"epoch": epoch + 1, "train_mask_mse": train_loss, "validation_mask_mse": validation_loss})
-        if validation_loss < best_loss:
-            best_loss = validation_loss
-            best_weights = [weight.copy() for weight in model.weights]
-            best_biases = [bias.copy() for bias in model.biases]
-    model.weights = best_weights
-    model.biases = best_biases
-    return model, history, best_loss
-
-
-def parse_hidden_layers(value):
-    if not value.strip():
-        return []
-    return [int(width) for width in value.split(",")]
+def validation_score(metrics):
+    return float(metrics["top_l_5_long"])
 
 
 def main():
     parser = argparse.ArgumentParser()
+    parser.add_argument("--model-key", required=True, choices=sorted(MODELS))
     parser.add_argument("--output", required=True)
     parser.add_argument("--metrics", required=True)
-    parser.add_argument("--hidden-layers", default="24")
-    parser.add_argument("--epochs", type=int, default=40)
-    parser.add_argument("--batch-size", type=int, default=128)
-    parser.add_argument("--learning-rate", type=float, default=0.003)
-    parser.add_argument("--weight-decay", type=float, default=1e-6)
+    parser.add_argument("--epochs", type=int, default=30)
+    parser.add_argument("--rank", type=int, default=48)
+    parser.add_argument("--hidden-dim", type=int, default=64)
+    parser.add_argument("--dropout", type=float, default=0.1)
+    parser.add_argument("--max-pairs", type=int, default=1024)
+    parser.add_argument("--learning-rate", type=float, default=0.001)
+    parser.add_argument("--weight-decay", type=float, default=0.0001)
+    parser.add_argument("--validation-every", type=int, default=2)
+    parser.add_argument("--time-limit-s", type=float, default=540.0)
+    parser.add_argument("--threads", type=int, default=5)
     parser.add_argument("--seed", type=int, default=42)
-    parser.add_argument("--project-name", default="training")
+    parser.add_argument("--teacher")
+    parser.add_argument("--distillation-weight", type=float, default=0.0)
+    parser.add_argument("--temperature", type=float, default=2.0)
+    parser.add_argument("--project-name", default="distogram_training")
     args = parser.parse_args()
-    hidden_layers = parse_hidden_layers(args.hidden_layers)
+    if args.epochs < 1 or args.max_pairs < 8 or args.validation_every < 1:
+        parser.error("Invalid epochs, max-pairs or validation-every")
+    if not 0.0 <= args.distillation_weight <= 1.0:
+        parser.error("Invalid distillation weight")
+    if args.teacher is None and args.distillation_weight != 0.0:
+        parser.error("Distillation weight requires a teacher")
+    if args.temperature <= 0.0:
+        parser.error("Temperature must be positive")
+    torch.set_num_threads(args.threads)
+    torch.manual_seed(args.seed)
     config = {
-        "hidden_layers": hidden_layers,
+        "model_key": args.model_key,
         "epochs": args.epochs,
-        "batch_size": args.batch_size,
+        "rank": args.rank,
+        "hidden_dim": args.hidden_dim,
+        "dropout": args.dropout,
+        "max_pairs": args.max_pairs,
         "learning_rate": args.learning_rate,
         "weight_decay": args.weight_decay,
+        "validation_every": args.validation_every,
+        "time_limit_s": args.time_limit_s,
+        "threads": args.threads,
         "seed": args.seed,
+        "teacher": args.teacher,
+        "distillation_weight": args.distillation_weight,
+        "temperature": args.temperature,
     }
     carbon = CarbonMeasurement(args.project_name)
+    started = time.perf_counter()
     try:
         with carbon:
-            train_split = load_split("train")
-            validation_split = load_split("validation")
-            train_data = training_arrays(train_split)
-            validation_data = training_arrays(validation_split)
-            model = SpectralDenoiser.initialize(N_FREQ, hidden_layers, N_FREQ, args.seed)
-            model, history, best_validation_loss = train_model(
-                model,
-                train_data,
-                validation_data,
-                args.epochs,
-                args.batch_size,
-                args.learning_rate,
-                args.weight_decay,
-                args.seed,
+            train_records = load_records(split="train")
+            validation_records = load_records(split="validation")
+            train_embeddings = load_cached_embeddings(args.model_key, train_records)
+            validation_embeddings = load_cached_embeddings(args.model_key, validation_records)
+            head = DistogramHead(
+                MODELS[args.model_key]["dimension"],
+                rank=args.rank,
+                hidden_dim=args.hidden_dim,
+                dropout=args.dropout,
             )
+            teacher = None
+            teacher_embeddings = None
+            teacher_metadata = None
+            if args.teacher:
+                teacher, teacher_metadata = load_head(args.teacher)
+                teacher.requires_grad_(False)
+                teacher_embeddings = load_cached_embeddings(teacher_metadata["model_key"], train_records)
+            optimizer = torch.optim.AdamW(
+                head.parameters(),
+                lr=args.learning_rate,
+                weight_decay=args.weight_decay,
+            )
+            best_score = -np.inf
+            best_macro_f1 = -np.inf
+            best_state = None
+            best_metrics = None
+            history = []
+            time_limit_hit = False
+            completed_epochs = 0
+            for epoch in range(1, args.epochs + 1):
+                head.train()
+                rng = np.random.default_rng(args.seed + epoch)
+                order = rng.permutation(len(train_records))
+                running_loss = 0.0
+                pair_count = 0
+                for record_index in order:
+                    record = train_records[record_index]
+                    first_numpy, second_numpy = pair_indices(record["length"], 6)
+                    _, labels_numpy = pair_labels(record["coordinates"], first_numpy, second_numpy)
+                    selected = sample_pair_indices(labels_numpy, rng, args.max_pairs)
+                    first = torch.from_numpy(first_numpy[selected])
+                    second = torch.from_numpy(second_numpy[selected])
+                    labels = torch.from_numpy(labels_numpy[selected])
+                    embeddings = torch.from_numpy(train_embeddings[record_index])
+                    logits = head(embeddings, first, second)
+                    loss = F.cross_entropy(logits, labels)
+                    if teacher is not None:
+                        with torch.no_grad():
+                            teacher_logits = teacher(
+                                torch.from_numpy(teacher_embeddings[record_index]),
+                                first,
+                                second,
+                            )
+                        distillation = distillation_loss(logits, teacher_logits, args.temperature)
+                        loss = (1.0 - args.distillation_weight) * loss + args.distillation_weight * distillation
+                    optimizer.zero_grad()
+                    loss.backward()
+                    torch.nn.utils.clip_grad_norm_(head.parameters(), 5.0)
+                    optimizer.step()
+                    running_loss += float(loss.detach()) * len(selected)
+                    pair_count += len(selected)
+                completed_epochs = epoch
+                epoch_result = {
+                    "epoch": epoch,
+                    "train_loss": float(running_loss / pair_count),
+                    "elapsed_s": float(time.perf_counter() - started),
+                }
+                if epoch % args.validation_every == 0 or epoch == args.epochs:
+                    head.eval()
+                    validation, _ = evaluate_head_on_records(head, validation_records, validation_embeddings)
+                    metrics = validation["summary"]
+                    score = validation_score(metrics)
+                    macro_f1 = float(metrics["macro_f1"])
+                    epoch_result["validation"] = metrics
+                    if best_state is None or score > best_score or (score == best_score and macro_f1 > best_macro_f1):
+                        best_score = score
+                        best_macro_f1 = macro_f1
+                        best_metrics = metrics
+                        best_state = {key: value.detach().cpu().clone() for key, value in head.state_dict().items()}
+                history.append(epoch_result)
+                if time.perf_counter() - started >= args.time_limit_s:
+                    time_limit_hit = True
+                    break
+            if best_state is None:
+                raise RuntimeError("No validation checkpoint was produced")
+            head.load_state_dict(best_state)
+            metadata = {
+                "model_key": args.model_key,
+                "encoder": MODELS[args.model_key],
+                "head_parameter_count": head.count_parameters(),
+                "training_config": config,
+                "best_validation_metrics": best_metrics,
+                "teacher_metadata": teacher_metadata,
+                "completed_epochs": completed_epochs,
+                "time_limit_hit": time_limit_hit,
+            }
     except Exception as error:
         save_json(args.metrics, {
             "status": "failed",
@@ -141,23 +198,33 @@ def main():
             "carbon": carbon.summary(),
         })
         raise
-    model.save(args.output)
+    save_head(head, metadata, args.output)
     result = {
         "status": "success",
-        "model_path": str(args.output),
+        "model_path": args.output,
+        "model_key": args.model_key,
         "config": config,
-        "model": model.architecture(),
-        "best_validation_mask_mse": float(best_validation_loss),
+        "head_config": head.config(),
+        "head_parameter_count": head.count_parameters(),
+        "best_validation_metrics": best_metrics,
+        "validation_score": float(best_score),
         "history": history,
+        "completed_epochs": completed_epochs,
+        "time_limit_hit": time_limit_hit,
+        "duration_s": float(time.perf_counter() - started),
         "carbon": carbon.summary(),
     }
     save_json(args.metrics, result)
     print(json.dumps({
-        "output": str(Path(args.output)),
-        "parameter_count": model.count_parameters(),
-        "best_validation_mask_mse": result["best_validation_mask_mse"],
+        "output": args.output,
+        "model_key": args.model_key,
+        "head_parameter_count": head.count_parameters(),
+        "completed_epochs": completed_epochs,
+        "time_limit_hit": time_limit_hit,
+        "best_validation_top_l_5_long": best_metrics["top_l_5_long"],
+        "best_validation_macro_f1": best_metrics["macro_f1"],
+        "duration_s": result["duration_s"],
         "training_emissions_g": result["carbon"]["emissions_g"],
-        "duration_s": result["carbon"]["duration_s"],
     }, indent=2))
 
 
